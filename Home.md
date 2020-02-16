@@ -1,7 +1,7 @@
 # Welcome to the bounswe2020group3 wiki!
 We are computer engineering students who take CMPE 352 Fundamentals in Software Engineering course at Bogazici University in Spring 2020. Our project is about Academic Collaboration Platform.
 ## Communication Plan
-Communication plan will be uploaded.
+*Communication plan will be uploaded.*
 ## Research
 Out of the many GitHub repositories, here are our most preferred repositories. *link will be uploaded*
 # Meeting Notes
