@@ -36,7 +36,7 @@ Location: BM student lounge
 
 | Done             | Item                               | Responsible                  | Due date    |
 |------------------|------------------------------------|------------------------------|-------------|
-|                  | Creating Labels                    | Furkan Cansever              | 18.02.2020  |
+|:heavy_check_mark:| Creating Labels                    | Furkan Cansever              | 18.02.2020  |
 |:heavy_check_mark:| Editing Readme.md                  | Yusuf Bayam                  | 18.02.2020  |
 |:heavy_check_mark:| Opening Trello channel             | Ramazan Koç                  | 18.02.2020  |
 |:heavy_check_mark:| Opening Slack channel              | Ali Furkan Budak             | 18.02.2020  |
