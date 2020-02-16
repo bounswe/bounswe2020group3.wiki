@@ -11,4 +11,9 @@ Out of the many GitHub repositories, here are our most preferred repositories. *
 *requirements will be uploaded soon*
 ## Project Plan
 *Project Plan will be uploaded soon*
+# Group Members
+[Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
+[Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
+[Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
+[Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
 
