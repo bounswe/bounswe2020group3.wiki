@@ -20,5 +20,5 @@ Out of the many GitHub repositories, here are our most preferred repositories. *
 
 [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
 
-[Furkan Canseveer](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
+[Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
 
