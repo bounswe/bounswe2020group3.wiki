@@ -43,6 +43,7 @@ Location: BM student lounge
 |:heavy_check_mark:| Opening Discord channel            | Yahya Bedirhan Pak           | 18.02.2020  |
 |                  | Finding Favourite Github repos     | Everyone                     | 18.02.2020  |
 |                  | Editing wiki home page             | Fatih Akgöz, Mahir Efe Kaya  | 18.02.2020  |
+|                  | Creating personal wiki page        | Everyone                     | 18.02.2020  |
 |                  | Studying Git                       | Everyone                     | 18.02.2020  |
 |                  | Creating a sidebar for wiki        | Mustafa Küçük, Hande Karabul | 18.02.2020  |
 |:heavy_check_mark:| Uploading meeting #1 notes on wiki | Yahya Bedirhan Pak           | 18.02.2020  |
