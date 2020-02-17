@@ -22,3 +22,6 @@ Out of the many GitHub repositories, here are our most preferred repositories. *
 
 [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
 
+[https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak](Yahya Bedirhan PAK)
+
+[https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul](Hande Karabul)
