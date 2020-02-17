@@ -6,3 +6,6 @@ Can also do:
 1. PLSQL
 2. Spring Boot(web services)
 3. Machine Learning
+4. C#
+5. Simulation
+
