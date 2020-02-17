@@ -3,7 +3,7 @@ We are computer engineering students who take CMPE 352 Fundamentals in Software 
 ## Communication Plan
 *Communication plan will be uploaded.*
 ## Research
-Out of the many GitHub repositories, here are our most preferred repositories. *link will be uploaded*
+Out of the many GitHub repositories, here are our most preferred repositories. [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 # Meeting Notes
 1. [Meeting Notes 15.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 # Project
