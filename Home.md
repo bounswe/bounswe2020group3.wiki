@@ -1,4 +1,4 @@
-# Welcome to the bounswe2020group3 wiki!
+[Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)# Welcome to the bounswe2020group3 wiki!
 We are computer engineering students who take CMPE 352 Fundamentals in Software Engineering course at Bogazici University in Spring 2020. Our project is about Academic Collaboration Platform.
 ## Communication Plan
 *Communication plan will be uploaded.*
@@ -22,6 +22,6 @@ Out of the many GitHub repositories, here are our most preferred repositories. *
 
 [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
 
-[https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak](Yahya Bedirhan PAK)
+[Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 
-[https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul](Hande Karabul)
+[Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
