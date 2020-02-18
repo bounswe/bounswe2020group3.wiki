@@ -1,7 +1,12 @@
 # Welcome to the bounswe2020group3 wiki!
 We are computer engineering students who take CMPE 352 Fundamentals in Software Engineering course at Bogazici University in Spring 2020. Our project is about Academic Collaboration Platform.
 ## Communication Plan
-*Communication plan will be uploaded.*
+| Audience         | Purpose                                      | Delivery Frequency    | Place                           | Delivery Method           |
+|------------------|----------------------------------------------|-----------------------|---------------------------------|---------------------------|
+| All team members | Weekly update on project plan                | Every wednesday 17:00 | Student Lounge or  Cafes nearby | Face-to-face              |
+| All team members | Discussing code-related material             | All the time          | Slack                           | Mobile & Web applications |
+| All team members | Quick communication and emergancy situations | All the time          | Whatsapp                        | Mobile & Web applications |
+| All team members | Remote meetings                              | Whenever needed       | Discord                         | Mobile & Web applications |
 ## Research
 Out of the many GitHub repositories, here are our most preferred repositories. [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 # Meeting Notes
@@ -12,16 +17,10 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 ## Project Plan
 *Project Plan will be uploaded soon*
 # Group Members
-[Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
-
-[Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
-
-[Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
-
-[Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
-
-[Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
-
-[Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
-
-[Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
+* [Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
+* [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
+* [Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
+* [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
+* [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
+* [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
+* [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
