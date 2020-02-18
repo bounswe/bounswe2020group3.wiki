@@ -1,5 +1,5 @@
-# **:house:[HOME](https://github.com/bounswe/bounswe2020group3/wiki)**
-# **:family:Group Members**
+### **:house:[HOME](https://github.com/bounswe/bounswe2020group3/wiki)**
+### **:family:Group Members**
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
 * [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
@@ -7,7 +7,7 @@
 * [Ramazan Koç](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KO%C3%87)
 * [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
-# **:memo:Meeting Notes**
+### **:memo:Meeting Notes**
 * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
-# **:page_facing_up:Research**
+### **:page_facing_up:Research**
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
