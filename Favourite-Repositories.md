@@ -21,6 +21,6 @@ _Yahya Bedirhan Pak_
 RxJava is reactive programming library for asynchronous and event-based applications. RxJava uses observable-observer pattern.
 * It makes it easier to implement reactive programming.
 * Saves user from a lot of boilerplate code.
-* Handles low-level threading, synchronization and concurrent data structures which is big issues for reactive programming
+* Handles low-level threading, synchronization and concurrent data structures which is big issues for reactive programming.
 
 _Yusuf Bayam_
