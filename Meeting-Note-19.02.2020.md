@@ -14,6 +14,7 @@ Discussed about how we will decide the logo design and project name.
 Took the group picture.
 Discussed about the task assignments.
 Discussed about which shall be better and which can be made better.
+Decided the titles of the requirements: user,event, page, arayüz,
 
 Participants:
 ALL
