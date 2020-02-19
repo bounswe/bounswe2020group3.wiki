@@ -8,6 +8,7 @@
 * [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
 * [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
+* [Fatih Akgöz](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 ### **:memo:Meeting Notes**
 * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 ### **:page_facing_up:Research**
