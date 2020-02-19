@@ -25,3 +25,4 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 * [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
+* [Fatih Akgöz](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
