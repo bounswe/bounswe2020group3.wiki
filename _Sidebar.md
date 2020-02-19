@@ -5,6 +5,7 @@
 * [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [Mahir Efe Kaya](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
 * [Ramazan Koç](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KO%C3%87)
+* [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
 * [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
 ### **:memo:Meeting Notes**
