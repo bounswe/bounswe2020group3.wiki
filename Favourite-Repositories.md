@@ -16,3 +16,11 @@ As described in their repository, Redux is a predictable state container for Jav
 Also I like to use it on my own projects. 
 
 _Yahya Bedirhan Pak_
+
+## [RxJava](https://github.com/ReactiveX/RxJava)
+RxJava is reactive programming library for asynchronous and event-based applications. RxJava uses observable-observer pattern.
+* It makes it easier to implement reactive programming.
+* Saves user from a lot of boilerplate code.
+* Handles low-level threading, synchronization and concurrent data structures which is big issues for reactive programming
+
+_Yusuf Bayam_
