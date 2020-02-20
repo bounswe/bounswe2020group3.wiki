@@ -1,0 +1,30 @@
+## 1. Functional Requirements
+### 1.1. User Requirements
+* #### 1.1.1. Sign Up
+  * **1.1.1.1.** Users shall provide these information while signing up:
+    * **1.1.1.1.1.** Unique email address
+    * **1.1.1.1.2.** Secure enough password
+    * **1.1.1.1.3.** Full name of the user
+* #### 1.1.2. Sign In
+  * **1.1.2.1.** Users shall sign in using an email addresses and a password.
+* #### 1.1.3. Academic Collaboration
+  * **1.1.3.1.** Users should be able to post their paper ideas/topics to collaborate with other academicians.
+  * **1.1.3.2.** Users should be able to specify requirements for their academic collaboration posts.
+  * **1.1.3.3.** Users should be able to state their academic collaboration posts as public or private.
+    * **1.1.3.3.1.** If it is public, any collaborator may request to join the team of authors.
+    * **1.1.3.3.2.** If it is private, this post cannot be seen by the users but the creator of
+the post can invite any academician to participate. 
+* #### 1.1.4. Project Management
+  * **1.1.4.1.** Users should be able to post projects to collaborate on and manage the project.
+  * **1.1.4.2.** Users should be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
+  * **1.1.4.3.** Users should be able to state their project management posts as public or private.
+    * **1.1.4.3.1.** If it is public, any collaborator may request to join the team of collaborators.
+    * **1.1.4.3.2.** If it is private, the post cannot be seen by the users but the creator of
+the post can invite any academician to participate.
+* #### 1.1.5. Profile
+  * **1.1.5.1.** Users should be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
+    * **1.1.5.1.1.** Research area
+    * **1.1.5.1.2.** Recent publications
+    * **1.1.5.1.3.** Affiliation
+  * **1.1.5.2.** Users should be able to add ratings and comments to other users' profiles.
+
