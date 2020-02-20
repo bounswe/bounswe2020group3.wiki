@@ -14,3 +14,5 @@
 ### **:page_facing_up:Research**
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
+### **🎠Project**
+* [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
