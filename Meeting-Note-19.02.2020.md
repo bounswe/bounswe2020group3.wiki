@@ -1,5 +1,8 @@
-## Date: 19.02.2020  5:00
-## Place: BM Loungge
+## Meeting Details
+```
+Date: 19.02.2020
+Time: 17:00 - 18:00
+Location: BM student lounge
 
 # Agenda:
 1. Understanding the project description
