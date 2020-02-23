@@ -24,3 +24,12 @@ RxJava is reactive programming library for asynchronous and event-based applicat
 * Handles low-level threading, synchronization and concurrent data structures which is big issues for reactive programming.
 
 _Yusuf Bayam_
+
+## [Hystrix](https://github.com/Netflix/Hystrix)
+Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable.
+
+* Stop cascading failures. Fallbacks and graceful degradation. Fail fast and rapid recovery.Thread and semaphore isolation with circuit breakers.
+* Realtime monitoring and configuration changes. Watch service and property changes take effect immediately as they spread across a fleet.Be alerted, make decisions, affect change and see results in seconds.
+* Parallel execution. Concurrency aware request caching. Automated batching through request collapsing.
+
+_Furkan Cansever_
