@@ -40,3 +40,13 @@ Papers We Love (PWL) is a community built around reading, discussing and learnin
 * bringing together documents scattered across the web. 
 
 You can also visit the [Papers We Love](http://paperswelove.org/) site for more info.
+
+_Furkan Cansever_
+
+## [The System Design Primer](https://github.com/donnemartin/system-design-primer)
+This repo is an organized collection of resources to help you learn how to build systems at scale.
+* Learn how to design large-scale systems. 
+* Prep for the system design interview. 
+* Includes Anki flashcards. 
+
+_Furkan Cansever_
