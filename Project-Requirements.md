@@ -27,4 +27,12 @@ the post can invite any academician to participate.
     * **1.1.5.1.2.** Recent publications
     * **1.1.5.1.3.** Affiliation
   * **1.1.5.2.** Users should be able to add ratings and comments to other users' profiles.
-
+* #### 1.1.6. Platform
+   * **1.1.6.1.** Users should be able to embrace the related information about the upcoming conferences or journal
+special issues, submission deadlines, and link to the CFP (call for papers) documents in this platform.
+     * **1.1.6.1.1.** Team of authors should be able to set the targeted conference/journal/project and manage the process accordingly.
+     * **1.1.6.1.2.** The collaborators should be able to track the deadline of submission, and the milestones set by the corresponding author (or the creator of the post).
+   * **1.1.6.2.** Collaborators should be able to access submission document or article simultaneously.
+   * **1.1.6.3.** Users should be able to share the result plots, the figures, codes, and any other content through this platform.
+   * **1.1.6.4.** The platform should support the W3C Activity Streams protocol so that the activities on the
+platform are expressed as a stream.
