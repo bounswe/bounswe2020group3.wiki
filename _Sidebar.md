@@ -1,5 +1,5 @@
-### **:house:[HOME](https://github.com/bounswe/bounswe2020group3/wiki)**
-### **:family:Group Members**
+### **:house:** [HOME](https://github.com/bounswe/bounswe2020group3/wiki)
+### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
 * [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
@@ -9,11 +9,11 @@
 * [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
 * [Fatih Akgöz](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
-### **:memo:Meeting Notes**
+### **:memo:** Meeting Notes
 * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 * [Meeting Notes#2](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Note-%232-(19.02.2020))
-### **:page_facing_up:Research**
+### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
-### **🎠Project**
+### **🎠** Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
