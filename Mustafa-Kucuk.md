@@ -1,8 +1,7 @@
 # About Me
 
-I am Computer Engineering student at Bogaziçi University.
-
-I have been working on mobile platform using React-Native.
+_I am Computer Engineering student at Bogaziçi University._
+_I have been working on mobile platform using React-Native._
 
 
 ## Skills
