@@ -7,6 +7,7 @@ We are computer engineering students who take CMPE 352 Fundamentals in Software 
 | All team members | Discussing code-related material             | All the time          | Slack                           | Mobile & Web applications |
 | All team members | Quick communication and emergancy situations | All the time          | Whatsapp                        | Mobile & Web applications |
 | All team members | Remote meetings                              | Whenever needed       | Discord                         | Mobile & Web applications |
+| Team members and Customers | Taking feedbacks from customers    | Whenever needed       | Piazza                         | Mobile & Web applications |
 ## Research
 Out of the many GitHub repositories, here are our most preferred repositories. [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 # Meeting Notes
