@@ -43,3 +43,11 @@ platform are expressed as a stream.
    * **1.1.7.3.** Users should be able to search the related keywords of a paper which they desire to contribute to.
       * **1.1.7.1.1.** Users should be able to find related posts with regards to the tags
 
+## 2. Legitimate Requirements
+### 2.1. Limitation of purpose, data and storage
+* Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
+* Personal data should be deleted once the legitimate purpose for which it was collected is fulfilled.
+### 2.2. Data Transfers
+* The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if processing is being done by a third party.
+### 2.3. Consent
+* Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
