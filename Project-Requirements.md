@@ -43,7 +43,7 @@ platform are expressed as a stream.
    * **1.1.7.3.** Users should be able to search the related keywords of a paper which they desire to contribute to.
       * **1.1.7.1.1.** Users should be able to find related posts with regards to the tags
 
-## 2. Legitimate Requirements
+## 2. Non-Functional Requirements
 ### 2.1. Limitation of purpose, data and storage
 * Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
 * Personal data should be deleted once the legitimate purpose for which it was collected is fulfilled.
