@@ -34,18 +34,18 @@ Location: BM student lounge
 
 ## Actions List
 
-| Item                               | Responsible                  | Due date    |
-|------------------------------------|------------------------------|-------------|
-| First Group Scenario               | Mustafa, Furkan, Fatih       | 26.02.2020  |
-| Second Group Scenario              | Ramazan, Mahir, Yahya        | 26.02.2020  |
-| Third Group Scenario               | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
-| Requirements for group1 and review | Mustafa, Furkan, Fatih       | 26.02.2020  |
-| Requirements for group2 and review | Ramazan, Mahir, Yahya        | 26.02.2020  |
-| Requirements for group3 and review | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
-| Mockup for Group 1                 | Mustafa, Furkan, Fatih       | 26.02.2020  |
-| Mockup for Group 2                 | Ramazan, Mahir, Yahya        | 26.02.2020  |
-| Mockup for Group 3                 | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
-| Requirements Review(1.1.1 to 1.1.5)| Furkan                       | 26.02.2020  |
-| Requirements Review(1.1.5 to 1.end)| Mahir                        | 26.02.2020  |
-| Requirements Review(nonfunctional) | Yusuf                        | 26.02.2020  |
+| Item                                   | Responsible                  | Due date    |
+|----------------------------------------|------------------------------|-------------|
+| Scenario 1 will be created.            | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Scenario 2 will be created.            | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Scenario 3 will be created             | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Requirements for group1 and review     | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Requirements for group2 and review     | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Requirements for group3 and review     | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Mockup for scenario 1 will be created. | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Mockup for scenario 2 will be created. | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Mockup for scenario 3 will be created. | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Requirements Review(1.1.1 to 1.1.5) .  | Furkan                       | 26.02.2020  |
+| Requirements Review(1.1.5 to 1.end) .  | Mahir                        | 26.02.2020  |
+| Requirements Review(nonfunctional)     | Yusuf                        | 26.02.2020  |
 
