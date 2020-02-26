@@ -49,7 +49,7 @@ This repo is an organized collection of resources to help you learn how to build
 * Prep for the system design interview. 
 * Includes Anki flashcards. 
 
-**_Mustafa Küçük_**
+_Furkan Cansever_
 
 ## [Expo Client](https://github.com/expo/expo)
 Expo is a client application for developing Android/IOS mobile application using React-Native.
