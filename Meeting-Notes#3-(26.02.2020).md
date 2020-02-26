@@ -36,13 +36,16 @@ Location: BM student lounge
 
 | Item                               | Responsible                  | Due date    |
 |------------------------------------|------------------------------|-------------|
-| First Group Scenerio               | Furkan Cansever              | 18.02.2020  |
-| Second Group Scenerio              | Furkan Cansever              | 18.02.2020  |
-| Third Group Scenerio               | Furkan Cansever              | 18.02.2020  |
-| Requirements for group1 and review | Yusuf Bayam                  | 18.02.2020  |
-| Requirements for group2 and review | Yusuf Bayam                  | 18.02.2020  |
-| Requirements for group3 and review | Yusuf Bayam                  | 18.02.2020  |
-| Mockup for Group 1                 | Ramazan Koç                  | 18.02.2020  |
-| Mockup for Group 2                 | Ramazan Koç                  | 18.02.2020  |
-| Mockup for Group 3                 | Ramazan Koç                  | 18.02.2020  |
+| First Group Scenerio               | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Second Group Scenerio              | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Third Group Scenerio               | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Requirements for group1 and review | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Requirements for group2 and review | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Requirements for group3 and review | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Mockup for Group 1                 | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Mockup for Group 2                 | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Mockup for Group 3                 | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| Requirements Review(1.1.1 to 1.1.5)| Furkan                       | 26.02.2020  |
+| Requirements Review(1.1.5 to 1.end)| Mahir                        | 26.02.2020  |
+| Requirements Review(nonfunctional) | Yusuf                        | 26.02.2020  |
 
