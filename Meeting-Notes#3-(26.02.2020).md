@@ -31,6 +31,10 @@ Location: BM student lounge
 7. Decided everyone will issue their own responsibilities from the action list by themselves after the meeting.
 8. Decided on the strategy about the new assignment.
 9. Split the scenarios to three groups.
+10. Scenario 1: User will create a project post and look for possible collaborators.
+    Scenario 2: User will search for a project and check its details. Later apply to collaborate.
+    Scenario 3: User1 will review user2's profile and when user2 notices it he/she will go to user1's profile and read past papers/projects.
+ 
 
 ## Actions List
 
@@ -47,5 +51,5 @@ Location: BM student lounge
 | Mockup for scenario 3 will be created. | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
 | Requirements Review(1.1.1 to 1.1.5) .  | Furkan                       | 26.02.2020  |
 | Requirements Review(1.1.5 to 1.end) .  | Mahir                        | 26.02.2020  |
-| Requirements Review(nonfunctional)     | Yusuf                        | 26.02.2020  |
+| Requirements Review(nonfunctional)     | Mustafa                      | 26.02.2020  |
 
