@@ -22,7 +22,7 @@ Location: BM student lounge
 5. Discussing and deciding how we should progress regarding assignment.
 
 ## Meeting Notes
-1. Decided Yahya is communicator
+1. Decided Yahya is communicator(should be added as contributor to the wiki page)
 2. Decided we will remove action list's check collumn.
 3. Decided we will finish on favourite repos task.
 4. Discussed about how we can make our personel pages in wiki better.
