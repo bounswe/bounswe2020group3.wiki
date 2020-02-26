@@ -27,7 +27,7 @@ Location: BM student lounge
 3. Decided we will finish on favourite repos task.
 4. Discussed about how we can make our personel pages in wiki better.
 5. Decided we will take a group photo for our home page, and everyone will take their own pictures to put on their personel pages.
-6. Decided on who should review where.(user is splitted from 1.1.5 to Furkan and Mahir. NonFunctional requirements will be reviewed by Yusuf)
+6. Decided on who should review where.(user is splitted from 1.1.5 to Furkan and Mahir. NonFunctional requirements will be reviewed by Mustafa)
 7. Decided everyone will issue their own responsibilities from the action list by themselves after the meeting.
 8. Decided on the strategy about the new assignment.
 9. Split the scenarios to three groups.
@@ -36,9 +36,9 @@ Location: BM student lounge
 
 | Item                               | Responsible                  | Due date    |
 |------------------------------------|------------------------------|-------------|
-| First Group Scenerio               | Mustafa, Furkan, Fatih       | 26.02.2020  |
-| Second Group Scenerio              | Ramazan, Mahir, Yahya        | 26.02.2020  |
-| Third Group Scenerio               | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
+| First Group Scenario               | Mustafa, Furkan, Fatih       | 26.02.2020  |
+| Second Group Scenario              | Ramazan, Mahir, Yahya        | 26.02.2020  |
+| Third Group Scenario               | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
 | Requirements for group1 and review | Mustafa, Furkan, Fatih       | 26.02.2020  |
 | Requirements for group2 and review | Ramazan, Mahir, Yahya        | 26.02.2020  |
 | Requirements for group3 and review | Ali Furkan, Hande, Yusuf     | 26.02.2020  |
