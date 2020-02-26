@@ -1,7 +1,9 @@
 # About Me
+
 I am Computer Engineering student at Bogaziçi University.
 
 I have been working on mobile platform using React-Native.
+
 
 ## Skills
 * Socket Programming
