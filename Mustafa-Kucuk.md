@@ -1,6 +1,10 @@
 # About Me
 I am Computer Engineering student at Bogaziçi University.
 
+## Skills
+* Socket Programming
+* Linux and Network Management
+
 ## Programming Languages
 * C++
 * Python
