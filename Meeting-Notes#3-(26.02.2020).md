@@ -23,15 +23,14 @@ Location: BM student lounge
 
 ## Meeting Notes
 1. Decided Yahya is communicator(should be added as contributor to the wiki page)
-2. Decided we will remove action list's check collumn.
+2. Decided we will remove action list's check column.
 3. Decided we will finish on favourite repos task.
 4. Discussed about how we can make our personel pages in wiki better.
 5. Decided we will take a group photo for our home page, and everyone will take their own pictures to put on their personel pages.
-6. Decided action list must be deleted.
-7. Decided on who should review where.(user is splitted from 1.1.5 to Furkan and Mahir. NonFunctional requirements will be reviewed by Yusuf)
-8. Decided everyone will issue their own responsibilities from the action list by themselves after the meeting.
-9. Decided on the strategy about the new assignment.
-10. Split the scenarios to three groups.
+6. Decided on who should review where.(user is splitted from 1.1.5 to Furkan and Mahir. NonFunctional requirements will be reviewed by Yusuf)
+7. Decided everyone will issue their own responsibilities from the action list by themselves after the meeting.
+8. Decided on the strategy about the new assignment.
+9. Split the scenarios to three groups.
 
 ## Actions List
 
