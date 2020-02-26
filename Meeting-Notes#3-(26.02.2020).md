@@ -22,7 +22,7 @@ Location: BM student lounge
 5. Discussing and deciding how we should progress regarding assignment.
 
 ## Meeting Notes
-1. Decided Yahya is communicator(should be added as contributor to the wiki page)
+1. Decided Yahya is communicator(should be added as contributor to the wiki and readme)
 2. Decided we will remove action list's check column.
 3. Decided we will finish on favourite repos task.
 4. Discussed about how we can make our personel pages in wiki better.
@@ -52,4 +52,5 @@ Location: BM student lounge
 | Requirements Review(1.1.1 to 1.1.5) .  | Furkan                       | 26.02.2020  |
 | Requirements Review(1.1.5 to 1.end) .  | Mahir                        | 26.02.2020  |
 | Requirements Review(nonfunctional)     | Mustafa                      | 26.02.2020  |
+| Editing ReadMe page with members photoasasdasfdasdasd | TBD                          | 26.02.2020  |
 
