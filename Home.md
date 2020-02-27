@@ -13,6 +13,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 # Meeting Notes
 1. [Meeting Notes 15.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 2. [Meeting Notes 19.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Note-%232-(19.02.2020))
+3. [Meeting Notes 26.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%233-(26.02.2020))
 # Project
 ## Project Requirements
 [Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements)
