@@ -67,9 +67,9 @@ platform are expressed as a stream.
     * **1.1.8.1.2.** User shall only be able to follow the ones with private profile page by sending request.
     * **1.1.8.1.3.** User will be receiving notifications regarding the new posts by the users the user is following.
     * **1.1.8.1.4.** User shall be able to unfollow other users, for instance if the user is not interested in the regarding profile pages.
-    * **1.1.8.1.5.** User should be following the ones they desire to view.
-    * **1.1.8.2.1.** User shall be able to view the profiles the user is following.
-    * **1.1.8.2.2.** User shall not be able to view the profiles, should the user is not following.
+    * **1.1.8.1.5.** User should be following the ones they desire to view regulary or with private content.
+    * **1.1.8.2.1.** User shall be able to view the profiles the user is following or with public content.
+    * **1.1.8.2.2.** User shall not be able to view the profiles with private content, should the user is not following.
 
 
 
