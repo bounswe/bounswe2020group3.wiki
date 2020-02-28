@@ -21,7 +21,7 @@
 
 * #### 1.1.2. Sign In
   * **1.1.2.1.** Users shall sign in using an email addresses and a password.
-  * **1.1.2.1.** Users shall be able to retrieve their password to their given e-mail, should they press the button of "Forgot your password".
+  * **1.1.2.2.** Users shall be able to retrieve their password to their given e-mail, should they press the button of "Forgot your password".
 
 
 * #### 1.1.3. Academic Collaboration System
