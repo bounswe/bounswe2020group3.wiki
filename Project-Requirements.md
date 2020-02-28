@@ -1,14 +1,13 @@
 ## Glossary
-* Basic user
-* Guest
-* History
-* Profile
-* Study
-* Strong Password
-* Poster
-* History
-* Search
-* Team
+* Basic user : The user who is registered to system which can have basic attributes of the platform.
+* Guest : The user who is only be able to view the profiles that are public
+* History : The combination of the posts the user was posting and the collabarations the user made.
+* Profile : A page that shows the last activities, the works and collabarations of the certain user, and also which can be designed as the user pleases.
+* Work : The work the user made, which can be papers, project etc.
+* Secure Enough Password : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols. 
+* Poster : The one who posted the certain post.
+* Search : Simple engine with which you can search for and find profiles and the projects.
+* Team : A group of people who are working for the same goal, such as projects or papers.
 * Public: The data about the one that can be seen by anyone.
 * Private: The data about the one that can be seen only by the ones who is allowed.
 ## 1. Functional Requirements
