@@ -16,8 +16,13 @@
     * **1.1.1.1.1.** Unique email address
     * **1.1.1.1.2.** Secure enough password
     * **1.1.1.1.3.** Full name of the user
+    * **1.1.1.2.** Users shall be able to sign up with their either facebook or Google accounts
+
 * #### 1.1.2. Sign In
   * **1.1.2.1.** Users shall sign in using an email addresses and a password.
+  * **1.1.2.1.** Users shall be able to retrieve their password to their given e-mail, should they press the button of "Forgot your password".
+
+
 * #### 1.1.3. Academic Collaboration
   * **1.1.3.1.** Users should be able to post their paper ideas/topics to collaborate with other academicians.
   * **1.1.3.2.** Users should be able to specify requirements for their academic collaboration posts.
