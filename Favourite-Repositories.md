@@ -59,3 +59,18 @@ Expo is a client application for developing Android/IOS mobile application using
 
 **_Mustafa Küçük_**
 
+## [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
+[FreeCodeCamp](https://www.freecodecamp.org) is a website that users can learn any code and programming language for free.
+* This repository has a very nice and well documented Readme file.
+* There are some templates for issue opening and it is easier to use that templates.
+* It doesn't have a wiki but they have a website links on Readme page. 
+
+_Ramazan Koç_
+
+## [OpenCV](https://github.com/opencv/opencv)
+[OpenCV](https://opencv.org) is an open source computer vision and machine learning library.
+* This repository doesn't have a nice looking readme page but it has a very basic,short and well prepared readme page. I like that simplcity.
+* It has a wiki and wiki pages simple. These pages are very simple but it is nice thing, they contain links to direct to their according website pages. Therefore, they don't need good looking wiki pages. This simplicity allows user to find searched contents and links faster.
+
+_Ramazan Koç_
+
