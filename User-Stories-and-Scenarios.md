@@ -13,6 +13,15 @@
 ### Predconditions
 * Hakan has already registered and logged in to PaperLayer.
 
+### Acceptance Criteria
+* Hakan is able to log into his account by providing his credentials.(1.1.2.1)
+* Hakan is able to search.(1.1.7.1)
+* Hakan is able to view a project.(1.1.8.2.1)
+* System enables others to view the project details.(
+* System shows the project details which are requirements and etc.
+* System shows the viewer the project's benefactors.
+* Hakan is able to send a collaboration request.(1.1.4.3.1)
+
 ### Scenario
 * Hakan searches for a project with keyword "machine learning".
 * Hakan goes through projects that are found according to his search.
