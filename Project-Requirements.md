@@ -1,3 +1,14 @@
+## Glossary
+* Basic user
+* Guest
+* History
+* Profile
+* Study
+* Strong Password
+* Poster
+* History
+* Search
+* Team
 ## 1. Functional Requirements
 ### 1.1. User Requirements
 * #### 1.1.1. Sign Up
