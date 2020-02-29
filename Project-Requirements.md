@@ -1,8 +1,8 @@
 ## Glossary
 * **Basic user** : The user who is registered to system which can have basic attributes of the platform.
 * **Guest** : The user who is only be able to view the profiles that are public
-* **History** : The combination of the posts the user was posting and the collabarations the user made.
-* **Profile** : A page that shows the last activities, the works and collabarations of the certain user, and also which can be designed as the user pleases.
+* **History** : The combination of the posts the user was posting and the collaborations the user made.
+* **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
 * **Work** : The work the user made, which can be papers, project etc.
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols. 
 * **Poster** : The one who posted the certain post.
@@ -77,7 +77,7 @@ platform are expressed as a stream.
     * **1.1.8.1.2.** User shall only be able to follow the ones with private profile page by sending request.
     * **1.1.8.1.3.** User will be receiving notifications regarding the new posts by the users the user is following.
     * **1.1.8.1.4.** User shall be able to unfollow other users, for instance if the user is not interested in the regarding profile pages.
-    * **1.1.8.1.5.** User shall be following the ones they desire to view regulary or with private content.
+    * **1.1.8.1.5.** User shall be following the ones they desire to view regularly or with private content.
     * **1.1.8.2.1.** User shall be able to view the profiles the user is following or with public content.
     * **1.1.8.2.2.** User shall not be able to view the profiles with private content, should the user is not following.
 
