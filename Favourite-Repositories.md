@@ -34,15 +34,6 @@ Hystrix is a latency and fault tolerance library designed to isolate points of a
 
 _Furkan Cansever_
 
-## [Papers We Love](https://github.com/papers-we-love/papers-we-love)
-Papers We Love (PWL) is a community built around reading, discussing and learning more about academic computer science papers. This repository serves as 
-* a directory of some of the best papers the community can find, 
-* bringing together documents scattered across the web. 
-
-You can also visit the [Papers We Love](http://paperswelove.org/) site for more info.
-
-_Furkan Cansever_
-
 ## [The System Design Primer](https://github.com/donnemartin/system-design-primer)
 This repo is an organized collection of resources to help you learn how to build systems at scale.
 * It is a system-enriched repository to understand system design
