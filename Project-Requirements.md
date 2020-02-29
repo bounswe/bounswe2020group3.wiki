@@ -10,6 +10,10 @@
 * Team : A group of people who are working for the same goal, such as projects or papers.
 * Public: The data about the one that can be seen by anyone.
 * Private: The data about the one that can be seen only by the ones who is allowed.
+* Member : A member of the team working on the same project.
+* Description : The content describes the mechanism and the policy of the regarding project
+* Project Coordinator: The members with the highest rank on a certain project, with adding or removing members.
+* Alpha: The test releases of the project or paper
 ## 1. Functional Requirements
 ### 1.1. User Requirements
 * #### 1.1.1. Sign Up
@@ -70,6 +74,15 @@ platform are expressed as a stream.
     * **1.1.8.1.5.** User should be following the ones they desire to view regulary or with private content.
     * **1.1.8.2.1.** User shall be able to view the profiles the user is following or with public content.
     * **1.1.8.2.2.** User shall not be able to view the profiles with private content, should the user is not following.
+
+* #### 1.1.9. Project Page:
+   * **1.1.9.1.** Users should be able to provide the information regarding project manually or by linking project's github 
+    * **1.1.8.1.1.** Members 
+     * **1.1.8.1.1.1** Basic member
+     * **1.1.8.1.1.1** Project Coordinator 
+    * **1.1.8.1.1.** Description 
+    * **1.1.8.1.1.** Project Coordinator(s) 
+    * **1.1.8.1.1.** Alpha(s)
 
 
 
