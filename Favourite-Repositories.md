@@ -28,9 +28,9 @@ _Yusuf Bayam_
 ## [Hystrix](https://github.com/Netflix/Hystrix)
 Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable.
 
-* Stop cascading failures. Fallbacks and graceful degradation. Fail fast and rapid recovery.Thread and semaphore isolation with circuit breakers.
-* Realtime monitoring and configuration changes. Watch service and property changes take effect immediately as they spread across a fleet.Be alerted, make decisions, affect change and see results in seconds.
-* Parallel execution. Concurrency aware request caching. Automated batching through request collapsing.
+* It has a well-written wiki page with some graphics,charts,nice logo.
+* README page contains some codes from their modules.
+* At bottom of README page, it has a license and information for how to run code and run Demo.
 
 _Furkan Cansever_
 
