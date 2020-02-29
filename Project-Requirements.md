@@ -55,14 +55,14 @@ special issues, submission deadlines, and link to the CFP (call for papers) docu
      * **1.1.6.1.1.** Team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
      * **1.1.6.1.2.** The collaborators shall be able to track the deadline of submission, and the milestones set by the corresponding author (or the creator of the post).
    * **1.1.6.2.** Collaborators shall be able to access submission document or article simultaneously.
-   * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, and any other content through this platform.
+   * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, and any other content.
    * **1.1.6.4.** The platform shall support the W3C Activity Streams protocol so that the activities on the
 platform are expressed as a stream.
 
 * #### 1.1.7. Search
    * **1.1.7.1.** Users shall be able to search the available content within the platform if they are looking for something specific
    * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search content concerning the research area, topic, scope and difficulty.
-   * **1.1.7.3.** Users shall be able to search the related keywords of a paper which they desire to contribute to.
+   * **1.1.7.3.** Users shall be able to search the related keywords of a paper.
       * **1.1.7.1.1.** Users shall be able to find related posts with regards to the tags
 * #### 1.1.8. User Follow/View System
    * **1.1.8.1.** User Follow System:
