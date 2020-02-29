@@ -102,3 +102,4 @@ platform are expressed as a stream.
       * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if processing is being done by a third party.
   * #### 2.2.3 Consent
       * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
+### 2.3.Safety Requirements
