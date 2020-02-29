@@ -76,13 +76,15 @@ platform are expressed as a stream.
     * **1.1.8.2.2.** User shall not be able to view the profiles with private content, should the user is not following.
 
 * #### 1.1.9. Project Page:
-   * **1.1.9.1.** Users should be able to provide the information regarding project manually or by linking project's github 
-    * **1.1.8.1.1.** Members 
-     * **1.1.8.1.1.1** Basic member
-     * **1.1.8.1.1.1** Project Coordinator 
-    * **1.1.8.1.1.** Description 
-    * **1.1.8.1.1.** Project Coordinator(s) 
-    * **1.1.8.1.1.** Alpha(s)
+   * **1.1.9.1.** Project Coordinator(s) shall be able to provide the information regarding project manually or by linking project's github 
+    * **1.1.9.1.1.** Members 
+     * **1.1.9.1.1.1** Basic member
+     * **1.1.9.1.1.2** Project Coordinator 
+    * **1.1.9.1.1.** Description 
+    * **1.1.9.1.2.** Alpha(s)
+  * **1.1.9.2.** Users shall be able to add ratings and comments to other users' profiles.
+  * **1.1.9.3.** Users shall be able to set their information either private or public.
+  * **1.1.9.4.** Page shall contain an area or a button to convey users' request.
 ### 1.2. System Requirements
 
 
