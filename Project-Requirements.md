@@ -1,33 +1,38 @@
 ## Glossary
-* Basic user : The user who is registered to system which can have basic attributes of the platform.
-* Guest : The user who is only be able to view the profiles that are public
-* History : The combination of the posts the user was posting and the collabarations the user made.
-* Profile : A page that shows the last activities, the works and collabarations of the certain user, and also which can be designed as the user pleases.
-* Work : The work the user made, which can be papers, project etc.
-* Secure Enough Password : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols. 
-* Poster : The one who posted the certain post.
-* Search : Simple engine with which you can search for and find profiles and the projects.
-* Team : A group of people who are working for the same goal, such as projects or papers.
-* Public: The data about the one that can be seen by anyone.
-* Private: The data about the one that can be seen only by the ones who is allowed.
-* Member : A member of the team working on the same project.
-* Description : The content describes the mechanism and the policy of the regarding project
-* Project Coordinator: The members with the highest rank on a certain project, with adding or removing members.
-* Alpha: The test releases of the project or paper
+* **Basic user** : The user who is registered to system which can have basic attributes of the platform.
+* **Guest** : The user who is only be able to view the profiles that are public
+* **History** : The combination of the posts the user was posting and the collabarations the user made.
+* **Profile** : A page that shows the last activities, the works and collabarations of the certain user, and also which can be designed as the user pleases.
+* **Work** : The work the user made, which can be papers, project etc.
+* **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols. 
+* **Poster** : The one who posted the certain post.
+* **Search** : Simple engine with which you can search for and find profiles and the projects.
+* **Team** : A group of people who are working for the same goal, such as projects or papers.
+* **Public** : The data about the one that can be seen by anyone.
+* **Private** : The data about the one that can be seen only by the ones who is allowed.
+* **Member** : A member of the team working on the same project.
+* **Description** : The content describes the mechanism and the policy of the regarding project
+* **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
+* **Alpha** : The test releases of the project or paper
 ## 1. Functional Requirements
 ### 1.1. User Requirements
-* #### 1.1.1. Sign Up
-  * **1.1.1.1.** Users shall provide these information while signing up:
-    * **1.1.1.1.1.** Unique email address
-    * **1.1.1.1.2.** Secure enough password
-    * **1.1.1.1.3.** Full name of the user
-    * **1.1.1.2.** Users shall be able to sign up with their either facebook or Google accounts
-
-* #### 1.1.2. Sign In
-  * **1.1.2.1.** Users shall sign in using an email addresses and a password.
-  * **1.1.2.2.** Users shall be able to retrieve their password to their given e-mail, should they press the button of "Forgot your password".
+* #### 1.1.1.Guest User
+  * **1.1.1.1.** Guests shall be able to register by directing them to the registration page
+  * **1.1.1.2.** Guests shall be able to search papers or projects.
+  * **1.1.1.3.** Guests shall be able to see project titles and read the papers or projects.
+  * **1.1.1.4.** Guests shall be able to see profile pages to get info about  other profiles,but not be able to follow and message any registered user.
+  * **1.1.1.5.** Guests shall not be able to comment any paper or project
 
 
+* #### 1.1.2. Registration and Sign in
+  * **1.1.2.1.**  Users shall be able to provide unique email address,secure enough password,full name of user.
+  * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
+  * **1.1.2.2.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
+  * **1.1.2.2.**  Users shall be able to sign in using an email addresses and a password.
+  * **1.1.2.2.**  Users shall be able to agree to Terms of Service and Privacy Policy.
+  * **1.1.2.2.**  Users shall be able to retrieve their password to their given e-mail, should they press the    button of "forgot your password”.
+
+  
 * #### 1.1.3. Academic Collaboration System
   * **1.1.3.1.** Users shall be able to post their paper ideas/topics to collaborate with other academicians.
   * **1.1.3.2.** Users shall be able to specify requirements for their academic collaboration posts.
@@ -43,12 +48,13 @@ the post can invite any academician to participate.
     * **1.1.4.3.2.** If it is private, the post cannot be seen by the users but the creator of
 the post can invite any academician to participate.
 * #### 1.1.5. Profile System
-  * **1.1.5.1.** Users shall be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
-    * **1.1.5.1.1.** Research area
-    * **1.1.5.1.2.** Recent publications
-    * **1.1.5.1.3.** Affiliation
-  * **1.1.5.2.** Users shall be able to add ratings and comments to other users' profiles.
-  * **1.1.5.3.** Users shall be able to set their information either private or public.
+  * **1.1.5.1.** Users shall be able to edit profile information such as photo,personal info or email address.
+  * **1.1.5.2.** Users shall be able to provide these informations manually or by linking their Google Scholar or ResearchGate accounts
+    * **1.1.5.2.1.** Research area
+    * **1.1.5.2.2.** Recent publications
+    * **1.1.5.2.3.** Affiliation
+  * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
+  * **1.1.5.4.** Users shall be able to set their information either private or public.
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
 special issues, submission deadlines, and link to the CFP (call for papers) documents in this platform.
