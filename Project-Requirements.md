@@ -93,10 +93,12 @@ platform are expressed as a stream.
 
 
 ## 2. Non-Functional Requirements
-### 2.1. Limitation of purpose, data and storage
-* Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
-* Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
-### 2.2. Data Transfers
-* The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if processing is being done by a third party.
-### 2.3. Consent
-* Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
+### 2.1.Performance Requirements
+### 2.2.Security Requirements
+  * #### 2.2.1  Limitation of purpose, data and storage
+      * **2.2.1.1** Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
+      * **2.2.1.2** Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
+  * #### 2.2.2 Data Transfers
+      * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if processing is being done by a third party.
+  * #### 2.2.3 Consent
+      * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
