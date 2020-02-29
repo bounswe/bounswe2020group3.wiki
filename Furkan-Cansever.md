@@ -10,7 +10,7 @@ Hi😎🤟.I am Furkan.I am junior student in Bogaziçi University at Computer E
 ## Personal Interest
    * I love basketball and tennis.I am a follower of NBA and a fan of A.Efes
    * I've been swimming since I was little and still active.
-   * I love immortalize the moment and I want to shoot short films forward.-> [Photos](vsco.co/fcnsvr)
+   * I love immortalize the moment and I want to shoot short films forward.-> [Photos](www.vsco.co/fcnsvr)
 
 
 ## Contacts
