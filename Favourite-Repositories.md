@@ -45,9 +45,10 @@ _Furkan Cansever_
 
 ## [The System Design Primer](https://github.com/donnemartin/system-design-primer)
 This repo is an organized collection of resources to help you learn how to build systems at scale.
-* Learn how to design large-scale systems. 
-* Prep for the system design interview. 
-* Includes Anki flashcards. 
+* It is a system-enriched repository to understand system design
+* It has a well-documented readme page  with visuals
+* It contains detailed information to understand the systems installed between servers and customers.
+* It can be useful for building server while taking CmpE451 course.
 
 _Furkan Cansever_
 
