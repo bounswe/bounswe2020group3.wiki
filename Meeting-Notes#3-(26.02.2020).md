@@ -36,7 +36,7 @@ Location: BM student lounge
 
        **10.2** Scenario 2: User will search for a project and check its details. Later apply to collaborate.
 
-       **10.3** Scenario 3: User1 will review user2's profile and when user2 notices it he/she will go to user1's profile and read past papers/projects.
+       **10.3** Scenario 3: User1 will view their's own profile page and will select a project from one of their's past projects. In the project page, User1 will see the contributors and go into User2's profile to add a review about User2.
  
 
 ## Actions List
