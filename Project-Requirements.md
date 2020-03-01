@@ -25,7 +25,7 @@
 
 
 * #### 1.1.2. Registration and Sign in
-  * **1.1.2.1.**  Users shall be able to provide unique email address,secure enough password,full name of user.
+  * **1.1.2.1.**  Users shall be able to provide unique email address, password, full name of the user.
   * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
   * **1.1.2.2.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
   * **1.1.2.2.**  Users shall be able to sign in using an email addresses and a password.
