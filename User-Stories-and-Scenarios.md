@@ -35,7 +35,7 @@
 
 # Scenario 3
 ## Mehmet Şengör
-![123](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAli_Mehmet_Celal_Sengor&psig=AOvVaw1z0Ouv49-hA-lUjiVy6wOg&ust=1583159524338000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNiOlP---ecCFQAAAAAdAAAAABAD)
+![123](http://images.ykykultur.com.tr/upload/image/28c9cb8d-686d-407d-a906-815c6a214ef2.jpg)
 ### Persona
 * 64 years old
 * Lives in Istanbul, Turkey.
@@ -57,5 +57,4 @@ Mehmet is a well-known academician in geology. He wants to work on his papers wi
 * Mehmet and Ilber following each other on the platform.
 
 ### Scenario
-Ali Furkan Budak SCENARIO:
 Mehmet, views his profile page and realises he does not have a profile photo so he adds one. He also edits his research area to be more specific. After that he looks for his past papers that he contributed to. Then selects the last paper he worked on to view it's details. From the contributors section of the paper's page he sees İlber and decides to add review about this bright and successful fellow academician he worked with. He enters İlber's profile page and adds a review about İlber's work ethic and bright mind. After the review İlber receives a notification on his Android mobile phone showing the newly added review about him.
