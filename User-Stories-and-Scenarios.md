@@ -58,3 +58,14 @@ Mehmet is a well-known academician in geology. He wants to work on his papers wi
 
 ### Scenario
 Mehmet, views his profile page and realises he does not have a profile photo so he adds one. He also edits his research area to be more specific. After that he looks for his past papers that he contributed to. Then selects the last paper he worked on to view it's details. From the contributors section of the paper's page he sees İlber and decides to add review about this bright and successful fellow academician he worked with. He enters İlber's profile page and adds a review about İlber's work ethic and bright mind. After the review İlber receives a notification on his Android mobile phone showing the newly added review about him.
+
+### Acceptance Criteria
+* 1.1.3.2 Registered users shall be able to comment & rate Registered users if they worked together with.
+* 1.1.5.1 Registered Users shall be able to edit profile photos, his/her password, institutions, and expertise.
+* 1.1.5.5 Registered Users shall be able to see private profiles that they are following.
+* 1.2.5.3 The system should send notifications when a user gets a new comment or rating.
+* 1.2.5.6 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
+* 1.2.7.2 The profile page shall provide information about the research area.
+* 1.2.7.3 The profile page shall provide information about recent publications.
+* 1.2.7.6 The profile page should have a comments and rating section.
+* 1.2.7.7 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
