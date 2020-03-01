@@ -34,3 +34,28 @@
 
 
 # Scenario 3
+## Mehmet Şengör
+![123](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FAli_Mehmet_Celal_Sengor&psig=AOvVaw1z0Ouv49-hA-lUjiVy6wOg&ust=1583159524338000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNiOlP---ecCFQAAAAAdAAAAABAD)
+### Persona
+* 64 years old
+* Lives in Istanbul, Turkey.
+* A well-known geologist at ITU(Istanbul Technical University)
+
+### Goals
+* Searching for academic collaborators for his researches.
+* He would like to work from home with his team using a platform.
+* He would like to see other academicians' profile and read about their research.
+
+### Story
+Mehmet is a well-known academician in geology. He wants to work on his papers with other academicians from various disciplines. Besides, He wants to learn about other science branches by reading papers on different topics. So he needs a platform to find other academicians, view their past papers from their profiles and collaborate with them to publish a comprehensive paper.
+
+### Predconditions
+* Mehmet is a registered user and currently logged via a web browser on his laptop.
+* Mehmet has a past paper that he worked with another academcian, İlber.
+* İlber is also a registered user and he is logged in via the Android app on his mobile phone.
+* Mehmet and Ilber has private profiles.
+* Mehmet and Ilber following each other on the platform.
+
+### Scenario
+Ali Furkan Budak SCENARIO:
+Mehmet, views his profile page and realises he does not have a profile photo so he adds one. He also edits his research area to be more specific. After that he looks for his past papers that he contributed to. Then selects the last paper he worked on to view it's details. From the contributors section of the paper's page he sees İlber and decides to add review about this bright and successful fellow academician he worked with. He enters İlber's profile page and adds a review about İlber's work ethic and bright mind. After the review İlber receives a notification on his Android mobile phone showing the newly added review about him.
