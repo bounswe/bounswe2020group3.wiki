@@ -37,16 +37,14 @@
   * **1.1.3.1.** Users shall be able to post their paper ideas/topics to collaborate with other academicians.
   * **1.1.3.2.** Users shall be able to specify requirements for their academic collaboration posts.
   * **1.1.3.3.** Users shall be able to state their academic collaboration posts as public or private.
-    * **1.1.3.3.1.** If it is public, any collaborator may request to join the team of authors.
-    * **1.1.3.3.2.** If it is private, this post cannot be seen by the users but the creator of
-the post can invite any academician to participate. 
+  * **1.1.4.4.** Users shall be able to send a collaboration request for a public post.
+  * **1.1.4.5.** Users shall be able to send an invitation to another user to contribute on a post.
 * #### 1.1.4. Project Management System
   * **1.1.4.1.** Users shall be able to post projects to collaborate on and manage the project.
   * **1.1.4.2.** Users shall be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
   * **1.1.4.3.** Users shall be able to state their project management posts as public or private.
-    * **1.1.4.3.1.** If it is public, any collaborator may request to join the team of collaborators.
-    * **1.1.4.3.2.** If it is private, the post cannot be seen by the users but the creator of
-the post can invite any academician to participate.
+  * **1.1.4.4.** Users shall be able to send a collaboration request for a public post.
+  * **1.1.4.5.** Users shall be able to send an invitation to another user to contribute on a post.
 * #### 1.1.5. Profile System
   * **1.1.5.1.** Users shall be able to edit profile information such as photo,personal info or email address.
   * **1.1.5.2.** Users shall be able to provide these informations manually or by linking their Google Scholar or ResearchGate accounts
