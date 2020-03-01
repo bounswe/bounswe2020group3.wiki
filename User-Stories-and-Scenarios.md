@@ -9,8 +9,8 @@
 * Interested in machine learning
 
 ### Story
-* Hakan has graduated from Bilkent University B.S of Computer Science. He wants to apply for a phd program of MIT. Before applying there, he wants to collaborate in an academic project. He searchs for a platform that he can find academic projects to collaborate, then he starts using PaperLayer.
-### Predconditions
+* Hakan has graduated from Bilkent University B.S of Computer Science. He wants to apply for a phd program of MIT. Before applying there, he wants to collaborate in an academic project. He searches for a platform that he can find academic projects to collaborate, then he starts using PaperLayer.
+### Preconditions
 * Hakan has already registered and logged in to PaperLayer.
 
 ### Acceptance Criteria
@@ -25,7 +25,7 @@
 ### Scenario
 * Hakan searches for a project with keyword "machine learning".
 * Hakan goes through projects that are found according to his search.
-* Hakan finds an interensting project according to project's name and short description.
+* Hakan finds an interesting project according to project's name and short description.
 * Hakan goes into the project's details page.
 * Hakan reads the details of project such as contributor requirements, project goal, due date, work load.   
 * Hakan looks at the names of authors and sees that one of the authors is an academician in MIT.
@@ -49,9 +49,9 @@
 ### Story
 Mehmet is a well-known academician in geology. He wants to work on his papers with other academicians from various disciplines. Besides, He wants to learn about other science branches by reading papers on different topics. So he needs a platform to find other academicians, view their past papers from their profiles and collaborate with them to publish a comprehensive paper.
 
-### Predconditions
+### Preconditions
 * Mehmet is a registered user and currently logged via a web browser on his laptop.
-* Mehmet has a past paper that he worked with another academcian, İlber.
+* Mehmet has a past paper that he worked with another academician, İlber.
 * İlber is also a registered user and he is logged in via the Android app on his mobile phone.
 * Mehmet and Ilber has private profiles.
 * Mehmet and Ilber following each other on the platform.
