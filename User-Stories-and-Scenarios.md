@@ -52,9 +52,9 @@
 * Hakan is able to log into his account by providing his credentials. (1.1.2.1)
 * Hakan is able to search. (1.1.7.1)
 * Hakan is able to view a project. (1.1.8.2.1)
-* System enables others to view the project details.
-* System shows the project details which are requirements and etc.
-* System shows the viewer the project's benefactors.
+* System enables others to view the project description.(1.1.9.1.2)
+* System shows the project details which are requirements and etc.(1.1.9.1.4)
+* System shows the viewer the project's benefactors.(1.1.9.1.1)
 * Hakan is able to send a collaboration request. (1.1.4.3.1)
 
 ### Scenario
