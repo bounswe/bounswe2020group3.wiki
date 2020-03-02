@@ -84,8 +84,10 @@ platform are expressed as a stream.
     * **1.1.9.1.1.** Members 
      * **1.1.9.1.1.1** Basic member
      * **1.1.9.1.1.2** Project Coordinator 
-    * **1.1.9.1.1.** Description 
-    * **1.1.9.1.2.** Alpha(s)
+    * **1.1.9.1.2.** Description 
+    * **1.1.9.1.3.** Alpha(s)
+    * **1.1.9.1.4.** Requirements
+
   * **1.1.9.2.** Users shall be able to add ratings and comments to other users' profiles.
   * **1.1.9.3.** Users shall be able to set their information either private or public.
   * **1.1.9.4.** Page shall contain an area or a button to convey users' request.
