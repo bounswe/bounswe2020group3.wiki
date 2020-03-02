@@ -10,7 +10,7 @@
 
 ### His Story
 
-* He graduated from Istanbul University Faculty of Medicine, which he entered in 1963, in first place in 1969. He went to Johns Hopkins University and then to the University of Texas at Dallas.Sancar colonized a gene called photolysis with his consultant Claud Rupert and propagated it at a very high rate in bacteria with his genetic engineering. The enzyme encoded by this gene repairs damaged DNA with ultraviolet lights.This discovery provided Aziz Sancar with a master's degree and then a doctorate (1977). With the development of technology today, he believes that he can do some research about DNA  using AI. He decided that he wants to start a project about the DNA sequence using AI at PaperLayer.
+* He graduated from Istanbul University Faculty of Medicine, which he entered in 1963, in first place in 1969. He went to Johns Hopkins University and then to the University of Texas at Dallas. Sancar colonized a gene called photolysis with his consultant Claud Rupert and propagated it at a very high rate in bacteria with his genetic engineering. The enzyme encoded by this gene repairs damaged DNA with ultraviolet lights. This discovery provided Aziz Sancar with a master's degree and then a doctorate (1977). With the development of technology today, he believes that he can do some research about DNA  using AI. He decided that he wants to start a project about the DNA sequence using AI at PaperLayer.
 
 ### Preconditions
  * He is a registered user in PaperLayer and he has some papers on it with some collaborators. He has a high rating point and many comments about their projects.
@@ -44,7 +44,7 @@
 * Interested in machine learning
 
 ### Story
-* Hakan has graduated from Bilkent University B.S of Computer Science. He wants to apply for a PhD program at MIT. Before applying there, he wants to collaborate on an academic project. He searches for a platform that he can find academic projects to collaborate, then he starts using PaperLayer.
+* Hakan has graduated from Bilkent University B.S of Computer Science. He wants to apply for a Ph.D. program at MIT. Before applying there, he wants to collaborate on an academic project. He searches for a platform that he can find academic projects to collaborate, then he starts using PaperLayer.
 ### Preconditions
 * Hakan has already registered and logged in to PaperLayer.
 
@@ -65,7 +65,7 @@
 * Hakan reads the details of the project such as contributor requirements, project goals, due date, workload.   
 * Hakan looks at the names of authors and sees that one of the authors is an academician at MIT.
 * Hakan thinks that this is a great opportunity for his portfolio.
-* Hakan decides to collaborate on the project and sends collaboration requestss.
+* Hakan decides to collaborate on the project and sends collaboration requests.
 
 
 # Scenario 3
@@ -92,7 +92,7 @@ Mehmet is a well-known academician in geology. He wants to work on his papers wi
 * Mehmet and Ilber following each other on the platform.
 
 ### Scenario
-Mehmet, views his profile page and realizes he does not have a profile photo so he adds one. He also edits his research area to be more specific. After that he looks for his past papers that he contributed to. Then selects the last paper he worked on to view its details. From the contributors section of the paper's page, he sees İlber and decides to add review about this bright and successful fellow academician he worked with. He enters İlber's profile page and adds a review about İlber's work ethic and bright mind. After the review İlber receives a notification on his Android mobile phone showing the newly added review about him.
+Mehmet views his profile page and realizes he does not have a profile photo so he adds one. He also edits his research area to be more specific. After that, he looks for the past papers that he contributed to. Then selects the last paper he worked on to view its details. From the contributor's section of the paper's page, he sees İlber and decides to add a review about this bright and successful fellow academician he worked with. He enters İlber's profile page and adds a review about İlber's work ethic and bright mind. After the review, İlber receives a notification on his Android mobile phone showing the newly added review about him.
 
 ### Acceptance Criteria
 * 1.1.3.2 Registered users shall be able to comment & rate Registered users if they worked together with.
