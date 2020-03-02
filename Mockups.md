@@ -2,7 +2,7 @@
 > Registered user will create a project post and look for possible collaborators.
 
 ## Flow
-* After registered user entered the website PaperLayer, User logs into his/her account.
+* After registered user entered the website PaperLayer, user logs into his/her account.
 
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page.png)
 
