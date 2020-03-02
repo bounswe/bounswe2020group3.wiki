@@ -19,5 +19,5 @@
 ### **🎠** Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2020group3/wiki/User-Stories-and-Scenarios) 
-* [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups-&-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
 ### **:telephone_receiver:** [Communication Plan](https://github.com/bounswe/bounswe2020group3/wiki/Communication-Plan)
