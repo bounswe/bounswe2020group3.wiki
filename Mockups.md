@@ -17,3 +17,28 @@
 * On the project page, after the user fills in the blanks to specify the requirements, he/she can create a new project.
 
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Page.png)
+
+## Scenario 2
+>  Registered user ,Hakan, will search for a machine learning project and check its details. Later,he applies to collaborate.
+
+## Flow
+* Hakan searches for a project with keyword "machine learning".
+
+![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_with_search.png)
+
+
+* Hakan goes through projects that are found according to his search and finds an interesting project according to the project's name and a short description.
+
+![2](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Search_Results.png)
+
+* Hakan goes into the project's details page.Then,he reads the details of the project such as contributor requirements, project goals, due date, workload.
+
+![3](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Details.png)
+
+* Hakan looks at the names of authors and sees that one of the authors is an academician at MIT. He thinks that this is a great opportunity for his portfolio.
+
+![4](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Collaborators.png)
+
+* Hakan decides to collaborate on the project and sends collaboration request.
+
+![5](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Collaborate.png)
