@@ -1,4 +1,8 @@
 ### **:house:** [HOME](https://github.com/bounswe/bounswe2020group3/wiki)
+### **🎠** Project
+* [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
+* [User Stories and Scenarios](https://github.com/bounswe/bounswe2020group3/wiki/User-Stories-and-Scenarios) 
+* [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
@@ -16,8 +20,4 @@
 ### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
-### **🎠** Project
-* [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
-* [User Stories and Scenarios](https://github.com/bounswe/bounswe2020group3/wiki/User-Stories-and-Scenarios) 
-* [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
 ### **:telephone_receiver:** [Communication Plan](https://github.com/bounswe/bounswe2020group3/wiki/Communication-Plan)
