@@ -42,3 +42,11 @@
 * Hakan decides to collaborate on the project and sends collaboration request.
 
 ![5](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Collaborate.png)
+
+## Scenario 3
+>  Registered user ,Mehmet, will add a review about another registered user, İlber, which worked on the same project with Mehmet.
+
+## Flow
+* Mehmet views project details then goes to İlber's profile which he finds under the contributors.
+
+![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Detail_Page.png)
