@@ -47,6 +47,16 @@
 >  Registered user ,Mehmet, will add a review about another registered user, İlber, which worked on the same project with Mehmet.
 
 ## Flow
+* Mehmet views his own profile then clicks to projects.
+
+![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Desktop%20-%201profile_mehmet.png)
+
+
 * Mehmet views project details then goes to İlber's profile which he finds under the contributors.
 
-![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Detail_Page.png)
+![2](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Detail_Page.png)
+
+* Mehmet comments about Ilber in his profile.
+
+![3](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Desktop%20-%201profile_ilber.png)
+
