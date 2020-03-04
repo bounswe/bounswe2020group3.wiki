@@ -1,7 +1,7 @@
 ## Meeting Details
 ```
-Date: 15.02.2020
-Time: 13:00-14:00`
+Date: 04.03.2020
+Time: 17:00-18:30`
 Location: BM student lounge
 ```
 ## Attendees
@@ -27,14 +27,20 @@ Location: BM student lounge
 7. Deciding on Customer Meeting's questions
 
 ## Meeting Notes
-1. Mockup3 will be redesigned by the same team similar to first 2 scenerios.
-2. Mockup4 will be added for the sake of variety.
-3. Decided on System Requirements( Academic Collobaration System, Project Management, Home Page Feed and Notifications,)
+1. Mockup 3 will be redesigned by the same team similar to first 2 scenerios.
+ * Home page will be added.
+ * Cursor and pop-ups to show the transitions between pages.
+2. Decided on changes in System Requirements.
+ * Requirements about Home Page Feed and Notifications will be added.
+ * System requirements of Academic Collaboration System, Project Management will be added.
+3. Decided on changes in Non-Functional Requirements.
+ * Performance and Security related requirements such as hashing, availability of the system, backups.
+ * Platforms that will be supported such as web, android.
 4. There will be some elements that must be added to Non-Functional Requirements
 5. Deciding on who will be attending the customer meeting.
 6. "password will be changed to "secure enough password"
 7. Semanting Search will be added.
-8. Discovered Fatih is gay
+
 
 
 ## Actions List
