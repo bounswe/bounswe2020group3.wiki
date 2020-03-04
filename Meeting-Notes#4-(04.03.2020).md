@@ -42,16 +42,14 @@ Location: BM student lounge
 
 ## Actions List
 
-| Done                          | Item                               | Responsible                  | Due date    |
-|-------------------------------|------------------------------------|------------------------------|-------------|
-| :heavy_check_mark:            | Creating Labels                    | Furkan Cansever              | 18.02.2020  |
-| :heavy_check_mark:            | Editing Readme.md                  | Yusuf Bayam                  | 18.02.2020  |
-| :heavy_check_mark:            | Opening Trello channel             | Ramazan Koç                  | 18.02.2020  |
-| :heavy_check_mark:            | Opening Slack channel              | Ali Furkan Budak             | 18.02.2020  |
-| :heavy_check_mark:            | Opening Discord channel            | Yahya Bedirhan Pak           | 18.02.2020  |
-|                               | Finding Favourite Github repos     | Everyone                     | 18.02.2020  |
-|                               | Editing wiki home page             | Fatih Akgöz, Mahir Efe Kaya  | 18.02.2020  |
-|                               | Creating personal wiki page        | Everyone                     | 18.02.2020  |
-| :negative_squared_cross_mark: | Studying Git                       | Everyone                     | 18.02.2020  |
-| :heavy_check_mark:            | Creating a sidebar for wiki        | Mustafa Küçük, Hande Karabul | 18.02.2020  |
-| :heavy_check_mark:            | Uploading meeting #1 notes on wiki | Yahya Bedirhan Pak           | 18.02.2020  |
+| Item                                   | Responsible                  | Due date    |
+|----------------------------------------|------------------------------|-------------|
+| 1.1.1, 1.1.2 will be reviewed          | Hande       | 08.03.2020  |
+| 1.1.3, 1.1.4 will be reviewed            | Ali Furkan        | 08.03.2020  |
+| 1.1.5 will be reviewed             | Mahir     | 08.03.2020  |
+| 1.1.6 will be reviewed     | Fatih       | 08.03.2020  |
+| 1.1.7, 1.1.10 will be reviewed     | Furkan       | 08.03.2020  |
+| 1.1.8 1.1.9     | Ramazan    | 08.03.2020  |
+| System requirements | Yahya, Yusuf       | 08.03.2020  |
+| Non-functional requirements | Mustafa        | 08.03.2020  |
+| Mockup for scenario 3 will be reviewed. | Ali Furkan, Hande, Yusuf     | 08.03.2020  |
