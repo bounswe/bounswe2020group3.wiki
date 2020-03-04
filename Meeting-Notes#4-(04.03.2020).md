@@ -36,12 +36,9 @@ Location: BM student lounge
 3. Decided on changes in Non-Functional Requirements.
  * Performance and Security related requirements such as hashing, availability of the system, backups.
  * Platforms that will be supported such as web, android.
-4. There will be some elements that must be added to Non-Functional Requirements
-5. Deciding on who will be attending the customer meeting.
-6. "password will be changed to "secure enough password"
-7. Semanting Search will be added.
-
-
+4. Decided that appointment will be taken from customer and a group will attend according to the meeting date.
+5. "password will be changed to "secure enough password"
+6. Semantic Search will be added.
 
 ## Actions List
 
