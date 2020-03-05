@@ -29,7 +29,7 @@ Location: BM A5
 ## Meeting Notes
 1. Mockup 3 will be redesigned by the same team similar to first 2 scenerios.
  * 1.1. Home page will be added.
- * 1.2. Cursor and pop-ups to show the transitions between pages.
+ * 1.2. Cursor and pop-ups will be added to show the transitions between pages.
 2. Decided on changes in System Requirements.
  * 2.1. Requirements about Home Page Feed and Notifications will be added.
  * 2.2. System requirements of Academic Collaboration System, Project Management will be added.
@@ -39,7 +39,7 @@ Location: BM A5
 4. Decided that appointment will be taken from customer and a group will attend according to the meeting date.
 5. All requirements will be reviewed and updated according to the feedback of customer such as:
  * 5.1. Semantic Search will be added to requirements.
-6. Write permission of a requirement will be on only the assignee of the requirements,
+6. Since one can easily edit the other's contribution on requirements, we decided that only the assignee will have the permission to edit his/her requirements. Others will add their opinion under the related issue
 
 
 ## Actions List
