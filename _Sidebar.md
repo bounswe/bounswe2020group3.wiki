@@ -17,6 +17,7 @@
 * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 * [Meeting Notes#2](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Note-%232-(19.02.2020))
 * [Meeting Notes#3](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%233-(26.02.2020))
+* [Meeting Notes#4](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%234-(04.03.2020))
 ### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
