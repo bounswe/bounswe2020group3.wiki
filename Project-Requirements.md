@@ -70,17 +70,17 @@ special issues, submission deadlines, and link to the CFP (call for papers) docu
    * **1.1.8.1.** Users shall be able to follow other users with public profile pages by freely.
    * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending request.
    * **1.1.8.3.** Users should be receiving notifications regarding the new posts by the users the user is following.
-   * **1.1.8.1.** User shall be able to unfollow other users, for instance if the user is not interested in the regarding profile pages.
-* #### 1.1.8. Profile Page  
-   * **1.1.8.1.** Users shall be able to view the public profiles of others users.
-   * **1.1.8.2.** Users shall be able to view the private profiles of others users if they are followed.
-   * **1.1.8.3.** Users shall be able to add ratings and comments to other users' profiles.
-   * **1.1.8.4.** Users shall be able to set their information either private or public.
+   * **1.1.9.1.** User shall be able to unfollow other users, for instance if the user is not interested in the regarding profile pages.
+* #### 1.1.9. Profile Page  
+   * **1.1.9.1.** Users shall be able to view the public profiles of others users.
+   * **1.1.9.2.** Users shall be able to view the private profiles of others users if they are followed.
+   * **1.1.9.3.** Users shall be able to add ratings and comments to other users' profiles.
+   * **1.1.9.4.** Users shall be able to set their information either private or public.
 
-* #### 1.1.9. Project Page:
-   * **1.1.9.1.** Project Coordinator(s) shall be able to provide the information regarding project manually or by linking project's github 
-     * **1.1.9.1.2.** Description 
-     * **1.1.9.1.4.** Collaboration qualifications
+* #### 1.1.10. Project Page:
+   * **1.1.10.1.** Project Coordinator(s) shall be able to provide the information regarding project manually or by linking project's github 
+     * **1.1.10.1.2.** Description 
+     * **1.1.10.1.4.** Collaboration qualifications
 
 ### 1.2. System Requirements
 * #### 1.2.1.Project Management
