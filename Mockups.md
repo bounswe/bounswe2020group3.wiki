@@ -47,6 +47,10 @@
 >  Registered user ,Mehmet, will add a review about another registered user, İlber, which worked on the same project with Mehmet.
 
 ## Flow
+* Mehmet open up the website and clicks on his avatar to go to the profile page.
+
+![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page_Scenario3.png)
+
 * Mehmet views his profile page and realizes he does not have a profile photo so he adds one. He also edits his research area to be more specific.
 
 ![1](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/profile_edit.png)
