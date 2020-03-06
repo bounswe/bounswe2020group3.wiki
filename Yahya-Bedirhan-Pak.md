@@ -13,7 +13,3 @@ I'm junior computer engineering student at Boğaziçi University 🤓. Also work
 * Email: y.bedirhanpak@gmail.com
 * Linkedin: [yahyabedirhanpak](https://www.linkedin.com/in/yahyabedirhanpak/)
 * Github: [ybedirhanpak](https://github.com/ybedirhanpak)
-
-I'm so excited to work with my team on this project! 🕺🎉
-
-
