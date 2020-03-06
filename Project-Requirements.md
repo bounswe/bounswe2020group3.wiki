@@ -33,20 +33,22 @@
   * **1.1.2.2.**  Users shall be able to agree to Terms of Service and Privacy Policy.
   * **1.1.2.2.**  Users shall be able to retrieve their password to their given e-mail, should they press the    button of "forgot your password”.
 
-* #### 1.1.3. Academic Collaboration System
-  * **1.1.3.1.** Users shall be able to post their paper ideas/topics to collaborate with other academicians.
-  * **1.1.3.2.** Users shall be able to specify requirements for their academic collaboration posts.
-  * **1.1.3.3.** Users shall be able to state their academic collaboration posts as public or private.
-  * **1.1.3.4.** Users shall be able to send a collaboration request for a public post.
-  * **1.1.3.5.** Users shall be able to send an invitation to another user to contribute on a post.
+* #### 1.1.3. Collaboration on Projects
+  * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
+  * **1.1.3.2.** Posters shall be able to set the stage of the post to "Seeking for Collaborators".
+  * **1.1.3.3.** Users shall be able to specify requirements for collaboration on their posts.
+  * **1.1.3.4.** Users shall be able to state their posts as public or private.
+  * **1.1.3.5.** Users shall be able to send a collaboration request for a public post that is in "Seeking for Collaborators" stage.
+  * **1.1.3.6.** Posters shall be able to send an invitation to another user to contribute on the post they created that is in "Seeking for Collaborators" stage.
+  * **1.1.3.7.** Members shall be able to open a poll for inviting new users to collaborate on a post that is in "Seeking for Collaborators" stage.
 * #### 1.1.4. Project Management System
-  * **1.1.4.1.** Users shall be able to post projects to collaborate on and manage the project.
-  * **1.1.4.2.** Users shall be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
-  * **1.1.4.3.** Users shall be able to state their project management posts as public or private.
-  * **1.1.4.4.** Users shall be able to send a collaboration request for a public post.
-  * **1.1.4.5.** Users shall be able to send an invitation to another user to contribute on a post.
+  * **1.1.4.1.** Users shall be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
+  * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline and type.
+  * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
+  * **1.1.4.4.** Posters shall be able to change the stage of the post.
+  * **1.1.4.5.** Members shall be able to state what they are currently working on.
 * #### 1.1.5. Profile System
-  * **1.1.5.1.** Users shall be able to edit profile information such as photo,personal info or email address.
+  * **1.1.5.1.** Users shall be able to edit profile information such as photo, personal info or email address.
   * **1.1.5.2.** Users shall be able to provide these informations manually or by linking their Google Scholar or ResearchGate accounts
     * **1.1.5.2.1.** Research area
     * **1.1.5.2.2.** Recent publications
