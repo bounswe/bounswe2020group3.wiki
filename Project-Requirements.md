@@ -61,7 +61,7 @@
 special issues, submission deadlines, and links to the CFP (call for papers) documents in this platform.
      * **1.1.6.1.1.** The team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
    * **1.1.6.2.** Collaborators shall be able to access submission documents or articles simultaneously.
-   * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, data sets and related texts.
+   * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, calendars, data sets and related texts.
 
 * #### 1.1.7. Search
    * **1.1.7.1.** Users shall be able to search the available content such as events, papers, conferences within the platform if they are looking for something specific.
