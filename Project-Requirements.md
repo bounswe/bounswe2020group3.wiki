@@ -7,6 +7,7 @@
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
 * **Poster** : The one who posted a certain post.
 * **Search** : Simple engine with which you can search for and find profiles and the projects.
+* **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Team** : A group of people who are working for the same goal, such as projects or papers.
 * **Public** : The data about the one that can be seen by anyone.
 * **Private** : The data about the one that can be seen only by the ones who are allowed.
