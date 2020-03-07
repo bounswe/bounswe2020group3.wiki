@@ -1,17 +1,17 @@
 ## Glossary
-* **Basic user** : The user who is registered to system which can have basic attributes of the platform.
-* **Guest** : The user who is only be able to view the profiles that are public
+* **Basic user** : The user who is registered to the system which can have basic attributes of the platform.
+* **Guest** : The user who is only able to view the profiles that are public
 * **History** : The combination of the posts the user was posting and the collaborations the user made.
 * **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
-* **Work** : The work the user made, which can be papers, project etc.
-* **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers and symbols. 
-* **Poster** : The one who posted the certain post.
+* **Work** : The work the user made, which can be papers, project, etc.
+* **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
+* **Poster** : The one who posted a certain post.
 * **Search** : Simple engine with which you can search for and find profiles and the projects.
 * **Team** : A group of people who are working for the same goal, such as projects or papers.
 * **Public** : The data about the one that can be seen by anyone.
-* **Private** : The data about the one that can be seen only by the ones who is allowed.
+* **Private** : The data about the one that can be seen only by the ones who are allowed.
 * **Member** : A member of the team working on the same project.
-* **Description** : The content describes the mechanism and the policy of the regarding project
+* **Description** : The content describes the mechanism and the policy of the regarding the project
 * **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
 * **Alpha** : The test releases of the project or paper
 
@@ -20,36 +20,36 @@
 ### 1.1. User Requirements
 * #### 1.1.1.Guest User
   * **1.1.1.1.** Guests shall be able to register by directing them to the registration page
-  * **1.1.1.2.** Guests shall be able to search papers or projects.
+  * **1.1.1.2.** Guests shall be able to search for papers or projects.
   * **1.1.1.3.** Guests shall be able to see project titles and read the papers or projects.
-  * **1.1.1.4.** Guests shall be able to see profile pages to get info about  other profiles,but not be able to follow and message any registered user.
-  * **1.1.1.5.** Guests shall not be able to comment any paper or project
+  * **1.1.1.4.** Guests shall be able to see profile pages to get info about other profiles, but not be able to follow and message any registered user.
+  * **1.1.1.5.** Guests shall not be able to comment on any paper or project
 
 * #### 1.1.2. Registration and Sign in
-  * **1.1.2.1.**  Users shall be able to provide unique email address, password, full name of the user.
+  * **1.1.2.1.**  Users shall be able to provide a unique email address, password, the full name of the user.
   * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
   * **1.1.2.3.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
-  * **1.1.2.4.**  Users shall be able to sign in using an email addresses and a password.
+  * **1.1.2.4.**  Users shall be able to sign in using an email address and a password.
   * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy.
-  * **1.1.2.6.**  Users shall be able to retrieve their password to their given e-mail, should they press the    button of "forgot your password”.
+  * **1.1.2.6.**  Users shall be able to retrieve their password to their given e-mail, should they press the button of "forgot your password”.
 
 * #### 1.1.3. Collaboration on Projects
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
   * **1.1.3.2.** Posters shall be able to set the stage of the post to "Seeking for Collaborators".
   * **1.1.3.3.** Users shall be able to specify requirements for collaboration on their posts.
   * **1.1.3.4.** Users shall be able to state their posts as public or private.
-  * **1.1.3.5.** Users shall be able to send a collaboration request for a public post that is in "Seeking for Collaborators" stage.
-  * **1.1.3.6.** Posters shall be able to send an invitation to another user to contribute on the post they created that is in "Seeking for Collaborators" stage.
-  * **1.1.3.7.** Members shall be able to open a poll for inviting new users to collaborate on a post that is in "Seeking for Collaborators" stage.
+  * **1.1.3.5.** Users shall be able to send a collaboration request for a public post that is in the "Seeking for Collaborators" stage.
+  * **1.1.3.6.** Posters shall be able to send an invitation to another user to contribute to the post they created that is in the "Seeking for Collaborators" stage.
+  * **1.1.3.7.** Members shall be able to open a poll for inviting new users to collaborate on a post that is in the "Seeking for Collaborators" stage.
 * #### 1.1.4. Project Management System
   * **1.1.4.1.** Users shall be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
-  * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline and type.
+  * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline, and type.
   * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
   * **1.1.4.4.** Posters shall be able to change the stage of the post.
   * **1.1.4.5.** Members shall be able to state what they are currently working on.
 * #### 1.1.5. Profile System
   * **1.1.5.1.** Users shall be able to edit profile information such as photo, personal info or email address.
-  * **1.1.5.2.** Users shall be able to provide these informations manually or by linking their Google Scholar or ResearchGate accounts
+  * **1.1.5.2.** Users shall be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
     * **1.1.5.2.1.** Research area
     * **1.1.5.2.2.** Recent publications
     * **1.1.5.2.3.** Affiliation
@@ -57,47 +57,55 @@
   * **1.1.5.4.** Users shall be able to set their information either private or public.
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
-special issues, submission deadlines, and link to the CFP (call for papers) documents in this platform.
-     * **1.1.6.1.1.** Team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
+special issues, submission deadlines, and links to the CFP (call for papers) documents in this platform.
+     * **1.1.6.1.1.** The team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
      * **1.1.6.1.2.** The collaborators shall be able to track the deadline of submission, and the milestones set by the corresponding author (or the creator of the post).
-   * **1.1.6.2.** Collaborators shall be able to access submission document or article simultaneously.
+   * **1.1.6.2.** Collaborators shall be able to access submission documents or articles simultaneously.
    * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, and any other content.
 
 * #### 1.1.7. Search
    * **1.1.7.1.** Users shall be able to search the available content within the platform if they are looking for something specific
-   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search content concerning the research area, topic, scope and difficulty.
+   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search content concerning the research area, topic, scope, and difficulty.
    * **1.1.7.3.** Users shall be able to search the related keywords of a paper.
       * **1.1.7.1.1.** Users shall be able to find related posts with regards to the tags
 * #### 1.1.8. Follow
-   * **1.1.8.1.** Users shall be able to follow other users with public profile pages by freely.
-   * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending request.
+   * **1.1.8.1.** Users shall be able to follow other users with public profile pages freely.
+   * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending requests.
    * **1.1.8.3.** Users should be receiving notifications regarding the new posts by the users the user is following.
-   * **1.1.9.1.** User shall be able to unfollow other users, for instance if the user is not interested in the regarding profile pages.
+   * **1.1.9.1.** Users shall be able to unfollow other users, for instance, if the user is not interested in the profile pages.
 * #### 1.1.9. Profile Page  
-   * **1.1.9.1.** Users shall be able to view the public profiles of others users.
-   * **1.1.9.2.** Users shall be able to view the private profiles of others users if they are followed.
+   * **1.1.9.1.** Users shall be able to view the public profiles of other users.
+   * **1.1.9.2.** Users shall be able to view the private profiles of other users if they are followed.
    * **1.1.9.3.** Users shall be able to add ratings and comments to other users' profiles.
    * **1.1.9.4.** Users shall be able to set their information either private or public.
 
 * #### 1.1.10. Project Page:
-   * **1.1.10.1.** Project Coordinator(s) shall be able to provide the information regarding project manually or by linking project's github 
-     * **1.1.10.1.2.** Description 
-     * **1.1.10.1.4.** Collaboration qualifications
+   * **1.1.10.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
+     * **1.1.10.1.1.** The coordinator shall be able to provide his/her project's title. 
+     * **1.1.10.1.2.** The coordinator shall be able to provide his/her project's description.
+     * **1.1.10.1.3.** The coordinator shall be able to provide his/her project's type such as conference, the project for an institution or journal.
+     * **1.1.10.1.4.** The coordinator shall be able to provide his/her project's tags.
+     * **1.1.10.1.5.** The coordinator shall be able to provide his/her project's due date.
+     * **1.1.10.1.6.** The coordinator shall be able to provide his/her project's accessibility.
+     * **1.1.10.1.7.** The coordinator shall be able to provide his/her project's state such as Seeking For Collaborators, In Progress.
+     * **1.1.10.1.8.** The coordinator shall be able to provide his/her project's collaborators.
+
+  
 
 ### 1.2. System Requirements
 * #### 1.2.1. Search Engine
   *  **1.2.1.1** The system shall provide a search engine that supports basic and advanced search.
       * **1.2.1.1.1** Basic search shall support searching with name and tag.
-      *  **1.2.1.1.2** Advanced search shall support searching with institution, rating and skills for user; project stage, due date and linked event for projects; date, submission deadline, location and type for events.
-  *  **1.2.1.2** Search engine shall support searching among user profiles, projects and events.
-    * **1.2.1.2.1** Search results shall include public and followed profiles.
+      *  **1.2.1.1.2** Advanced search shall support searching with the institution, rating, and skills for the user; project stage, due date and linked event for projects; date, submission deadline, location and type for events.
+  *  **1.2.1.2** Search engine shall support searching among user profiles, projects, and events.
+    * **1.2.1.2.1** Search results shall include the public and followed profiles.
     *  **1.2.1.2.2** Search results shall include public projects.
   * **1.2.1.3** Search engine shall support semantic search.
     * **1.2.1.3.1** Related content about the search keywords shall be included in search results.
     
 * #### 1.2.2. Recommendation
-  * **1.2.2.1** System shall support recommendation system to provide related content to users.
-    * **1.2.2.1.1** Recommendation system shall be based on users' previous projects, interest areas, ratings and skills.
+  * **1.2.2.1** System shall support a recommendation system to provide related content to users.
+    * **1.2.2.1.1** Recommendation system shall be based on users' previous projects, interest areas, ratings, and skills.
     * **1.2.2.1.2** System shall recommend possible collaborators to project creators.
     *  **1.2.2.1.3** System shall provide possible project recommendations to users.
     
@@ -126,7 +134,7 @@ special issues, submission deadlines, and link to the CFP (call for papers) docu
       * **2.2.1.1** Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
       * **2.2.1.2** Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
   * #### 2.2.2 Data Transfers
-      * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if processing is being done by a third party.
+      * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if the processing is being done by a third party.
   * #### 2.2.3 Consent
       * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
 ### 2.3.Safety Requirements
