@@ -60,7 +60,6 @@
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
 special issues, submission deadlines, and links to the CFP (call for papers) documents in this platform.
      * **1.1.6.1.1.** The team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
-     * **1.1.6.1.2.** The collaborators shall be able to track the deadline of submission, and the milestones set by the corresponding author (or the creator of the post).
    * **1.1.6.2.** Collaborators shall be able to access submission documents or articles simultaneously.
    * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, and any other content.
 
