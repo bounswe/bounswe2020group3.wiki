@@ -43,7 +43,7 @@
   * **1.1.3.6.** Posters shall be able to send an invitation to another user to contribute to the post they created that is in the "Seeking for Collaborators" stage.
   * **1.1.3.7.** Members shall be able to open a poll for inviting new users to collaborate on a post that is in the "Seeking for Collaborators" stage.
 * #### 1.1.4. Project Management System
-  * **1.1.4.1.** Users shall be able share and monitor the submission document, codes, and any other related materials for the projects they are collaborating on.
+  * **1.1.4.1.** Users shall be able share and monitor the submission document, codes, and any other related file for the projects they are collaborating on.
   * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline, and type.
   * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
   * **1.1.4.4.** Posters shall be able to change the stage of the post.
