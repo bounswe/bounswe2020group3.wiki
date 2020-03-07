@@ -28,10 +28,10 @@
 * #### 1.1.2. Registration and Sign in
   * **1.1.2.1.**  Users shall be able to provide unique email address, password, full name of the user.
   * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
-  * **1.1.2.2.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
-  * **1.1.2.2.**  Users shall be able to sign in using an email addresses and a password.
-  * **1.1.2.2.**  Users shall be able to agree to Terms of Service and Privacy Policy.
-  * **1.1.2.2.**  Users shall be able to retrieve their password to their given e-mail, should they press the    button of "forgot your password”.
+  * **1.1.2.3.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
+  * **1.1.2.4.**  Users shall be able to sign in using an email addresses and a password.
+  * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy.
+  * **1.1.2.6.**  Users shall be able to retrieve their password to their given e-mail, should they press the    button of "forgot your password”.
 
 * #### 1.1.3. Collaboration on Projects
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
