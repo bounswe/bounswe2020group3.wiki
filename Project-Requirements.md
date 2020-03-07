@@ -3,7 +3,7 @@
 * **Guest** : The user who is only able to view the profiles that are public
 * **History** : The combination of the posts the user was posting and the collaborations the user made.
 * **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
-* **Work** : The work the user made, which can be papers, project, etc.
+* **Work** : The work the user made, which can be papers, projects, etc.
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
 * **Poster** : The one who posted a certain post.
 * **Search** : Simple engine with which you can search for and find profiles and the projects.
@@ -65,10 +65,13 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
    * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, and any other content.
 
 * #### 1.1.7. Search
-   * **1.1.7.1.** Users shall be able to search the available content within the platform if they are looking for something specific
-   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search content concerning the research area, topic, scope, and difficulty.
-   * **1.1.7.3.** Users shall be able to search the related keywords of a paper.
-      * **1.1.7.1.1.** Users shall be able to find related posts with regards to the tags
+   * **1.1.7.1.** Users shall be able to search the available content such as events, papers, conferences within the platform if they are looking for something specific.
+   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search for content concerning the research area, topic, scope, and difficulty.
+   * **1.1.7.3.** Users shall be able to search for a paper or project that is only public, with related keywords.
+   * **1.1.7.4.** Users shall be able to find related posts with regards to the title, tags, collaborators, type of posts/projects.
+   * **1.1.7.5** Users shall be able to search for a paper or project with filter criteria such as due date, accessibility, state, type, collaborators.
+
+
 * #### 1.1.8. Follow
    * **1.1.8.1.** Users shall be able to follow other users with public profile pages freely.
    * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending requests.
@@ -84,14 +87,14 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
    * **1.1.10.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
      * **1.1.10.1.1.** The coordinator shall be able to provide his/her project's title. 
      * **1.1.10.1.2.** The coordinator shall be able to provide his/her project's description.
-     * **1.1.10.1.3.** The coordinator shall be able to provide his/her project's type such as conference, the project for an institution or journal.
+     * **1.1.10.1.3.** The coordinator shall be able to provide his/her type of project that what project is for, such as conference, the project for an institution or journal.
      * **1.1.10.1.4.** The coordinator shall be able to provide his/her project's tags.
      * **1.1.10.1.5.** The coordinator shall be able to provide his/her project's due date.
      * **1.1.10.1.6.** The coordinator shall be able to provide his/her project's accessibility.
      * **1.1.10.1.7.** The coordinator shall be able to provide his/her project's state such as Seeking For Collaborators, In Progress.
      * **1.1.10.1.8.** The coordinator shall be able to provide his/her project's collaborators.
 
-  
+
 
 ### 1.2. System Requirements
 * #### 1.2.1. Search Engine
