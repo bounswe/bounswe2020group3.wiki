@@ -17,7 +17,7 @@
 * **Work** : The work the user made, which can be papers, projects, etc.
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
 * **Poster** : The one who posted a certain post.
-* **Search** : Simple engine with which you can search for and find profiles and the projects.
+* **Search Engine** : A search tool which guests and users search content with keywords. Also contains advanced search with filters.
 * **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Team** : A group of people who are working for the same goal, such as projects or papers.
 * **Public** : The data about the one that can be seen by anyone.
