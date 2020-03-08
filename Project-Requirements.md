@@ -25,6 +25,7 @@
 * **Member** : A member of the team working on the same project.
 * **Description** : The content describes the mechanism and the policy of the regarding the project
 * **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
+* **Event** : Journal submission activities, academic conferences, funded projects (e.g [Tubitak Projects](https://www.tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari) ).
 
 
 
