@@ -99,11 +99,7 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
    * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending requests.
    * **1.1.8.3.** Users should be receiving notifications regarding the new posts by the users the user is following.
    * **1.1.9.1.** Users shall be able to unfollow other users, for instance, if the user is not interested in the profile pages.
-* #### 1.1.9. Profile Page  
-   * **1.1.9.1.** Users shall be able to view the public profiles of other users.
-   * **1.1.9.2.** Users shall be able to view the private profiles of other users if they are followed.
-   * **1.1.9.3.** Users shall be able to add ratings and comments to other users' profiles.
-   * **1.1.9.4.** Users shall be able to set their information either private or public.
+
 
 * #### 1.1.10. Project Page:
    * **1.1.10.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
