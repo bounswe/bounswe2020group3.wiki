@@ -62,10 +62,10 @@
   * **1.1.4.5.** Members shall be able to state what they are currently working on.
 * #### 1.1.5. Profile System
   * **1.1.5.1.** Users shall be able to edit profile information such as photo, personal info or email address.
-    * **1.1.5.1.1.** Photo(s)
-    * **1.1.5.1.2.** Gender
-    * **1.1.5.1.3.** Age
-    * **1.1.5.1.4.** Interests
+    * **1.1.5.1.1.** Users shall be able to change or add new photos for their profiles
+    * **1.1.5.1.2.** Users shall be able to specify their biological gender with one of the given next: 'male','female','do not want to share'
+    * **1.1.5.1.3.** Users shall be able to decide whether to give the information of their age or not
+    * **1.1.5.1.4.** Users shall be able to share their interests in their profiles.
   * **1.1.5.2.** Users shall be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
     * **1.1.5.2.1.** Research area
     * **1.1.5.2.2.** Recent publications
