@@ -153,5 +153,5 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
   * #### 2.2.3 Consent
       * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
 ### <a name="2-3-Safety-Requirements"></a> 2.3.Safety Requirements
-### 2.1.Platform
-   * **2.1.1.** The platform shall support the W3C Activity Streams protocol so that the activities on the platform are expressed as a stream
+### <a name="2-4-Platform-Requirements"></a> 2.4.Platform Requirements
+   * **2.4.1.** The platform shall support the W3C Activity Streams protocol.
