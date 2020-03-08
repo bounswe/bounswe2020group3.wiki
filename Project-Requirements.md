@@ -76,8 +76,12 @@
     * **1.1.5.2.4.** Expertise
   * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
   * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
-  * **1.1.5.5.** Users shall be able to report a complain about another user.
-  * **1.1.5.6.** Users shall be able to follow/unfollow other users.
+  * **1.1.5.5.** Profiles shall be able to be reported for various reasons.
+    * **1.1.5.5.1.** Disturbing other users.
+    * **1.1.5.5.2.** Sharing unrelated or disturbing posts
+    * **1.1.5.5.3.** Spam
+    * **1.1.5.5.4.** Fake Profile
+    * **1.1.5.5.5.** Stolen Account
 
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
