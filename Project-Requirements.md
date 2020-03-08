@@ -66,25 +66,11 @@
     * **1.1.5.1.2.** Users shall be able to specify their biological gender with one of the given next: 'male','female','do not want to share'
     * **1.1.5.1.3.** Users shall be able to decide whether to give the information of their age or not
     * **1.1.5.1.4.** Users shall be able to share their interests in their profiles.
-  * **1.1.5.2.** Users shall be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
-    * **1.1.5.2.1.** Research area
-    * **1.1.5.2.2.** Recent publications
-    * **1.1.5.2.3.** Affiliation
-    * **1.1.5.2.3.** Bio
-    * **1.1.5.2.4.** Expertise
+  * **1.1.5.2.** Users shall be able to provide the information regarding expertise, bio, affiliation, recent publications, research area manually or by linking their Google Scholar or ResearchGate accounts
   * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
   * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
-  * **1.1.5.5.** Profiles shall be able to be reported for various reasons.
-    * **1.1.5.5.1.** Disturbing other users.
-    * **1.1.5.5.2.** Sharing unrelated or disturbing posts
-    * **1.1.5.5.3.** Spam
-    * **1.1.5.5.4.** Fake Profile
-    * **1.1.5.5.5.** Stolen Account
+  * **1.1.5.5.** Profiles shall be able to be reported for various reasons given next:Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
   * **1.1.5.6.** Users shall be able to decide existence of the certain sections: Whether it shall appear on the profile
-    * **1.1.5.6.1.** Bio
-    * **1.1.5.6.2.** Affiliation
-    * **1.1.5.6.3.** Age
-    * **1.1.5.6.4.** Interests
 
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
