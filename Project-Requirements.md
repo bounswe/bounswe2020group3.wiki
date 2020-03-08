@@ -23,6 +23,7 @@
 * **File** : The material that is a part of a certain project.
 * **Search Engine** : A search tool which guests and users search content with keywords. Also contains advanced search with filters.
 * **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
+* **Filter** : Detailed search criterion used in advanced search.
 * **Event** : Journal submission activities, academic conferences, funded projects (e.g [Tubitak Projects](https://www.tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari) ).
 * **Public** : The content that can be reached by anyone.
 * **Private** : The content that can be reached only by the ones who are allowed.
