@@ -12,7 +12,7 @@
 ## <a name="Glossary"></a> Glossary
 * **Guest User** : The user who is only able to view the profiles that are public
 * **Registered User** : The user who is registered to the system. **User** in the rest of glossary and requirements imply registered user.
-* **Project Creator (Poster) ** : The user who created a certain project.
+* **Project Creator (Poster)** : The user who created a certain project.
 * **Member** : Users that collaborate on a certain project.
 * **Team** : A group of members.
 * **Teammate** : The relation between two members.
