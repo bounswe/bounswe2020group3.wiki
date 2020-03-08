@@ -97,7 +97,7 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
 * #### 1.1.8. Follow
    * **1.1.8.1.** Users shall be able to follow other users with public profile pages freely.
    * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending requests.
-   * **1.1.8.3.** Users should be receiving notifications regarding the new posts by the users the user is following.
+   * **1.1.8.3.** Users shall be having the latest activities of the one that is followed by the user on his/her feed.
    * **1.1.8.4.** Users shall be able to unfollow other users, for instance, if the user is not interested in the profile pages.
 
 
