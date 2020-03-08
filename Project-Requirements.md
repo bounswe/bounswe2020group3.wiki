@@ -10,7 +10,7 @@
 
 
 ## <a name="Glossary"></a> Glossary
-* **Registered User** : The user who is registered to the system.
+* **Registered User** : The user who is registered to the system. **User** in requirements imply registered user.
 * **Guest User** : The user who is only able to view the profiles that are public
 * **History** : The combination of the posts the user was posting and the collaborations the user made.
 * **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
