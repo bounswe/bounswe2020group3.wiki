@@ -70,7 +70,7 @@
   * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
   * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
   * **1.1.5.5.** Profiles shall be able to be reported for various reasons given next:Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
-  * **1.1.5.6.** Users shall be able to decide existence of the certain sections: Whether it shall appear on the profile
+  * **1.1.5.6.** Users shall be able to decide whether it shall appear on the profile of the certain sections: Bio, Age, Gender, Affiliations
 
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
