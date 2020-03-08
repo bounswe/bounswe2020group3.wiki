@@ -32,7 +32,7 @@
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
 ### <a name="1-1-User-Requirements"></a> 1.1. User Requirements
 * #### 1.1.1.Guest User
-  * **1.1.1.1.** Guests shall be able to system.
+  * **1.1.1.1.** Guests shall be able to register to the system.
   * **1.1.1.2.** Guests shall be able to search for  users, papers or projects.
   * **1.1.1.3.** Guests shall be able to see upcoming events, project titles and descriptions.
   * **1.1.1.4.** Guests shall be able to see public profile pages.
