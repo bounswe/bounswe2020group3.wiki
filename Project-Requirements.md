@@ -1,6 +1,12 @@
 ## Table Of Contents
 * [Glossary](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#Glossary)
 * [1. Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-Functional-Requirements)
+  * [1.1 User Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-1-User-Requirements)
+  * [1.2 System Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-2-System-Requirements)
+* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-Non-Functional-Requirements)
+  * [2.1 Performance Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-1-Performance-Requirements)
+  * [2.2 Security Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-2-Security-Requirements)
+  * [2.3 Safety Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-3-Safety-Requirements)
 
 
 ## <a name="Glossary"></a> Glossary
@@ -23,7 +29,7 @@
 
 
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
-### 1.1. User Requirements
+### <a name="1-1-User-Requirements"></a> 1.1. User Requirements
 * #### 1.1.1.Guest User
   * **1.1.1.1.** Guests shall be able to register by directing them to the registration page.
   * **1.1.1.2.** Guests shall be able to search for  users, papers or projects.
@@ -101,7 +107,7 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
 
 
 
-### 1.2. System Requirements
+### <a name="1-2-System-Requirements"></a> 1.2. System Requirements
 * #### 1.2.1. Search Engine
   *  **1.2.1.1** The system shall provide a search engine that supports basic and advanced search.
       * **1.2.1.1.1** Basic search shall support searching with name and tag.
@@ -136,9 +142,9 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
   * **1.2.5.3** System shall provide a text editor to edit project files.
   * **1.2.5.4** System shall ensure that each uploaded file will be less than 5MB.
   * **1.2.5.5** System shall ensure that private projects are visible only to collaborators.
- ## 2. Non-Functional Requirements
-### 2.1.Performance Requirements
-### 2.2.Security Requirements
+ ## <a name="2-Non-Functional-Requirements"></a> 2. Non-Functional Requirements
+### <a name="2-1-Performance-Requirements"></a> 2.1.Performance Requirements
+### <a name="2-2-Security-Requirements"></a> 2.2.Security Requirements
   * #### 2.2.1  Limitation of purpose, data and storage
       * **2.2.1.1** Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
       * **2.2.1.2** Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
@@ -146,6 +152,6 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
       * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if the processing is being done by a third party.
   * #### 2.2.3 Consent
       * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
-### 2.3.Safety Requirements
+### <a name="2-3-Safety-Requirements"></a> 2.3.Safety Requirements
 ### 2.1.Platform
    * **2.1.1.** The platform shall support the W3C Activity Streams protocol so that the activities on the platform are expressed as a stream
