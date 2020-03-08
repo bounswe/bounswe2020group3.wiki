@@ -1,4 +1,9 @@
-## Glossary
+## Table Of Contents
+* [Glossary](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#Glossary)
+* [1. Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-Functional-Requirements)
+
+
+## <a name="Glossary"></a> Glossary
 * **Basic user** : The user who is registered to the system which can have basic attributes of the platform.
 * **Guest** : The user who is only able to view the profiles that are public
 * **History** : The combination of the posts the user was posting and the collaborations the user made.
@@ -17,7 +22,7 @@
 * **Alpha** : The test releases of the project or paper
 
 
-## 1. Functional Requirements
+## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
 ### 1.1. User Requirements
 * #### 1.1.1.Guest User
   * **1.1.1.1.** Guests shall be able to register by directing them to the registration page.
