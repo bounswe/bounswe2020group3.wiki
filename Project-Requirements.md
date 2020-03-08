@@ -32,20 +32,18 @@
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
 ### <a name="1-1-User-Requirements"></a> 1.1. User Requirements
 * #### 1.1.1.Guest User
-  * **1.1.1.1.** Guests shall be able to register by directing them to the registration page.
+  * **1.1.1.1.** Guests shall be able to system.
   * **1.1.1.2.** Guests shall be able to search for  users, papers or projects.
   * **1.1.1.3.** Guests shall be able to see upcoming events, project titles and descriptions.
-  * **1.1.1.4.** Guests shall be able to see public profile pages to get info about other profiles, but not be able to follow, message, comment or rate any registered user.
-  * **1.1.1.5.** Guests shall not be able to comment or rate  any paper or project.
-  * **1.1.1.6.** Guests shall not be able to send collaboration request to any paper or project.
-
-* #### 1.1.2. Registration and Sign in
-  * **1.1.2.1.**  Users shall  provide a unique email address, password, the full name of the user.
+  * **1.1.1.4.** Guests shall be able to see public profile pages.
+ 
+  * #### 1.1.2. Registration and Sign in
+  * **1.1.2.1.**  Users shall  provide a unique email address, a secure enough password and full name, while registering.
   * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
-  * **1.1.2.3.**  Users shall be able to sign up with their LinkedIn/Google/Facebook accounts.
+  * **1.1.2.3.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
   * **1.1.2.4.**  Users shall be able to sign in using an email address and a password.
-  * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy.
-  * **1.1.2.6.**  Users shall be able to retrieve their password to their given e-mail, should they press the button of "forgot your password”.
+  * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
+  * **1.1.2.6.**  Users shall be able to retrieve their forgotten password.
 
 * #### 1.1.3. Collaboration on Projects
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
