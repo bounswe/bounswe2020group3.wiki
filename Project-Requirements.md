@@ -81,11 +81,13 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
    * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, calendars, data sets and related texts.
 
 * #### 1.1.7. Search
-   * **1.1.7.1.** Users shall be able to search the available content such as events, papers, conferences within the platform if they are looking for something specific.
-   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to search for content concerning the research area, topic, scope, and difficulty.
-   * **1.1.7.3.** Users shall be able to search for a paper or project that is only public, with related keywords.
-   * **1.1.7.4.** Users shall be able to find related posts with regards to the title, tags, collaborators, type of posts/projects.
-   * **1.1.7.5** Users shall be able to search for a paper or project with filter criteria such as due date, accessibility, state, type, collaborators.
+   * **1.1.7.1.** Guests and users shall be able to search events, projects and other users with the search engine.
+   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to customize the search with filters.
+   * **1.1.7.3.** Users shall be able to sort search results 
+     * **1.1.7.3.1** Users shall be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
+     * **1.1.7.3.2** Users shall be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
+     * **1.1.7.3.3** Users shall be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
+
 
 
 * #### 1.1.8. Follow
