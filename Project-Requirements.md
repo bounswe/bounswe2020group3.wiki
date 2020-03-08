@@ -10,22 +10,23 @@
 
 
 ## <a name="Glossary"></a> Glossary
-* **Registered User** : The user who is registered to the system. **User** in requirements imply registered user.
 * **Guest User** : The user who is only able to view the profiles that are public
-* **Team** : A group of users who are collaborating on the same project.
-* **Project Creator** : The one who created a certain project.
+* **Registered User** : The user who is registered to the system. **User** in the rest of glossary and requirements imply registered user.
+* **Project Creator** : The user who created a certain project.
 * **Member** : Users that collaborate on a certain project.
+* **Team** : A group of members.
+* **Teammate** : The relation between two members.
 * **Project Coordinators** : Members with the highest rank on a certain project.
-* **Teammate** : The relation between two users that collaborates on the same project.
 * **Profile Page** : A page that stores information about a certain user.
+* **Workspace** : The environment where members perform collaboration within a project.
 * **Description** : The content describes the mechanism and the policy of the regarding the project
-* **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
+* **File** : The material that is a part of a certain project.
 * **Search Engine** : A search tool which guests and users search content with keywords. Also contains advanced search with filters.
 * **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
-* **Work** : The work the user made, which can be papers, projects, etc.
 * **Event** : Journal submission activities, academic conferences, funded projects (e.g [Tubitak Projects](https://www.tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari) ).
 * **Public** : The content that can be reached by anyone.
 * **Private** : The content that can be reached only by the ones who are allowed.
+* **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
 
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
 ### <a name="1-1-User-Requirements"></a> 1.1. User Requirements
