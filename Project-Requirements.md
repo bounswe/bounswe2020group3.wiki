@@ -117,7 +117,7 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
      * **1.1.9.1.4.** The coordinator shall be able to provide his/her project's tags.
      * **1.1.9.1.5.** The coordinator shall be able to provide his/her project's due date.
      * **1.1.9.1.6.** The coordinator shall be able to provide his/her project's accessibility.
-     * **1.1.9.1.7.** The coordinator shall be able to provide his/her project's state such as Seeking For Collaborators, In Progress.
+     * **1.1.9.1.7.** The coordinator shall be able to provide his/her project's state such as Open For Collaborators or Seeking For Collaborators, In Progress.
      * **1.1.9.1.8.** The coordinator shall be able to provide his/her project's collaborators.
 
 
