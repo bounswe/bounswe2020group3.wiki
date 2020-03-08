@@ -67,9 +67,9 @@
     * **1.1.5.1.3.** Users shall be able to decide whether to give the information of their age or not
     * **1.1.5.1.4.** Users shall be able to share their interests in their profiles.
   * **1.1.5.2.** Users shall be able to provide the information regarding expertise, bio, affiliation, recent publications, research area manually or by linking their Google Scholar or ResearchGate accounts
-  * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
+  * **1.1.5.3.** Users shall be able to add ratings and comments to their current or previous teammates.
   * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
-  * **1.1.5.5.** Profiles shall be able to be reported for various reasons given next:Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
+  * **1.1.5.5.** Users shall be able to be report other user profiles for these reasons: Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
   * **1.1.5.6.** Users shall be able to decide whether it shall appear on the profile of the certain sections: Bio, Age, Gender, Affiliations
 
 * #### 1.1.6. Platform
