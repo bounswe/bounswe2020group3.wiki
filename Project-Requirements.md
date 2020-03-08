@@ -12,22 +12,20 @@
 ## <a name="Glossary"></a> Glossary
 * **Registered User** : The user who is registered to the system. **User** in requirements imply registered user.
 * **Guest User** : The user who is only able to view the profiles that are public
-* **History** : The combination of the posts the user was posting and the collaborations the user made.
-* **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
-* **Work** : The work the user made, which can be papers, projects, etc.
+* **Team** : A group of users who are collaborating on the same project.
+* **Project Creator** : The one who created a certain project.
+* **Member** : Users that collaborate on a certain project.
+* **Project Coordinators** : Members with the highest rank on a certain project.
+* **Teammate** : The relation between two users that collaborates on the same project.
+* **Profile Page** : A page that stores information about a certain user.
+* **Description** : The content describes the mechanism and the policy of the regarding the project
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
-* **Poster** : The one who posted a certain post.
 * **Search Engine** : A search tool which guests and users search content with keywords. Also contains advanced search with filters.
 * **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
-* **Team** : A group of people who are working for the same goal, such as projects or papers.
-* **Public** : The data about the one that can be seen by anyone.
-* **Private** : The data about the one that can be seen only by the ones who are allowed.
-* **Member** : A member of the team working on the same project.
-* **Description** : The content describes the mechanism and the policy of the regarding the project
-* **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
+* **Work** : The work the user made, which can be papers, projects, etc.
 * **Event** : Journal submission activities, academic conferences, funded projects (e.g [Tubitak Projects](https://www.tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari) ).
-
-
+* **Public** : The content that can be reached by anyone.
+* **Private** : The content that can be reached only by the ones who are allowed.
 
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
 ### <a name="1-1-User-Requirements"></a> 1.1. User Requirements
