@@ -26,6 +26,8 @@
 * **Description** : The content describes the mechanism and the policy of the regarding the project
 * **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
 * **Alpha** : The test releases of the project or paper
+* **Following one** : Getting the recent activities of the one's on the user's feed, and to be able view the one's private information. To be able to follow one, either the one must have public info, or the user shall have his following request accepted. 
+
 
 
 ## <a name="1-Functional-Requirements"></a> 1. Functional Requirements
