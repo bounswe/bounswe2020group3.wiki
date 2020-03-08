@@ -62,12 +62,21 @@
   * **1.1.4.5.** Members shall be able to state what they are currently working on.
 * #### 1.1.5. Profile System
   * **1.1.5.1.** Users shall be able to edit profile information such as photo, personal info or email address.
+    * **1.1.5.1.1.** Photo(s)
+    * **1.1.5.1.2.** Gender
+    * **1.1.5.1.3.** Age
+    * **1.1.5.1.4.** Interests
   * **1.1.5.2.** Users shall be able to provide these information manually or by linking their Google Scholar or ResearchGate accounts
     * **1.1.5.2.1.** Research area
     * **1.1.5.2.2.** Recent publications
     * **1.1.5.2.3.** Affiliation
+    * **1.1.5.2.3.** Bio
+    * **1.1.5.2.4.** Expertise
   * **1.1.5.3.** Users shall be able to add ratings and comments to other users' profiles.
-  * **1.1.5.4.** Users shall be able to set their information either private or public.
+  * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
+  * **1.1.5.5.** Users shall be able to report a complain about another user.
+  * **1.1.5.6.** Users shall be able to follow/unfollow other users.
+
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
 special issues, submission deadlines, and links to the CFP (call for papers) documents in this platform.
