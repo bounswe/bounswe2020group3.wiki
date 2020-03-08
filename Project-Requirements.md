@@ -101,16 +101,17 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
    * **1.1.9.1.** Users shall be able to unfollow other users, for instance, if the user is not interested in the profile pages.
 
 
-* #### 1.1.10. Project Page:
-   * **1.1.10.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
-     * **1.1.10.1.1.** The coordinator shall be able to provide his/her project's title. 
-     * **1.1.10.1.2.** The coordinator shall be able to provide his/her project's description.
-     * **1.1.10.1.3.** The coordinator shall be able to provide his/her type of project that what project is for, such as conference, the project for an institution or journal.
-     * **1.1.10.1.4.** The coordinator shall be able to provide his/her project's tags.
-     * **1.1.10.1.5.** The coordinator shall be able to provide his/her project's due date.
-     * **1.1.10.1.6.** The coordinator shall be able to provide his/her project's accessibility.
-     * **1.1.10.1.7.** The coordinator shall be able to provide his/her project's state such as Seeking For Collaborators, In Progress.
-     * **1.1.10.1.8.** The coordinator shall be able to provide his/her project's collaborators.
+* #### 1.1.9. Project Page:
+   * **1.1.9.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
+     * **1.1.9.1.1.** The coordinator shall be able to provide his/her project's title. 
+     * **1.1.9.1.2.** The coordinator shall be able to provide his/her project's description.
+     * **1.1.9.1.3.** The coordinator shall be able to provide his/her type of project that what project is for, such as conference, the project for an institution or journal.
+     * **1.1.9.1.4.** The coordinator shall be able to provide his/her project's tags.
+     * **1.1.9.1.5.** The coordinator shall be able to provide his/her project's due date.
+     * **1.1.9.1.6.** The coordinator shall be able to provide his/her project's accessibility.
+     * **1.1.9.1.7.** The coordinator shall be able to provide his/her project's state such as Seeking For Collaborators, In Progress.
+     * **1.1.9.1.8.** The coordinator shall be able to provide his/her project's collaborators.
+
 
 
 
