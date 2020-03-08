@@ -82,10 +82,11 @@
     * **1.1.5.5.3.** Spam
     * **1.1.5.5.4.** Fake Profile
     * **1.1.5.5.5.** Stolen Account
-  * **1.1.5.6.** Users shall be able to decide the design of their own profiles
-    * **1.1.5.6.1.** Locations of the sections
-    * **1.1.5.6.2.** Size of the sections
-    * **1.1.5.6.3.** Existence of the sections: Shall it appear on the profile.
+  * **1.1.5.6.** Users shall be able to decide existence of the certain sections: Whether it shall appear on the profile
+    * **1.1.5.6.1.** Bio
+    * **1.1.5.6.2.** Affiliation
+    * **1.1.5.6.3.** Age
+    * **1.1.5.6.4.** Interests
 
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
