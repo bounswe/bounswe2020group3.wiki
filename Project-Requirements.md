@@ -10,8 +10,8 @@
 
 
 ## <a name="Glossary"></a> Glossary
-* **Basic user** : The user who is registered to the system which can have basic attributes of the platform.
-* **Guest** : The user who is only able to view the profiles that are public
+* **Registered User** : The user who is registered to the system.
+* **Guest User** : The user who is only able to view the profiles that are public
 * **History** : The combination of the posts the user was posting and the collaborations the user made.
 * **Profile** : A page that shows the last activities, the works and collaborations of the certain user, and also which can be designed as the user pleases.
 * **Work** : The work the user made, which can be papers, projects, etc.
@@ -25,8 +25,6 @@
 * **Member** : A member of the team working on the same project.
 * **Description** : The content describes the mechanism and the policy of the regarding the project
 * **Project Coordinator** : The members with the highest rank on a certain project, with adding or removing members.
-* **Alpha** : The test releases of the project or paper
-
 
 
 
