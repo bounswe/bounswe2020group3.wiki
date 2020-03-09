@@ -37,7 +37,7 @@
   * **1.1.1.3.** Guests shall be able to see upcoming events, project titles and descriptions.
   * **1.1.1.4.** Guests shall be able to see public profile pages.
  
-  * #### 1.1.2. Registration and Sign in
+* #### 1.1.2. Registration and Sign in
   * **1.1.2.1.**  Users shall  provide a unique email address, a secure enough password and full name, while registering.
   * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
   * **1.1.2.3.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
