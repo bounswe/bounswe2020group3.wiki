@@ -13,25 +13,26 @@
 * He graduated from Istanbul University Faculty of Medicine, which he entered in 1963, in first place in 1969. He went to Johns Hopkins University and then to the University of Texas at Dallas. Sancar colonized a gene called photolysis with his consultant Claud Rupert and propagated it at a very high rate in bacteria with his genetic engineering. The enzyme encoded by this gene repairs damaged DNA with ultraviolet lights. This discovery provided Aziz Sancar with a master's degree and then a doctorate (1977). With the development of technology today, he believes that he can do some research about DNA  using AI. He decided that he wants to start a project about the DNA sequence using AI at PaperLayer.
 
 ### Preconditions
- * He is a registered user in PaperLayer and he has some papers on it with some collaborators. He has a high rating point and many comments about their projects.
+  1. He is a registered user in PaperLayer 
+  2. He has some papers on it with some collaborators. 
+  3. He has a high rating point and many comments about their projects.
 
 ### Acceptance Criteria
 
- * Users can log into his account by providing their credentials. (1.1.2.1)
- * User can post their paper ideas/topics to collaborate with other academicians. (1.1.3.1)
- * Users can specify requirements for their academic collaboration posts. (1.1.3.2)
- * User can state their academic collaboration posts as public or private. (1.1.3.3)
- * Users can send an invitation to another user to contribute to a post. (1.1.3.5)
- * Users can search the available content within the platform if they are looking for something
- specific(1.1.7.1)
+ * 1.1.2.1 Users can log into his account by providing their credentials. 
+ * 1.1.3.1 User can post their paper ideas/topics to collaborate with other academicians. 
+ * 1.1.3.3 Users can specify requirements for their academic collaboration posts. 
+ * 1.1.3.4 User can state their academic collaboration posts as public or private. 
+ * 1.1.3.6 Users can send an invitation to another user to contribute to a post. 
+ * 1.1.7.1 Users can search events, projects and other users with the search engine.
 
 ### Scenario
 
- * He logs into his account.
- * He clicks ‘create a project’ button on the home page.
- * He specifies the requirements which are title, description, the due date of the project and optional tags for his project on the project page.
- * He uses a search engine by filtering with some tags to select collaborators he wants to work with, he sees collaborators he wants or can work with and sends them a message and invitation link to work on the project.
- * He sets the accessibility of paper as public or private.
+  1. He logs into his account.
+  2. He clicks ‘create a project’ button on the home page.
+  3. He specifies the requirements which are title, description, the due date of the project and optional tags for his project on the project page.
+  4. He uses a search engine by filtering with some tags to select collaborators he wants to work with, he sees collaborators he wants or can work with and sends them a message and invitation link to work on the project.
+  5. He sets the accessibility of paper as public or private.
 
 
 
