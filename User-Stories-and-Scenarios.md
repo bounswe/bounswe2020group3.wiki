@@ -19,12 +19,12 @@
 
 ### Acceptance Criteria
 
- * 1.1.2.1 Users can log into his account by providing their credentials. 
- * 1.1.3.1 User can post their paper ideas/topics to collaborate with other academicians. 
- * 1.1.3.3 Users can specify requirements for their academic collaboration posts. 
- * 1.1.3.4 User can state their academic collaboration posts as public or private. 
- * 1.1.3.6 Users can send an invitation to another user to contribute to a post. 
- * 1.1.7.1 Users can search events, projects and other users with the search engine.
+ * 1.1.2.1 Users shall provide a unique email address, a secure enough password, and full name while registering.
+ * 1.1.3.1 Users shall be able to post their paper/project ideas/topics to collaborate with other users. 
+ * 1.1.3.3 Users shall be able to specify requirements for collaboration on their posts.
+ * 1.1.3.4 Users shall be able to state their posts as public or private.
+ * 1.1.3.6 Posters shall be able to send an invitation to another user to contribute to the post they created that is in the "Seeking for Collaborators" stage.
+ * 1.1.7.1  Guests and users shall be able to search events, projects and other users with the search engine.
 
 ### Scenario
 
