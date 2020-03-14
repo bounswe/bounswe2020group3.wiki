@@ -4,7 +4,7 @@
 ## Flow
 * After registered user entered the website PaperLayer, user logs into his/her account.
 
-![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page_last.v1.png)
 
 * After entering the user information and password, they are directed to the main page.
 
@@ -12,11 +12,11 @@
 
 * User clicks on '**Create a Project**' to create a new project from the menu on the main page.
 
-![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page_with_user_login.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Home_Page_with_user_login_last_v1.png)
 
 * On the project page, after the user fills in the blanks to specify the requirements, he/she can create a new project.
 
-![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Page.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Page_last_v1.png)
 
 ## Scenario 2
 >  Registered user ,Hakan, will search for a machine learning project and check its details. Later,he applies to collaborate.
