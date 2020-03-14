@@ -13,9 +13,9 @@
   He graduated from Istanbul University Faculty of Medicine, which he entered in 1963, in first place in 1969. He went to Johns Hopkins University and then to the University of Texas at Dallas. Sancar colonized a gene called photolysis with his consultant Claud Rupert and propagated it at a very high rate in bacteria with his genetic engineering. The enzyme encoded by this gene repairs damaged DNA with ultraviolet lights. This discovery provided Aziz Sancar with a master's degree and then a doctorate (1977). With the development of technology today, he believes that he can do some research about DNA  using AI. He decided that he wants to start a project about the DNA sequence using AI at PaperLayer.
 
 ### Preconditions
-  1. He is a registered user in PaperLayer 
-  2. He has some papers on it with some collaborators. 
-  3. He has a high rating point and many comments about their projects.
+  * He is a registered user in PaperLayer 
+  * He has some papers on it with some collaborators. 
+  * He has a high rating point and many comments about their projects.
 
 ### Acceptance Criteria
 
