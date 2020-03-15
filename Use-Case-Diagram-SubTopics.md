@@ -24,8 +24,14 @@
 ##  user interaction:
 * * add ratings and comments
 * * report other user profiles
-* * message(yok ama requirements a ekleyebiliriz)
+* * message(yok ama requirements a ekleyebiliriz)2
 	
+##  search:
+* * (extends) advanced search
+* * * customize the search with filters.
+* * sort user-related search results with alphabet order, connection with common teammates, rating.
+* * sort project-related search results with alphabet order, relation with users' interest.
+* * sort event-related search results with  alphabet order, date, submission deadline.
 
 # Guest User: 
  * Sign up
