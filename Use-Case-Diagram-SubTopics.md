@@ -44,11 +44,6 @@
 ## view post
 * * (includes) send a request with private info 
 
-## Profile
- * includes personal comment and rating from coming other user.
- * includes private or public profile.
- * edit profile info.(includes -> photo,gender,age,mail,interest
- * includes information regarding expertise, bio, affiliation, recent publications, research area manually or by linking their Google Scholar or ResearchGate accounts
 
 
 # Guest User: 
