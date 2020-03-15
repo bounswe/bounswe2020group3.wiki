@@ -24,7 +24,10 @@
 ##  user interaction:
 * * add ratings and comments
 * * report other user profiles
-* * message(yok ama requirements a ekleyebiliriz)2
+* * message(yok ama requirements a ekleyebiliriz)
+* * follow other users
+* * * (includes) send following request for those with private info
+* * unfollow
 	
 ##  search:
 * * (extends) advanced search
