@@ -6,6 +6,7 @@
 * *  post paper/project ideas/topics
 * * * Seek Collabartors
 * * * Set Requirements
+* * * Set title, description,tags
 * * * Set project private/public
 * * * add events, due dates
 * * * add milestone
