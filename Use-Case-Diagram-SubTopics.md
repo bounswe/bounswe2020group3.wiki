@@ -1,7 +1,7 @@
 # User:
 ##  Login:
 * *  Enter Credentials
-* * Retrieve Password
+* * Retrieve forgotten Password via email
 ##  Collaborate
 * *  post paper/project ideas/topics
 * * * Seek Collabartors
