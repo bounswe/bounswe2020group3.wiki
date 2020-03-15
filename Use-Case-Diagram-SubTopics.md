@@ -44,7 +44,8 @@
 * *  Suggest a new user to the current collabaration
 * *  view the project related files
 * *  share project related files
-* *  state what they are currently working on.
+* *  update project's data
+* * *  state what they are currently working on.
 ##  search:
 * * (extends) advanced search
 * * * customize the search with filters.
