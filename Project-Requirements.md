@@ -45,7 +45,7 @@
   * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
   * **1.1.2.6.**  Users shall be able to retrieve their forgotten password.
 
-* #### 1.1.3. Collaboration on Projects
+* #### 1.1.3. Project Creation and Gathering
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
   * **1.1.3.2.** Posters shall be able to set the stage of the post to "Seeking for Collaborators".
   * **1.1.3.3.** Users shall be able to specify requirements for collaboration on their posts.
@@ -53,7 +53,7 @@
   * **1.1.3.5.** Users shall be able to send a collaboration request for a public post that is in the "Seeking for Collaborators" stage.
   * **1.1.3.6.** Posters shall be able to send an invitation to another user to contribute to the post they created that is in the "Seeking for Collaborators" stage.
   * **1.1.3.7.** Members shall be able to create a suggestion for inviting new users if the project is in "Seeking for Collaborators" stage. 
-* #### 1.1.4. Project Management System
+* #### 1.1.4. Project Development
   * **1.1.4.1.** Users shall be able share and monitor the submission document, codes, and any other related file for the projects they are collaborating on.
   * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline, and type.
   * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
