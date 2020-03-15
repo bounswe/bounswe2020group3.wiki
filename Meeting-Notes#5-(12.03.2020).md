@@ -60,7 +60,7 @@ Location: BM A6
 | Creating class diagram            |    Ali Furkan, Hande, Yusuf, Yahya, Ramazan      |   15.03.2020   |
 | Creating one sequence diagram            |   Everyone     |  17.03.2020    |
 | Customer meeting will be uploaded to wiki            |     Yahya    |  17.03.2020    |
-|             |         |      |
+| Review requirements 1.1.3 and 1.1.4            | Ali Furkan        |17.03.2020      |
 |             |         |      |
 |             |         |      |
 |             |         |      |
