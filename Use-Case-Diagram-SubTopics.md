@@ -23,6 +23,7 @@
 * * share their interests
 * * set info as public or private
 ##  user interaction:
+* * view profile page
 * * add ratings and comments
 * * report other user profiles
 * * message(yok ama requirements a ekleyebiliriz)
