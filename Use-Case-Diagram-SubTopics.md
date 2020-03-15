@@ -5,6 +5,7 @@
 * * * enter password
 * * * check
 * * Retrieve forgotten Password via email
+* * * enter e mail
 ##  Collaborate
 * *  post paper/project ideas/topics
 * * * Seek Collabartors
