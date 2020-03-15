@@ -37,6 +37,9 @@
 * * sort project-related search results with alphabet order, relation with users' interest.
 * * sort event-related search results with  alphabet order, date, submission deadline.
 
+## view post
+* * (includes) send a request with private info 
+
 # Guest User: 
  * Sign up
 * * Use google scholar or research gate
