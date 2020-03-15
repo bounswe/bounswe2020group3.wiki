@@ -14,6 +14,12 @@
 * * * Suggest a new user to the current collabaration
 * * * monitor the project related files
 * * * share project related files
+* manage profile:
+
+	* * provide info About research Area.
+	
+	* * set info as public or private
+	
 
 # Guest User: 
  * Sign up
