@@ -1,9 +1,20 @@
 # User:
  * Login:
- ** Enter Credentials
- ** Retrieve Password
- *  post paper/project ideas/topics
- ** collaborate
+* *  Enter Credentials
+* * Retrieve Password
+* Collaborate
+* *  post paper/project ideas/topics
+* * * Seek Collabartors
+* * * Set Requirements
+* * * Set project private/public
+* * * add events, due dates
+* * * add milestone
+* * Accept or send a collaboration request
+* * * Suggest a new user to the current collabaration
+* * * monitor the project related files
+* * * share project related files
+
 # Guest User: 
  * Sign up
- ** Use google scholar or research gate
+* * Use google scholar or research gate
+
