@@ -1,6 +1,9 @@
 # User:
 ##  Login:
-* *  Enter Credentials
+* *  Enter Credentials(includes)
+* * * enter username
+* * * enter password
+* * * check
 * * Retrieve forgotten Password via email
 ##  Collaborate
 * *  post paper/project ideas/topics
