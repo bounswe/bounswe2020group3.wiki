@@ -26,14 +26,13 @@
 * * * provide with google scholar(extends)
 * * share their interests
 * * set info as public or private
-##  user interaction:
-* * view profile page
-* * add ratings and comments
-* * report other user profiles
-* * message(yok ama requirements a ekleyebiliriz)
-* * follow other users
-* * * (includes) send following request for those with private info
-* * unfollow
+##  view profile :
+* * (includes) send following request for those with private info
+* * add ratings and comments(e)
+* * report other user profiles(e)
+* * message(yok ama requirements a ekleyebiliriz)(e)
+* * follow the user(e)
+* * * unfollow(e)
 	
 ##  search:
 * * (extends) advanced search
