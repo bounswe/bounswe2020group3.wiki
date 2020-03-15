@@ -30,10 +30,12 @@
 * * message(yok ama requirements a ekleyebiliriz)(e)
 * * follow the user(e)
 * * * unfollow(e)
-## view project data
+## view project
 * * (includes) check collaboration
 * * update project data(e)
 * * * state what they are currently working on.(e)
+* * Suggest a new user(e)
+
 
 ## update project's settings
 * * (includes) check poster
@@ -45,8 +47,6 @@
 * * * includes check collaboration
 * * add new events, due dates
 * * add a new milestone
-## Suggest a new user to the current collabaration
-
 ##  search:
 * * (extends) advanced search
 * * * customize the search with filters.
