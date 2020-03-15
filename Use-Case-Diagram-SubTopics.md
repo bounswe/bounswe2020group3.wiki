@@ -41,7 +41,10 @@
 * *  change the stage of the post.	
 ## view project as a collaborator:
 * *  (includes) check collaboration
-* *  Suggest a new user to the current collabaration
+* *  Suggest a new user to the current collaboration
+* *  view deadlines
+* *  view milestones
+* *  view issues
 * *  view the project related files
 * *  share project related files
 * *  update project's data
