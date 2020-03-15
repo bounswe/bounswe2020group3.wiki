@@ -8,16 +8,19 @@
 * * * enter e mail
 ##  Collaborate
 * *  post paper/project ideas/topics
+* * * Seek Collabartors
 * * * Set Requirements
 * * * Set title, description,tags
 * * * Set project private/public
-* * * invite users
 * * * add events, due dates
 * * * add milestone
 * * * change the stage of the post.
 * * Accept or send a collaboration request
-
-##  edit profile:
+* * * Suggest a new user to the current collabaration
+* * * monitor the project related files
+* * * share project related files
+* * * state what they are currently working on.
+##  manage profile:
 * * change or add new photos for their profiles
 * * provide info About research Area, expertise, bio, affiliation, recent publications, research area manually.
 * * * provide with google scholar(extends)
@@ -30,23 +33,7 @@
 * * message(yok ama requirements a ekleyebiliriz)(e)
 * * follow the user(e)
 * * * unfollow(e)
-## view project
-* * (includes) check collaboration
-* * update project data(e)
-* * * state what they are currently working on.(e)
-* * Suggest a new user(e)
-
-
-## update project's settings
-* * (includes) check poster
-* * Change Requirements
-* * Change title, description,tags
-* * Change project private/public
-* * invite new users
-* * remove a collaborator
-* * * includes check collaboration
-* * add new events, due dates
-* * add a new milestone
+	
 ##  search:
 * * (extends) advanced search
 * * * customize the search with filters.
@@ -55,7 +42,14 @@
 * * sort event-related search results with  alphabet order, date, submission deadline.
 
 ## view post
-* * (includes) send a request to those with private info 
+* * (includes) send a request with private info 
+
+## Profile
+ * includes personal comment and rating from coming other user.
+ * includes private or public profile.
+ * edit profile info.(includes -> photo,gender,age,mail,interest
+ * includes information regarding expertise, bio, affiliation, recent publications, research area manually or by linking their Google Scholar or ResearchGate accounts
+
 
 # Guest User: 
  * Sign up
