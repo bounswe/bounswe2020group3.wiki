@@ -146,14 +146,24 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
   * **1.2.5.5** System shall ensure that private projects are visible only to collaborators.
  ## <a name="2-Non-Functional-Requirements"></a> 2. Non-Functional Requirements
 ### <a name="2-1-Performance-Requirements"></a> 2.1.Performance Requirements
-### <a name="2-2-Security-Requirements"></a> 2.2.Security Requirements
-  * #### 2.2.1  Limitation of purpose, data and storage
-      * **2.2.1.1** Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
-      * **2.2.1.2** Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
-  * #### 2.2.2 Data Transfers
-      * **2.2.2.1** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if the processing is being done by a third party.
-  * #### 2.2.3 Consent
-      * **2.2.3.1** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
-### <a name="2-3-Safety-Requirements"></a> 2.3.Safety Requirements
-### <a name="2-4-Platform-Requirements"></a> 2.4.Platform Requirements
-   * **2.4.1.** The platform shall support the W3C Activity Streams protocol.
+  * #### 2.1.1  Respond times should be less than 3 seconds.
+  * #### 2.1.2  The system should work 7/24 with no more than 1% downtime.
+### <a name="2-2-Legal Constraints"></a> 2.2.Legal Constraints
+  * #### 2.2.1  Not allowed the processing of personal data outside the legitimate purpose for which the personal data was collected.
+  * #### 2.2.2 Personal data shall be deleted once the legitimate purpose for which it was collected is fulfilled.
+  * #### 2.2.3 The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if the processing is being done by a third party.
+  * #### 2.2.4 Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
+### <a name="2-3-Security-Requirements"></a> 2.3.Security Requirements
+  * #### 2.3.1  Passwords should be encrypted with SHA-256.
+  * #### 2.3.2  System objects should be encrypted with MD5.
+  * #### 2.3.3  System should use HTTPS Protocol.
+  * #### 2.3.4  System should be backed up to AWS at the end of each day.
+### <a name="2-4-Portability-Requirements"></a> 2.4.Portability Requirements
+   * **2.4.1.** Mobile Application should support Android 6 or later.
+   * **2.4.2.** Mobile Browsers shall redirect to the mobile application.
+   * **2.4.3.** Web Application should support Chrome, Firefox, Safari or Opera.
+### <a name="2-5-Implementation-Requirements"></a> 2.5.Implementation-Requirements
+   * **2.5.1.** The application should be dockerized.
+   * **2.5.2.** The implementation of the system should follow W3C standards and W3C Activity Streams Protocol.
+   * **2.5.3.** There shall be a web platform and a native Android application that supports the same functionalities.
+   * **2.5.4.** The color designs of the platform will be made to improve the experience of color-blind people.
