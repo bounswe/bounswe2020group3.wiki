@@ -52,9 +52,9 @@
 ##  search:
 * * (extends) advanced search
 * * * customize the search with filters.
-* * sort user-related search results with alphabet order, connection with common teammates, rating.
-* * sort project-related search results with alphabet order, relation with users' interest.
-* * sort event-related search results with  alphabet order, date, submission deadline.
+* * sort user-related search results with alphabetical order, connection with common teammates, rating.
+* * sort project-related search results with alphabetical order, relation with users' interest.
+* * sort event-related search results with  alphabetical order, date, submission deadline.
 
 ## view post
 * * (includes) check permission 
