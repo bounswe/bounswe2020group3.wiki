@@ -5,7 +5,7 @@
 * [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
 * **Diagrams**
   * [Use Case Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram)
-  * [Class Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+  * [Class Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
   
 ### **:family:** Group Members
