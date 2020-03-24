@@ -3,7 +3,11 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements) 
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2020group3/wiki/User-Stories-and-Scenarios) 
 * [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+* **Diagrams**
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+  * [Class Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+  
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
