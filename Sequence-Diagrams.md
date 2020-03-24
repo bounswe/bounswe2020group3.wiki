@@ -15,3 +15,6 @@
 
 # Inviting user to a project
 ![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram18.png)
+
+# Messaging a user and suggesting him/her to a project.
+![SDiagram14](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.4.Message_Suggestion_Sequence.png)
