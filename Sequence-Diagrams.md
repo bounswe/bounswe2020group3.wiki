@@ -7,3 +7,5 @@
 # Update on project details
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram.png)
 
+# Inviting user to a project
+![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram18.png)
