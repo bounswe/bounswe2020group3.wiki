@@ -4,6 +4,12 @@
 # Viewing feeds and commenting user
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram12.png)
 
+# Guest user visiting profiles/projects
+![SDiagram13](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Sequence%20Diagram%201.3.png)
+
+# Project Creation
+![SDiagram15](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Sequence%20Diagram%201.5.png)
+
 # Update on project details
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram.png)
 
