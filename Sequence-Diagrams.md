@@ -1,2 +1,5 @@
 # Viewing feeds and commenting user
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram12.png)
+
+# Update on project details
+![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram.png)
