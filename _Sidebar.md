@@ -4,7 +4,7 @@
 * [User Stories and Scenarios](https://github.com/bounswe/bounswe2020group3/wiki/User-Stories-and-Scenarios) 
 * [Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
 * **Diagrams**
-  * [Use Case Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
   
