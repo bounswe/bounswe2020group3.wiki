@@ -11,7 +11,7 @@
 ![SDiagram15](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Sequence%20Diagram%201.5.png)
 
 # Update on project details
-![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram.png)
+![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram%20(1).png)
 
 # Inviting user to a project
 ![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram18.png)
