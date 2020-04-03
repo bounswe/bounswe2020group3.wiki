@@ -70,5 +70,7 @@ Location: Discord channel
 |   Content of mockup 2 will be changed and upload         |    Yahya, Ramazan, Mahir    |   07.04.2020   |
 |   Content of mockup 3 will be changed and upload         |    Hande    |   07.04.2020   |
 |   Mobile mockup will be created for scenario 1      |    Barış    |   07.04.2020   |
+|   Creating personal wiki page      |    Barış    |   07.04.2020   |
+|   Adding a favourite github repository      |    Barış    |   07.04.2020   |
 
 
