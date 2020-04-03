@@ -72,5 +72,6 @@ Location: Discord channel
 |   Mobile mockup will be created for scenario 1      |    Barış    |   07.04.2020   |
 |   Creating personal wiki page      |    Barış    |   07.04.2020   |
 |   Adding a favourite github repository      |    Barış    |   07.04.2020   |
+|   Adding Barış to list of members on readme and wiki    |    Barış    |   07.04.2020   |
 
 
