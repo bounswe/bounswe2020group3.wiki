@@ -38,12 +38,11 @@
   * **1.1.1.4.** Guests shall be able to see public profile pages.
  
 * #### 1.1.2. Registration and Sign in
-  * **1.1.2.1.**  Users shall  provide a unique email address, a secure enough password and full name, while registering.
-  * **1.1.2.2.**  Users shall be able to register with their institution email for academic accounts.
-  * **1.1.2.3.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
-  * **1.1.2.4.**  Users shall be able to sign in using an email address and a password.
-  * **1.1.2.5.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
-  * **1.1.2.6.**  Users shall be able to retrieve their forgotten password.
+  * **1.1.2.1.**  Users shall be able to register with a unique institution e-mail address, password, and full name.
+  * **1.1.2.2.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
+  * **1.1.2.3.**  Users shall be able to sign in using an email address and a password.
+  * **1.1.2.4.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
+  * **1.1.2.5.**  Users shall be able to retrieve their forgotten password.
 
 * #### 1.1.3. Project Creation and Gathering
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
