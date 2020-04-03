@@ -69,5 +69,6 @@ Location: Discord channel
 |   Opening a doodle for deciding project name         |    Barış    |   07.04.2020   |
 |   Content of mockup 2 will be changed and upload         |    Yahya, Ramazan, Mahir    |   07.04.2020   |
 |   Content of mockup 3 will be changed and upload         |    Hande    |   07.04.2020   |
+|   Mobile mockup will be created for scenario 1      |    Barış    |   07.04.2020   |
 
 
