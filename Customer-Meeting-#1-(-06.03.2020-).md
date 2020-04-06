@@ -11,7 +11,16 @@
 > No, post and project means the same. There won't be any additional post sharing system like a social media.
 
 **5.Will there be any restriction in uploaded files into projects such as 1MB, 10MB, 1GB ?**
-> Such restrictions are can set freely by you.
+> Such restrictions can be set freely by you.
 
 **6.Will users be logged in via other platforms such as "Login with Facebook, Linkedin, ResearchGate".**
 > There should be sign up/sign in options with Google and a user may attach his/her profile with Google Scholar and ResearchGate accounts. There is no need to support other platforms such as Facebook and Linkedin.
+
+**7. Will the project management done by a version control system like git or simultaneous document editing like google docs ?**
+> You don't need to implement a version control system, users will handle tracking of files.
+
+**8. Can a profile page be private in a way that details about the user only shown to his/her followers ?**
+> Yes, users shall be able to set their profile pages public or private. If private is chosen, follow request must be sent to view the profile page.
+
+**9. Will there be any versioning in projects such as semantic versioning ?**
+> No, you don't need to implement such versioning system, milestones will be enough to track progress.
