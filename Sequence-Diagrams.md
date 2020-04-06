@@ -23,7 +23,7 @@
 ![SDiagram142](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Message%20Sequence.png)
 
 # Viewing notifications and accepting/rejecting collaboration request
-![SDiagram110](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram_1.10.png)
+![SDiagram110](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram_1.10.1.png)
 
 # Searching users,projects and events
 ![SDiagram1.9](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram1.9.png)
