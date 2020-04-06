@@ -1,5 +1,5 @@
 # Follow User
-![SDiagram11](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/sequencediagram1.1.png)
+![SDiagram11](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/sequencediagram1.1%20(1).png)
 
 # Viewing feeds and commenting user
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram12.png)
