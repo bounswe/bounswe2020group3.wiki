@@ -75,16 +75,16 @@
   * **1.1.4.4.** Posters shall be able to change the state of the post.
   * **1.1.4.5.** Members shall be able to determine and specify the requirement of the project that they are assigned to.
 * #### 1.1.5. Profile System
-  * **1.1.5.1.** Users shall be able to edit profile information such as photo, personal info or email address.
+  * **1.1.5.1.** Users shall be able to edit their profile information.
     * **1.1.5.1.1.** Users shall be able to change or add new photos for their profiles
-    * **1.1.5.1.2.** Users shall be able to specify their biological gender with one of the given next: 'male','female','do not want to share'
+    * **1.1.5.1.2.** Users shall be able to change their shown biological gender with one of the given next: 'male','female','do not want to share'
     * **1.1.5.1.3.** Users shall be able to decide whether to give the information of their age or not
-    * **1.1.5.1.4.** Users shall be able to share their interests in their profiles.
+    * **1.1.5.1.4.** Users shall be able to share their interests unrelated to their academic profession such as cosmology, astrology in their profiles.
   * **1.1.5.2.** Users shall be able to provide the information regarding expertise, bio, affiliation, recent publications, research area manually or by linking their Google Scholar or ResearchGate accounts
   * **1.1.5.3.** Users shall be able to add ratings and comments to their current or previous teammates.
   * **1.1.5.4.** Users shall be able to set their information either private or public to all users.
   * **1.1.5.5.** Users shall be able to be report other user profiles for these reasons: Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
-  * **1.1.5.6.** Users shall be able to decide whether it shall appear on the profile of the certain sections: Bio, Age, Gender, Affiliations
+  * **1.1.5.6.** Users shall be able to decide whether it shall appear or be hidden on the profile page's certain sections: Bio, Age, Gender, Affiliations
 
 * #### 1.1.6. Platform
    * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
