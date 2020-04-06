@@ -1,5 +1,5 @@
 ## About Me
-Hi😎🤟.I am Furkan.I am junior student in Bogaziçi University at Computer Engineering Department.
+Hi😎🤟. I am Furkan. I am junior student in Bogaziçi University at Computer Engineering Department.
 
 ## Computer Skills
    * Java/Kotlin
