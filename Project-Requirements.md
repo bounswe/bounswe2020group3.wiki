@@ -104,22 +104,23 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
 
 
 * #### 1.1.8. Follow
-   * **1.1.8.1.** Users shall be able to follow other users with public profile pages freely.
-   * **1.1.8.2.** Users shall only be able to follow other users with private profile pages by sending requests.
-   * **1.1.8.3.** Users shall be having the latest activities of the one that is followed by the user on his/her feed.
-   * **1.1.8.4.** Users shall be able to unfollow other users, for instance, if the user is not interested in the profile pages.
+   * **1.1.8.1.** Users shall be able to follow other users with public profile pages.
+   * **1.1.8.2.** Users shall be able to send follow requests for private profile pages.
+   * **1.1.8.3.** Users with private profile pages shall be able to accept or decline the following requests.
+   * **1.1.8.4.** Users shall be able to keep track of the activities that belong to the followed users and collaborators.
+   * **1.1.8.5.** Users shall be able to unfollow other users.
 
 
 * #### 1.1.9. Project Page:
-   * **1.1.9.1.** Project Coordinator shall be able to provide the information regarding project manually or by linking the project's Github 
-     * **1.1.9.1.1.** The coordinator shall be able to provide his/her project's title. 
-     * **1.1.9.1.2.** The coordinator shall be able to provide his/her project's description.
-     * **1.1.9.1.3.** The coordinator shall be able to provide his/her type of project that what project is for, such as conference, the project for an institution or journal.
-     * **1.1.9.1.4.** The coordinator shall be able to provide his/her project's tags.
-     * **1.1.9.1.5.** The coordinator shall be able to provide his/her project's due date.
-     * **1.1.9.1.6.** The coordinator shall be able to provide his/her project's accessibility.
-     * **1.1.9.1.7.** The coordinator shall be able to provide his/her project's state such as Open For Collaborators or Seeking For Collaborators, In Progress.
-     * **1.1.9.1.8.** The coordinator shall be able to provide his/her project's collaborators.
+   * **1.1.9.1.** Project Coordinator shall be able to provide the information regarding project manually.
+     * **1.1.9.1.1.** The coordinator shall be able to provide the title of project. 
+     * **1.1.9.1.2.** The coordinator shall be able to provide the description of project.
+     * **1.1.9.1.3.** The coordinator shall be able to provide the type of project that what project is for, such as conference, the project for an institution or journal.
+     * **1.1.9.1.4.** The coordinator shall be able to provide the tags of project.
+     * **1.1.9.1.5.** The coordinator shall be able to provide the due date of project.
+     * **1.1.9.1.6.** The coordinator shall be able to provide the accessibility of project.
+     * **1.1.9.1.7.** The coordinator shall be able to provide the state of project such as Open For Collaborators or Seeking For Collaborators, In Progress.
+     * **1.1.9.1.8.** The coordinator shall be able to add people to the collaborators of project.
 
 
 
