@@ -14,13 +14,15 @@
   * [1.2 System Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-2-System-Requirements)
       * [1.2.1. Search Engine](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#121-search-engine)
       * [1.2.2. Recommendation](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#122-recommendation)
-      * [1.2.3 Notifications](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#123-notifications)
-      * [1.2.4 Profile Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#124-profile-page)
-      * [1.2.5 Project Structure](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#125-project-structure)
-* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-Non-Functional-Requirements)
-  * [2.1 Performance Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-1-Performance-Requirements)
-  * [2.2 Security Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-2-Security-Requirements)
-  * [2.3 Safety Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-3-Safety-Requirements)
+      * [1.2.3. Notifications](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#123-notifications)
+      * [1.2.4. Profile Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#124-profile-page)
+      * [1.2.5. Project Structure](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#125-project-structure)
+* [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-21performance-requirements)
+  * [2.1. Performance Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#2-1-Performance-Requirements)
+  * [2.2. Legal Constraints](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-22legal-constraints)
+  * [2.3. Security Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-23security-requirements)
+  * [2.4. Portability Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-24portability-requirements)
+  * [2.5. Implementation Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-25implementation-requirements)
 
 
 ## <a name="Glossary"></a> Glossary
@@ -139,19 +141,19 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
     * **1.2.2.1.2** System shall recommend possible collaborators to project creators.
     *  **1.2.2.1.3** System shall provide possible project recommendations to users.
     
-* #### 1.2.3 Notifications
+* #### 1.2.3. Notifications
   * **1.2.3.1** System shall provide notifications about user feeds and updates on projects and events.
     * **1.2.3.1.1** System shall notify users in case of follows, follow requests and ratings on their profiles.
     * **1.2.3.1.2** System shall notify users in case of project collaboration requests and updates on milestones, files and polls about collaborated projects. 
     * **1.2.3.1.3** System shall notify users in case of stage changes about followed and collaborated projects. 
 
-* #### 1.2.4 Profile Page
+* #### 1.2.4. Profile Page
   * **1.2.4.1** System shall provide personal profile pages to registered users.
   * **1.2.4.2** System shall ensure that private profile pages are displayed to followers.
   *  **1.2.4.3** System shall ensure that guest users can only view ten profile pages per day.
   *  **1.2.4.4** System should support fetching profile information from Google Scholar or ResearchGate.  
 
-* #### 1.2.5 Project Structure
+* #### 1.2.5. Project Structure
   * **1.2.5.1** Projects shall consist of stages "Open for collaborators", "In Progress", "Submitted to event", "Published".
   * **1.2.5.2** Projects should support stages "Cancelled", "Reopened".
   * **1.2.5.3** System shall provide a text editor to edit project files.
