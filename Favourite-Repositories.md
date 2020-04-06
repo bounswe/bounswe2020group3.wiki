@@ -91,7 +91,7 @@ _Mahir Efe KAYA_
 _Hande Karabul_
 
 
-_Baris Basmak_
+
 
 ## [React](https://github.com/facebook/react)
 React is a front-end libray for the web.
@@ -100,3 +100,5 @@ React is a front-end libray for the web.
 * It includes use cases.
 * It has no wiki page but useful links that redirect you to their own tutorial websites.
 * You can send security vulnerabilites.
+
+_Baris Basmak_
