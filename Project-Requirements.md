@@ -127,20 +127,20 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
 
 ### <a name="1-2-System-Requirements"></a> 1.2. System Requirements
 * #### 1.2.1. Search Engine
-  *  **1.2.1.1** The system shall provide a search engine that supports basic and advanced search.
+  * **1.2.1.1** The system shall provide a search engine that supports basic and advanced search.
       * **1.2.1.1.1** Basic search shall support searching with name and tag.
-      *  **1.2.1.1.2** Advanced search shall support searching with the institution, rating, and skills for the user; project stage, due date and linked event for projects; date, submission deadline, location and type for events.
-  *  **1.2.1.2** Search engine shall support searching among user profiles, projects, and events.
+      * **1.2.1.1.2** Advanced search shall support searching with the institution, rating, and skills for the user; project stage, due date and linked event for projects; date, submission deadline, location and type for events.
+  * **1.2.1.2** Search engine shall support searching among user profiles, projects, and events.
     * **1.2.1.2.1** Search results shall include the public and followed profiles.
-    *  **1.2.1.2.2** Search results shall include public projects.
+    * **1.2.1.2.2** Search results shall include public projects.
   * **1.2.1.3** Search engine shall support semantic search.
-    * **1.2.1.3.1** Related content about the search keywords shall be included in search results.
+    * **1.2.1.3.1** Semantically related content about the search keywords shall be included in search results.
     
 * #### 1.2.2. Recommendation
   * **1.2.2.1** System shall support a recommendation system to provide related content to users.
     * **1.2.2.1.1** Recommendation system shall be based on users' previous projects, interest areas, ratings, and skills.
     * **1.2.2.1.2** System shall recommend possible collaborators to project creators.
-    *  **1.2.2.1.3** System shall provide possible project recommendations to users.
+    * **1.2.2.1.3** System shall provide possible project recommendations to users.
     
 * #### 1.2.3. Notifications
   * **1.2.3.1** System shall provide notifications about user feeds and updates on projects and events.
@@ -149,17 +149,17 @@ special issues, submission deadlines, and links to the CFP (call for papers) doc
     * **1.2.3.1.3** System shall notify users in case of stage changes about followed and collaborated projects. 
 
 * #### 1.2.4. Profile Page
-  * **1.2.4.1** System shall provide personal profile pages to registered users.
+  * **1.2.4.1** System shall provide personal profile pages to registered users. (TODO : Delete) 
   * **1.2.4.2** System shall ensure that private profile pages are displayed to followers.
-  *  **1.2.4.3** System shall ensure that guest users can only view ten profile pages per day.
-  *  **1.2.4.4** System should support fetching profile information from Google Scholar or ResearchGate.  
+  * **1.2.4.3** System shall ensure that guest users can only view ten profile pages per day. (TODO : Delete) 
+  * **1.2.4.4** System shall provide necessary mechanism for users to link their profile page with Google Scholar or ResearchGate.  
 
 * #### 1.2.5. Project Structure
   * **1.2.5.1** Projects shall consist of stages "Open for collaborators", "In Progress", "Submitted to event", "Published".
   * **1.2.5.2** Projects should support stages "Cancelled", "Reopened".
   * **1.2.5.3** System shall provide a text editor to edit project files.
-  * **1.2.5.4** System shall ensure that each uploaded file will be less than 5MB.
-  * **1.2.5.5** System shall ensure that private projects are visible only to collaborators.
+  * **1.2.5.4** System shall support an upload file functionality for the files that are less than 5MBs.
+  * **1.2.5.5** System shall make private projects to be visible by only the collaborators.
  ## <a name="2-Non-Functional-Requirements"></a> 2. Non-Functional Requirements
 ### <a name="2-1-Performance-Requirements"></a> 2.1.Performance Requirements
   * **2.1.1.**  Respond times should be less than 3 seconds.
