@@ -14,7 +14,7 @@
 ![SDiagram12](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.6%20Sequence%20Diagram%20(1).png)
 
 # Inviting user to a project
-![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram18.png)
+![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram1.8.png)
 
 # Suggesting a user to a project collaboration
 ![SDiagram141](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Suggestion%20Sequence.png)
