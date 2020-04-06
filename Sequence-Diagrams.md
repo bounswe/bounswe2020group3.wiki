@@ -16,8 +16,11 @@
 # Inviting user to a project
 ![SDiagram18](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram18.png)
 
-# Messaging a user and suggesting him/her to a project.
-![SDiagram14](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/1.4.Message_Suggestion_Sequence.png)
+# Suggesting a user to a project collaboration
+![SDiagram141](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Suggestion%20Sequence.png)
+
+# Sending a message to a user
+![SDiagram142](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/Message%20Sequence.png)
 
 # Viewing notifications and accepting/rejecting collaboration request
 ![SDiagram110](https://github.com/bounswe/bounswe2020group3/blob/master/diagrams/SequenceDiagrams/SequenceDiagram_1.10.png)
