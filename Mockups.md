@@ -18,6 +18,32 @@
 
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Project_Page_last_v1.png)
 
+## Scenario 1 (Mobile)
+> Registered user will create a project post and look for possible collaborators.
+
+## Flow
+* User clicks to the log in button. 
+
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.1.png)
+
+* User enters credentials (email and password), then they are redirected to the main page. 
+
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.2.png)
+
+* Main page 
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.1_scrolldown.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.2.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.3.png)
+
+* User clicks on '**Create a Project**' to create a new project from the menu on the main page. 
+
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.1_click.png)
+
+* On the project page, after the user fills in the blanks to specify the requirements, he/she can create a new project.
+
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.4.1.png)
+![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.4.2.png)
+
 ## Scenario 2
 >  Registered user ,Hakan, will search for a machine learning project and check its details. Later,he applies to collaborate.
 
