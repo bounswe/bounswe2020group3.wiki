@@ -31,6 +31,7 @@
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.2.png)
 
 * Main page 
+
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.1_scrolldown.png)
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.2.png)
 ![123](https://github.com/bounswe/bounswe2020group3/blob/master/mockups/Mobile_Scenario1.3.3.png)
