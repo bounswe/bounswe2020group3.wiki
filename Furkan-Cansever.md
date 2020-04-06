@@ -8,9 +8,9 @@ Hi😎🤟. I am Furkan. I am junior student in Bogaziçi University at Computer
    * C++
 
 ## Personal Interest
-   * I love basketball and tennis.I am a follower of NBA and a fan of A.Efes
+   * I love basketball and tennis. I am a follower of NBA and a fan of A.Efes
    * I've been swimming since I was little and still active.
-   * I love immortalize the moment and I want to shoot short films forward.
+   * I love to immortalize the moment and I want to shoot short films forward.
 
 
 ## Contacts
