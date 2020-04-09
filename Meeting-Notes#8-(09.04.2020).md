@@ -23,7 +23,7 @@ Location: Discord channel
 
 ## Meeting Notes
 1. New requirement will be added:
-  1.1. Users can see only bio of private profiles.
+  *  1.1. Users can see only bio of private profiles.
 2. Class diagrams will be reviewed by other members ( other than class diagram creators )
 3. Use-case diagrams will be reviewed by other members ( other than user-case diagram creators )
 4. Class diagram group will gather to discuss possible changes according to feedbacks.
