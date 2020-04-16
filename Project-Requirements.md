@@ -7,10 +7,9 @@
       * [1.1.3. Project Creation and Gathering](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#113-project-creation-and-gathering)
       * [1.1.4. Project Development](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#114-project-development)
       * [1.1.5. Profile System](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#115-profile-system)
-      * [1.1.6. Platform](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#116-platform)
-      * [1.1.7. Search](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#117-search)
-      * [1.1.8. Follow](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#118-follow)
-      * [1.1.9. Project Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#119-project-page)
+      * [1.1.6. Search](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#116-search)
+      * [1.1.7. Follow](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#117-follow)
+      * [1.1.8. Project Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#118-project-page)
   * [1.2 System Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#1-2-System-Requirements)
       * [1.2.1. Search Engine](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#121-search-engine)
       * [1.2.2. Recommendation](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#122-recommendation)
@@ -86,37 +85,34 @@
   * **1.1.5.5.** Users shall be able to be report other user profiles for these reasons: Disturbing other users, Sharing unrelated or disturbing posts, Spam, Fake Profile, Stolen Account .
   * **1.1.5.6.** Users shall be able to decide whether it shall appear or be hidden on the profile page's certain sections: Bio, Age, Gender, Affiliations
 
-* #### 1.1.6. Platform
-   * **1.1.6.1.** Users shall be able to share the result plots, the figures, codes, calendars, data sets and related texts.
-
-* #### 1.1.7. Search
-   * **1.1.7.1.** Guests and users shall be able to search events, projects and other users with the search engine.
-   * **1.1.7.2.** Users shall be able to utilize the advanced search facility to customize the search with filters.
-   * **1.1.7.3.** Users shall be able to sort search results 
-     * **1.1.7.3.1** Users shall be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
-     * **1.1.7.3.2** Users shall be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
-     * **1.1.7.3.3** Users shall be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
+* #### 1.1.6. Search
+   * **1.1.6.1.** Guests and users shall be able to search events, projects and other users with the search engine.
+   * **1.1.6.2.** Users shall be able to utilize the advanced search facility to customize the search with filters.
+   * **1.1.6.3.** Users shall be able to sort search results 
+     * **1.1.6.3.1** Users shall be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
+     * **1.1.6.3.2** Users shall be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
+     * **1.1.6.3.3** Users shall be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
 
 
 
-* #### 1.1.8. Follow
-   * **1.1.8.1.** Users shall be able to follow other users with public profile pages.
-   * **1.1.8.2.** Users shall be able to send follow requests for private profile pages.
-   * **1.1.8.3.** Users with private profile pages shall be able to accept or decline the following requests.
-   * **1.1.8.4.** Users shall be able to keep track of the activities that belong to the followed users and collaborators.
-   * **1.1.8.5.** Users shall be able to unfollow other users.
+* #### 1.1.7. Follow
+   * **1.1.7.1.** Users shall be able to follow other users with public profile pages.
+   * **1.1.7.2.** Users shall be able to send follow requests for private profile pages.
+   * **1.1.7.3.** Users with private profile pages shall be able to accept or decline the following requests.
+   * **1.1.7.4.** Users shall be able to keep track of the activities that belong to the followed users and collaborators.
+   * **1.1.7.5.** Users shall be able to unfollow other users.
 
 
-* #### 1.1.9. Project Page:
-   * **1.1.9.1.** Project Coordinator shall be able to provide the information regarding project manually.
-     * **1.1.9.1.1.** The coordinator shall be able to provide the title of project. 
-     * **1.1.9.1.2.** The coordinator shall be able to provide the description of project.
-     * **1.1.9.1.3.** The coordinator shall be able to provide the type of project that what project is for, such as conference, the project for an institution or journal.
-     * **1.1.9.1.4.** The coordinator shall be able to provide the tags of project.
-     * **1.1.9.1.5.** The coordinator shall be able to provide the due date of project.
-     * **1.1.9.1.6.** The coordinator shall be able to provide the accessibility of project.
-     * **1.1.9.1.7.** The coordinator shall be able to provide the state of project such as Open For Collaborators or Seeking For Collaborators, In Progress.
-     * **1.1.9.1.8.** The coordinator shall be able to add people to the collaborators of project.
+* #### 1.1.8. Project Page:
+   * **1.1.8.1.** Project Coordinator shall be able to provide the information regarding project manually.
+     * **1.1.8.1.1.** The coordinator shall be able to provide the title of project. 
+     * **1.1.8.1.2.** The coordinator shall be able to provide the description of project.
+     * **1.1.8.1.3.** The coordinator shall be able to provide the type of project that what project is for, such as conference, the project for an institution or journal.
+     * **1.1.8.1.4.** The coordinator shall be able to provide the tags of project.
+     * **1.1.8.1.5.** The coordinator shall be able to provide the due date of project.
+     * **1.1.8.1.6.** The coordinator shall be able to provide the accessibility of project.
+     * **1.1.8.1.7.** The coordinator shall be able to provide the state of project such as Open For Collaborators or Seeking For Collaborators, In Progress.
+     * **1.1.8.1.8.** The coordinator shall be able to add people to the collaborators of project.
 
 
 
