@@ -87,11 +87,7 @@
   * **1.1.5.6.** Users shall be able to decide whether it shall appear or be hidden on the profile page's certain sections: Bio, Age, Gender, Affiliations
 
 * #### 1.1.6. Platform
-   * **1.1.6.1.** Users shall be able to embrace the related information about the upcoming conferences or journal
-special issues, submission deadlines, and links to the CFP (call for papers) documents in this platform.
-     * **1.1.6.1.1.** The team of authors shall be able to set the targeted conference/journal/project and manage the process accordingly.
-   * **1.1.6.2.** Collaborators shall be able to access submission documents or articles simultaneously.
-   * **1.1.6.3.** Users shall be able to share the result plots, the figures, codes, calendars, data sets and related texts.
+   * **1.1.6.1.** Users shall be able to share the result plots, the figures, codes, calendars, data sets and related texts.
 
 * #### 1.1.7. Search
    * **1.1.7.1.** Guests and users shall be able to search events, projects and other users with the search engine.
