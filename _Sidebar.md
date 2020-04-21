@@ -7,7 +7,7 @@
   * [Use Case Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
-  
+* [Project Plan](https://github.com/bounswe/bounswe2020group3/wiki/Project-Plan)
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
