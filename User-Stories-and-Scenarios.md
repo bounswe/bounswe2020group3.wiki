@@ -50,14 +50,11 @@
 * Hakan has already registered and logged in to PaperLayer.
 
 ### Acceptance Criteria
-* Hakan is able to log into his account by providing his credentials. (1.1.2.1)
-* Hakan is able to search. (1.1.7.1)
-* Hakan is able to view a project. (1.1.8.2.1)
-* System enables others to view the project description.(1.1.9.1.2)
-* System shows the project details which are requirements and etc.(1.1.9.1.4)
-* System shows the viewer the project's benefactors.(1.1.9.1.1)
-* Hakan is able to send a collaboration request. (1.1.4.3.1)
-
+* Hakan is able to log into his account by providing his credentials. (1.1.2.3)
+* Hakan is able to search. (1.1.6.1)
+* Hakan is able to view a project. (1.1.8.2)
+* System shall provide a project page to the collaborators to be viewed by all the users in the system.(1.2.6.1)
+* Users shall be able to send a collaboration request for a public post that is in the "Seeking for Collaborators" state.(1.1.3.5)
 ### Scenario
 * Hakan searches for a project with keyword "machine learning".
 * Hakan goes through projects that are found according to his search.
