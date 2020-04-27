@@ -113,7 +113,7 @@
      * **1.1.8.1.6.** The coordinator shall be able to provide the accessibility of project.
      * **1.1.8.1.7.** The coordinator shall be able to provide the state of project such as Open For Collaborators or Seeking For Collaborators, In Progress.
      * **1.1.8.1.8.** The coordinator shall be able to add people to the collaborators of project.
-
+   * **1.1.8.2.** Those who're not collaborators can view the project's public information
 
 
 
