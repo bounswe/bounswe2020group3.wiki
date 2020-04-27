@@ -16,6 +16,7 @@
       * [1.2.3. Notifications](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#123-notifications)
       * [1.2.4. Profile Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#124-profile-page)
       * [1.2.5. Project Structure](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#125-project-structure)
+      * [1.2.6. Project Page](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#126-project-page)
 * [2. Non-Functional Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-2-non-functional-requirements)
   * [2.1. Performance Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-21performance-requirements)
   * [2.2. Legal Constraints](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements#-22legal-constraints)
