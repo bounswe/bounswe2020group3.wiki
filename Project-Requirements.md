@@ -152,6 +152,11 @@
   * **1.2.5.3** System shall provide a text editor to edit project files.
   * **1.2.5.4** System shall support an upload file functionality for the files that are less than 5MBs.
   * **1.2.5.5** System shall make private projects to be visible by only the collaborators.
+* #### 1.2.6. Project Page
+  * **1.2.6.1** System shall provide a project page to the collaborators to be viewed by all the users in the system. 
+  * **1.2.6.2** System shall ensure that project's private information isn't shown to those who are not collaborators.
+  * **1.2.6.3** System shall ensure that guest users can not collaborate or request collaboration.
+  * **1.2.6.4** System shall provide necessary mechanism for users to link their profiles with the project. 
  ## <a name="2-Non-Functional-Requirements"></a> 2. Non-Functional Requirements
 ### <a name="2-1-Performance-Requirements"></a> 2.1.Performance Requirements
   * **2.1.1.**  Respond times should be less than 3 seconds.
