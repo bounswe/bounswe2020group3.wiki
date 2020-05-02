@@ -47,23 +47,24 @@
 ### Story
 * Hakan has graduated from Bilkent University B.S of Computer Science. He wants to apply for a Ph.D. program at MIT. Before applying there, he wants to collaborate on an academic project. He searches for a platform that he can find academic projects to collaborate, then he starts using PaperLayer.
 ### Preconditions
-* Hakan has already registered and logged in to PaperLayer.
+* Hakan has already registered to PaperLayer.
+* Hakan has already logged in to PaperLayer.
 
 ### Acceptance Criteria
-* Hakan is able to log into his account by providing his credentials. (1.1.2.3)
-* Hakan is able to search. (1.1.6.1)
-* Hakan is able to view a project. (1.1.8.2)
-* System shall provide a project page to the collaborators to be viewed by all the users in the system.(1.2.6.1)
-* Users shall be able to send a collaboration request for a public post that is in the "Seeking for Collaborators" state.(1.1.3.5)
+* 1.1.2.3. Users shall be able to sign in using an email address and a password.
+* 1.1.6.1. Guests and users shall be able to search events, projects and other users with the search engine.
+* 1.1.8.2. Those who're not collaborators can view the project's public information
+* 1.2.6.1 System shall provide a project page to the collaborators to be viewed by all the users in the system.
+* 1.1.3.5. Users shall be able to send a collaboration request for a public post that is in the "Seeking for Collaborators" state.
 ### Scenario
-* Hakan searches for a project with keyword "machine learning".
-* Hakan goes through projects that are found according to his search.
-* Hakan finds an interesting project according to the project's name and a short description.
-* Hakan goes into the project's details page.
-* Hakan reads the details of the project such as contributor requirements, project goals, due date, workload.   
-* Hakan looks at the names of authors and sees that one of the authors is an academician at MIT.
-* Hakan thinks that this is a great opportunity for his portfolio.
-* Hakan decides to collaborate on the project and sends collaboration requests.
+1. Hakan searches for a project with keyword "machine learning".
+2. Hakan goes through projects that are found according to his search.
+3. Hakan finds an interesting project according to the project's name and a short description.
+4. Hakan goes into the project's details page.
+5. Hakan reads the details of the project such as contributor requirements, project goals, due date, workload.   
+6. Hakan looks at the names of authors and sees that one of the authors is an academician at MIT.
+7. Hakan thinks that this is a great opportunity for his portfolio.
+8. Hakan decides to collaborate on the project and sends collaboration requests.
 
 
 # Scenario 3
