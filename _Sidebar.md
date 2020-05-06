@@ -33,6 +33,7 @@
   * [Meeting Notes#9](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%239-(16.04.2020))
   * [Meeting Notes#10](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%2310-(19.04.2020))
   * [Meeting Notes#11](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%2311-(24.04.2020))
+  * [Meeting Notes#12](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%2312-(06.05.2020))
 * **Customer Meetings**
   * [Customer Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Customer-Meeting-%231-(-06.03.2020-))
 ### **:page_facing_up:** Research
