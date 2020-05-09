@@ -35,7 +35,7 @@ Location: Discord channel
 * 2.2 Retrieving and manipulating academic news
 * 2.3 Retrieving and manipulating events 
 * 2.4 Retrieving and manipulating articles from google api
-3. Simple frontend will be created, that uses the API
+3. Simple frontend, that uses the API,  will be created.
 
 
 ## Actions List
