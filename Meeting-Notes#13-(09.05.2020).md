@@ -44,7 +44,7 @@ Location: Discord channel
 |----------------------------------------|------------------------------|-------------|
 | Login and registration  |    Yusuf, Barış     | 14.05.2020  |
 | Retrieving and manipulating events |    Furkan, Yahya    | 14.05.2020  |
-| Retrieving and manipulating articles from google api |    Furkan, Yahya    | 14.05.2020 |
+| Retrieving and manipulating articles from google api |    Ali Furkan, Mahir    | 14.05.2020 |
 | Retrieving and manipulating academic news |    Fatih, Ramazan    | 14.05.2020  |
 | Simple frontend will be created, that uses the API |    Mustafa, Hande    | 14.05.2020  |
 
