@@ -6,3 +6,4 @@
 4. [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam%27s-Project-Observartions)
 5. [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak%27s-Project-Observations)
 6. [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-K%C3%BC%C3%A7%C3%BCk-Lessson%27s-Learned)
+7. [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever's-Project-Observations)
