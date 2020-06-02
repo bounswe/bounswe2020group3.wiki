@@ -5,4 +5,4 @@ For some tasks We've worked as pairs, which is good practice when we need to dis
 We've underestimated some tasks, for instance dockerizing and deployment the project to the AWS.
 
 ### What are the areas of challenge?
-Since we've mostly written our coding projects as individuals before, coding as a team and git flow was a challenging. 
+Since we've mostly written our coding projects as individuals before, coding as a team and git flow was challenging. 
