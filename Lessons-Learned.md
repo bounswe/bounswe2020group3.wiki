@@ -8,3 +8,4 @@
 6. [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-K%C3%BC%C3%A7%C3%BCk-Lessson%27s-Learned)
 7. [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever's-Project-Observations)
 8. [Fatih Akgöz](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akg%C3%B6z-Lessons-Learned)
+9. [Yahya Bedirhan Pak](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak's-Project-Observations
