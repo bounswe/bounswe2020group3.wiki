@@ -9,6 +9,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
 * [Project Plan](https://github.com/bounswe/bounswe2020group3/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group3/wiki/RAM)
+* [Lessons Learned](https://github.com/bounswe/bounswe2020group3/wiki/Lessons-Learned)
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
@@ -38,6 +39,7 @@
   * [Meeting Notes#14](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%2314-(23.05.2020))
 * **Customer Meetings**
   * [Customer Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Customer-Meeting-%231-(-06.03.2020-))
+
 ### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
