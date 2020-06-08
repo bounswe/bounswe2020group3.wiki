@@ -1,6 +1,6 @@
 ## Meeting Details
 ```
-Date: 09.04.2020
+Date: 16.04.2020
 Time: 19:00-20:00
 Location: Discord channel
 ```
