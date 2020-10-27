@@ -20,6 +20,10 @@
 * [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
 * [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
+* Ahmet Emir Kocaağa
+* Buse Giledereli
+* Emirhan Yasin Çetin
+* Yunus Kardaş
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 * [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
