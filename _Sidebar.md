@@ -13,13 +13,13 @@
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
-* [Hande Karabul](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
+* [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [Mahir Efe Kaya](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
 * [Ramazan Koç](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KO%C3%87)
-* [Mustafa Küçük](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
+* [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
 * [Yahya Bedirhan Pak (Communicator)](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
 * [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
-* [Fatih Akgöz](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
+* [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 * [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
 ### **:memo:** Meeting Notes
 * **Team Meetings**
