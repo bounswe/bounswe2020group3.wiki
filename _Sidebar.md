@@ -22,7 +22,7 @@
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 * [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
 * [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
-* [Ahmet Mert Tahran] (https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
+* [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 ### **:memo:** Meeting Notes
 * **Team Meetings**
   * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
