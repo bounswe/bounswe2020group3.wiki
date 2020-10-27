@@ -10,7 +10,7 @@ We are computer engineering students who take CMPE 352 Fundamentals in Software 
 | Team members and Customers | Taking feedbacks from customers    | Whenever needed       | Piazza                         | Mobile & Web applications |
 ## Research
 Out of the many GitHub repositories, here are our most preferred repositories. [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
-# Meeting Notes
+# Meeting Notes Cmpe352
 1. [Meeting Notes #1 15.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
 2. [Meeting Notes #2 19.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Note-%232-(19.02.2020))
 3. [Meeting Notes #3 26.02.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%233-(26.02.2020))
@@ -22,6 +22,8 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 9. [Meeting Notes#9 16.04.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%239-(16.04.2020))
 10. [Meeting Notes#10 19.04.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%2310-(19.04.2020))
 11. [Meeting Notes#11 24.04.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%2311-(24.04.2020))
+# Meeting Notes Cmpe451
+1. [Meeting Notes #1 27.10.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-451-%231-(27.10.2020))
 # Project
 ## Project Requirements
 [Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements)
