@@ -39,7 +39,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 * [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
 * [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
 * Ahmet Emir Kocaağa
-* Buse Giledereli
+* [Buse Giledereli](https://github.com/bounswe/bounswe2019group2/wiki/Buse-Giledereli)
 * Emirhan Yasin Çetin
 * Yunus Kardaş
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
