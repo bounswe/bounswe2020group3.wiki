@@ -32,10 +32,13 @@ Location: Zoom Channel
 
 ## Meeting Notes
 1. We splitted the groups for android, frontend and backend as such
-android: Mahir Efe KAYA, Yahya Bedirhan Pak, Yusuf Bayam, Ramazan Koç
-frontend: Barış Başmak, Emirhan Yasin Çetin, Ahmet Mert Tahran
-backend: Ahmet Emir Kocaaga, Furkan Cansever, Ali Furkan Budak, Buse Giledereli, Adil Numan Çelik, Yunus Kardaş
-2. We have decided for the framework for Android to be Kotlin, for Frontend to be React Native, and for Backend to be Django.
+* android: Mahir Efe KAYA, Yahya Bedirhan Pak, Yusuf Bayam, Ramazan Koç
+* frontend: Barış Başmak, Emirhan Yasin Çetin, Ahmet Mert Tahran
+* backend: Ahmet Emir Kocaaga, Furkan Cansever, Ali Furkan Budak, Buse Giledereli, Adil Numan Çelik, Yunus Kardaş
+2. We have decided for the framework
+* for Android to be Kotlin
+* for Frontend to be React
+* and for Backend to be Django.
 3. Backend group will be searching a suitable, easy to implement database to use for the next meeting.
 4. The channels for Discord will be opened.
 5. The new members will be added to our communication channels while old members will be removed.
