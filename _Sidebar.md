@@ -21,7 +21,7 @@
 * [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 * Ahmet Emir Kocaağa
-* Buse Giledereli
+* [Buse Giledereli](https://github.com/bounswe/bounswe2020group3/wiki/Buse-Giledereli)
 * Emirhan Yasin Çetin
 * Yunus Kardaş
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
