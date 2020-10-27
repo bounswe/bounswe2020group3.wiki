@@ -51,6 +51,7 @@ Location: Zoom Channel
 12. Wiki home page will be updated.
 13. Read.me will be updated
 14. The meeting time will be every Tuesday at 5.30 PM for now.
+15. The issue template will be created.
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
@@ -65,5 +66,9 @@ Location: Zoom Channel
 | Creating 3 projects regarding the groups of backend, frontend and android|   Ahmet Emir Kocaağa| 03.11.2020 |
 | Updating Read.me |  Yahya| 03.11.2020 |
 | Updating Wiki home page|   Yusuf Bayam| 03.11.2020 |
+| Creating issue templates |   Buse Giledereli| 03.11.2020 |
+| Researching for version bots|   All| 03.11.2020 |
+
+
 
 
