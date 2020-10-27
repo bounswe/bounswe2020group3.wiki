@@ -27,8 +27,7 @@
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 * [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
-### **:memo:** Meeting Notes
-#### Cmpe 352
+### **:memo:** Meeting Notes Cmpe352
 * **Team Meetings**
   * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-%231-(15.02.2020))
   * [Meeting Notes#2](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Note-%232-(19.02.2020))
@@ -47,7 +46,7 @@
   * [Meeting Notes#15](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%2315-(05.06.2020))
 * **Customer Meetings**
   * [Customer Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Customer-Meeting-%231-(-06.03.2020-))
-#### Cmpe 451
+### **:memo:** Meeting Notes Cmpe451
 * **Team Meetings**
   * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-451-%231-(27.10.2020))
 * **Customer Meetings**
