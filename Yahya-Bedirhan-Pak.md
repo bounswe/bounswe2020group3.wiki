@@ -1,4 +1,4 @@
-# Hoşgeldin, Welcome, Willkommen!
+
 I'm junior computer engineering student at Boğaziçi University 🤓. Also working part-time as a software developer 👨‍💻.
 
 ## Languages & Tools I'm using
