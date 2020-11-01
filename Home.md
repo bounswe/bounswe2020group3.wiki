@@ -41,7 +41,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 * Ahmet Emir Kocaağa
 * [Buse Giledereli](https://github.com/bounswe/bounswe2019group2/wiki/Buse-Giledereli)
 * Emirhan Yasin Çetin
-* Yunus Kardaş
+* [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
