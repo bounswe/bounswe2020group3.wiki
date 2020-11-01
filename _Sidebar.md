@@ -23,7 +23,7 @@
 * Ahmet Emir Kocaağa
 * [Buse Giledereli](https://github.com/bounswe/bounswe2020group3/wiki/Buse-Giledereli)
 * Emirhan Yasin Çetin
-* Yunus Kardaş
+* [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
 * [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
