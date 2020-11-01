@@ -1,5 +1,5 @@
 # About Me
-Hello, I am Yunus Kardaş
+Hello, I am Yunus Kardaş.
 I am Computer Engineering student at Boğaziçi University.
 
 ## Languages & Tools I'm using
