@@ -52,6 +52,8 @@
   * [Meeting Notes#2](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-451-%232-(03.11.2020))
 * **Customer Meetings**
   * [Customer Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Customer-Meeting-Notes%231)
+* **Android Team Meetings**
+  * [Android Team Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Android-Team-Meeting-Notes-%231)
 
 ### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
