@@ -25,24 +25,30 @@ Location: Zoom Channel
 
 1. Discussing about project plan
 2. Discussing about minimum viable product
-
+3. Discussing about first week's implementation
 
 ## Meeting Notes
-1. We reviewed the project plan
-Changes:
+
+1. We reviewed the project plan as :
 * Due dates for the tasks will be updated accordingly.
 * We won't implement the profile page linking at first week.
- 
-2. Our minimum viable product is
+2. Our minimum viable product should include
 * Login/register system
 * Project creation system
 * Workspace and project collaboration system
+3. We decided on what to implement at first week
 
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-| Project plan will be updated in a document  |     ??    | 10.11.2020 |
+| Project plan will be updated in a document  |    Ahmet Emir Kocaağa   | 10.11.2020 |
+| Login / Register system will be implemented for Backend  |     Backend Team    | 10.11.2020 |
+| Login / Register system will be implemented for Frontend |    Frontend Team    | 10.11.2020 |
+| Login / Register system will be implemented for Android  |  Android Team   | 10.11.2020 |
+| Profile page will be implemented for Backend  |  Backend Team   | 10.11.2020 |
+| Profile page will be implemented for Frontend  |  Frontend Team   | 10.11.2020 |
+| Profile page will be implemented for Android  |  Android Team   | 10.11.2020 |
 
 
 
