@@ -41,6 +41,7 @@
 * **Semantic Search** : Semantic search denotes search with meaning, as distinguished from lexical search where the search engine looks for literal matches of the query words or variants of them, without understanding the overall meaning of the query.
 * **Filter** : Detailed search criterion used in advanced search.
 * **Event** : Journal submission activities, academic conferences, funded projects (e.g [Tubitak Projects](https://www.tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari) ).
+* **Custom Event** : Events that created by users.
 * **Public** : The content that can be reached by anyone.
 * **Private** : The content that can be reached only by the ones who are allowed.
 * **Secure Enough Password** : Consists of at least six characters (and the more characters, the stronger the password) that are a combination of letters, numbers, and symbols. 
@@ -54,11 +55,12 @@
   * **1.1.1.4.** Guests shall be able to see public profile pages.
  
 * #### 1.1.2. Registration and Sign in
-  * **1.1.2.1.**  Users shall be able to register with a unique institution e-mail address, password, and full name.
-  * **1.1.2.2.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
+  * **1.1.2.1.**  Users shall be able to register with a unique e-mail address, password, and full name.
+  * **1.1.2.2.**  Users should be able to sign up with their Google accounts.
   * **1.1.2.3.**  Users shall be able to sign in using an email address and a password.
   * **1.1.2.4.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
   * **1.1.2.5.**  Users shall be able to reset their forgotten password.
+  * **1.1.2.6.**  A verification email shall sent to users after they sign up.
 
 * #### 1.1.3. Project Creation and Gathering
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
@@ -70,10 +72,11 @@
   * **1.1.3.7.** Members shall be able to create a suggestion for inviting new users if the project is in "Seeking for Collaborators" state. 
 * #### 1.1.4. Project Development
   * **1.1.4.1.** Users shall be able to share and monitor the submission document, codes, and any other file for the projects they are collaborating on.
-  * **1.1.4.2.** Posters shall be able to add an event to the post with a description, date, link, location, submission deadline, and type.
+  * **1.1.4.2.** Posters shall be able to add a custom event to the post with a description, date, link, location, submission deadline, and type.
   * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
   * **1.1.4.4.** Posters shall be able to change the state of the post.
-  * **1.1.4.5.** Members shall be able to determine and specify the requirement of the project that they are assigned to.
+  * **1.1.4.5.** Posters shall be able to link an existing event to their project.
+  * **1.1.4.6.** Members shall be able to determine and specify the requirement of the project that they are assigned to.
 * #### 1.1.5. Profile System
   * **1.1.5.1.** Users shall be able to edit their profile information.
     * **1.1.5.1.1.** Users shall be able to change or add new photos for their profiles
@@ -89,7 +92,7 @@
 * #### 1.1.6. Search
    * **1.1.6.1.** Guests and users shall be able to search events, projects and other users with the search engine.
    * **1.1.6.2.** Users shall be able to utilize the advanced search facility to customize the search with filters.
-   * **1.1.6.3.** Users shall be able to sort search results 
+   * **1.1.6.3.** Users should be able to sort search results 
      * **1.1.6.3.1** Users shall be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
      * **1.1.6.3.2** Users shall be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
      * **1.1.6.3.3** Users shall be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
