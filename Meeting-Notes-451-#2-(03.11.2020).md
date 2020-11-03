@@ -23,26 +23,26 @@ Location: Zoom Channel
 
 ## Agenda
 
-1. Discussing about project plan
-2. Discussing about minimum viable product
-3. Discussing about first week's implementation
+1. Discussing about project plan &  minimum viable product.
+2. Discussing the scope of the milestone 1.
+3. Discussing about first week's implementation work and distribution.
 
 ## Meeting Notes
 
-1. We reviewed the project plan as :
-* Due dates for the tasks will be updated accordingly.
-* We won't implement the profile page linking at first week.
-2. Our minimum viable product should include
+1. Our minimum viable product should include
 * Login/register system
 * Project creation system
-* Workspace and project collaboration system
-3. We decided on what to implement at first week
+* Fundamentals of workspace and project collaboration system
+2. Project plan:
+* We created a google docs to determine the included requirements in the milestone 1.
+3. We decided on what to implement at first week.
+* We added deadlines to determine work load of this and upcoming weeks.
 
 ## Actions List
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-| Project plan will be updated in a document  |    Ahmet Emir Kocaağa   | 10.11.2020 |
+| Google docs will be uploaded to wiki |    Ahmet Emir Kocaağa   | 10.11.2020 |
 | Login / Register system will be implemented for Backend  |     Backend Team    | 10.11.2020 |
 | Login / Register system will be implemented for Frontend |    Frontend Team    | 10.11.2020 |
 | Login / Register system will be implemented for Android  |  Android Team   | 10.11.2020 |
