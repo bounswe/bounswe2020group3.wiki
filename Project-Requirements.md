@@ -142,10 +142,8 @@
     * **1.2.3.1.3** System shall notify users in case of stage changes about followed and collaborated projects. 
 
 * #### 1.2.4. Profile Page
-  * **1.2.4.1** System shall provide personal profile pages to registered users. (TODO : Delete) 
-  * **1.2.4.2** System shall ensure that private profile pages are displayed to followers.
-  * **1.2.4.3** System shall ensure that guest users can only view ten profile pages per day. (TODO : Delete) 
-  * **1.2.4.4** System shall provide necessary mechanism for users to link their profile page with Google Scholar or ResearchGate.  
+  * **1.2.4.1** System shall ensure that private profile pages are displayed to followers.
+  * **1.2.4.2** System shall provide necessary mechanism for users to link their profile page with Google Scholar or ResearchGate.  
 
 * #### 1.2.5. Project Structure
   * **1.2.5.1** Projects shall consist of stages "Open for collaborators", "In Progress", "Submitted to event", "Published".
