@@ -1,7 +1,7 @@
 ## Meeting Details
 ```
 Date: 03.11.2020
-Time: 17:30-18:30
+Time: 15:00-17:00
 Location: Zoom Channel
 ```
 
