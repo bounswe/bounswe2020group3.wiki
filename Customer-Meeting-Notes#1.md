@@ -35,3 +35,4 @@ Location: Zoom Channel
 6. Send a verification email after sign up. (1.1.2)
 7. Add a requirement to link events and projects. (Optional)
 8. Add custom event (Glossary)
+9. Milestone 1 expectations: login/logout, profile page, project creation
