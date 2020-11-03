@@ -1,9 +1,9 @@
 ## About Me
-Hi😎🤟. I am Furkan. I am junior student in Bogaziçi University at Computer Engineering Department.
+Hi😎🤟. I am Furkan. I am a senior student at Bogaziçi University in Computer Engineering Department.
 
 ## Computer Skills
-   * Java/Kotlin
-   * JavaScript
+   * Java
+   * JavaScript -- Nodejs & Vuejs
    * Python
    * C++
 
@@ -16,4 +16,4 @@ Hi😎🤟. I am Furkan. I am junior student in Bogaziçi University at Computer
 ## Contacts
 * [LinkedIn](https://www.linkedin.com/in/furkan-cansever/)
 * [Github](https://github.com/cnsvr/)
-* Email: [f.cansever67@gmail.com](f.cansever67@gmail.com)
+* [f.cansever67@gmail.com](f.cansever67@gmail.com)
