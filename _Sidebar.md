@@ -49,6 +49,7 @@
 ### **:memo:** Meeting Notes Cmpe451
 * **Team Meetings**
   * [Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-451-%231-(27.10.2020))
+  * [Meeting Notes#2](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes-451-%232-(03.11.2020))
 * **Customer Meetings**
   * [Customer Meeting Notes#1](https://github.com/bounswe/bounswe2020group3/wiki/Customer-Meeting-Notes%231)
 
