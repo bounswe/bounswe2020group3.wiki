@@ -58,7 +58,7 @@
   * **1.1.2.2.**  Users shall be able to sign up with their  Google Scholar / ResearchGate accounts.
   * **1.1.2.3.**  Users shall be able to sign in using an email address and a password.
   * **1.1.2.4.**  Users shall be able to agree to Terms of Service and Privacy Policy while registering.
-  * **1.1.2.5.**  Users shall be able to retrieve their forgotten password.
+  * **1.1.2.5.**  Users shall be able to reset their forgotten password.
 
 * #### 1.1.3. Project Creation and Gathering
   * **1.1.3.1.** Users shall be able to post their paper/project ideas/topics to collaborate with other users.
@@ -166,7 +166,7 @@
   * **2.2.3.** The controller of personal data has the accountability to ensure that personal data is protected and GDPR requirements respected, even if the processing is being done by a third party.
   * **2.2.4.** Intention to process personal data beyond the legitimate purpose for which that data was collected, a clear and explicit consent must be asked from the data subject.
 ### <a name="2-3-Security-Requirements"></a> 2.3.Security Requirements
-  * **2.3.1.**  Passwords should be encrypted with SHA-256.
+  * **2.3.1.**  System should store hashed passwords.
   * **2.3.2.**  System objects should be encrypted with MD5.
   * **2.3.3.**  System should use HTTPS Protocol.
   * **2.3.4.**  System should be backed up to AWS at the end of each day.
