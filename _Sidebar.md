@@ -22,7 +22,7 @@
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 * [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Emir-Kocaaga)
 * [Buse Giledereli](https://github.com/bounswe/bounswe2020group3/wiki/Buse-Giledereli)
-* Emirhan Yasin Çetin
+* [Emirhan Yasin Çetin](https://github.com/bounswe/bounswe2020group3/wiki/Emirhan-Yasin-Cetin)
 * [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
