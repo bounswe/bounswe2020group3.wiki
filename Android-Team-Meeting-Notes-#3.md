@@ -1,7 +1,7 @@
 ## Meeting Details
 ```
-Date: 05.11.2020
-Time: 20:30 - 22:00
+Date: 08.11.2020
+Time: 20:30 - 22:30
 Location: Discord channel
 ```
 
@@ -14,8 +14,8 @@ Location: Discord channel
 
 ## Agenda
 
-1. Creating initial project structure
-2. Distributing work
+1. Creating initial project structure.
+2. Distributing work for initial pages.
 
 ## Meeting Notes
 1. We've created the project.
@@ -29,5 +29,7 @@ Location: Discord channel
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
 | Implement base MVP pattern  |   Yusuf    |  09.11.2020  |
-| Implement base MVP pattern  |   Yusuf    |  09.11.2020  |
-
+| Implement bottom navigation  |   Yusuf    |  09.11.2020  |
+| Implement home and login page  |   Ramazan    |  09.11.2020  |
+| Implement registration page  |   Mahir    |  09.11.2020  |
+| Implement profile page  |   Yahya    |  09.11.2020  |
