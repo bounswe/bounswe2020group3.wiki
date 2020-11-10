@@ -55,5 +55,5 @@ Location: Zoom Channel
 | Project page will be implemented for Frontend  |  Frontend Team   | 17.11.2020 |
 | Project page will be implemented for Android  |  Android Team   | 17.11.2020 |
 | Event creation will be implemented for Backend |     Backend Team    | 17.11.2020 |
-| CICD discussion |  Yahya, Barış, Buse | 17.11.2020 |
+| CICD discussion |  Yahya, Barış, Yunus | 17.11.2020 |
 | Database dockerization information sharing |  Yahya | 17.11.2020 |
