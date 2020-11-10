@@ -57,3 +57,4 @@ Location: Zoom Channel
 | Event creation will be implemented for Backend |     Backend Team    | 17.11.2020 |
 | CICD discussion |  Yahya, Barış, Yunus | 17.11.2020 |
 | Database dockerization information sharing |  Yahya | 17.11.2020 |
+| Add unit tests for previous work |  Backend Team | 17.11.2020 |
