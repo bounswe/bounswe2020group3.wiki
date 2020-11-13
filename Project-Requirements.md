@@ -72,7 +72,7 @@
   * **1.1.3.7.** Members shall be able to create a suggestion for inviting new users if the project is in "Seeking for Collaborators" state. 
 * #### 1.1.4. Project Development
   * **1.1.4.1.** Users shall be able to share and monitor the submission document, codes, and any other file for the projects they are collaborating on.
-  * **1.1.4.2.** Posters shall be able to add a custom event to the post with a description, date, link, location, submission deadline, and type.
+  * **1.1.4.2.** Posters shall be able to add a custom event to the post with a title, description, date, link, location, submission deadline, and type.
   * **1.1.4.3.** Posters shall be able to add a milestone to the post with a description and date.
   * **1.1.4.4.** Posters shall be able to change the state of the post.
   * **1.1.4.5.** Posters shall be able to link an existing event to their project.
