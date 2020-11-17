@@ -18,7 +18,7 @@ Location: Zoom Channel
 9. Yahya Bedirhan Pak
 10. Adil Numan Çelik
 11. Ahmet Mert Tahran
-12. Emirhan Yasin Çelik
+12. Emirhan Yasin Çetin
 
 ## Agenda
 
