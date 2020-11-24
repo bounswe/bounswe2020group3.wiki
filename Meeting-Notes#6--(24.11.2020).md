@@ -55,7 +55,7 @@ Location: Discord Channel
 | API documentation | Furkan Cansever | 28.11.2020 20.00 |
 | Project plan | Buse Giledereli | 28.11.2020 20.00 |
 | User scenarios you presented during the milestone presentation | Ramazan Koç, Barış Başmak | 28.11.2020 20.00 |
-| The code structure and group process | Adil Numan Çelik | 
+| The code structure and group process | Adil Numan Çelik | 28.11.2020 20.00 |
 | Evaluation of tools | Ali Furkan Budak, Ahmet Mert Tahran, Yusuf Bayam | 28.11.2020 20.00 |
 | Evaluation of the project management | Ali Furkan Budak | 28.11.2020 20.00 |
 | Assessment of the customer presentation | Buse Giledereli | 28.11.2020 20.00 |
