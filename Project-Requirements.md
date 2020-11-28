@@ -93,9 +93,9 @@
    * **1.1.6.1.** Guests and users shall be able to search events, projects and other users with the search engine.
    * **1.1.6.2.** Users shall be able to utilize the advanced search facility to customize the search with filters.
    * **1.1.6.3.** Users should be able to sort search results 
-     * **1.1.6.3.1** Users shall be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
-     * **1.1.6.3.2** Users shall be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
-     * **1.1.6.3.3** Users shall be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
+     * **1.1.6.3.1** Users should be able to sort user-related search results with these criteria: alphabet order, connection with common teammates, rating.
+     * **1.1.6.3.2** Users should be able to sort project-related search results with these criteria: alphabet order, relation with users' interest.
+     * **1.1.6.3.3** Users should be able to sort event-related search results with these criteria: alphabet order, date, submission deadline.
 
 
 
