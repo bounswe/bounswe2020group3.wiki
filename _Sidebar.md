@@ -10,6 +10,8 @@
 * [Project Plan](https://github.com/bounswe/bounswe2020group3/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group3/wiki/RAM)
 * [Lessons Learned](https://github.com/bounswe/bounswe2020group3/wiki/Lessons-Learned)
+* **CMPE451 Deliverables**
+  * [Milestone 1](https://github.com/bounswe/bounswe2020group3/wiki/CMPE451---Milestone1)
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
