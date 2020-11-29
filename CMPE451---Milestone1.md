@@ -521,3 +521,5 @@ Frontend team uses Eslint for a cleaner code. They make sure every pull request 
 Android team uses MVP (model-view-presenter) pattern to organize the presentation layer in the application. They require at least a reviewer for a pull request like the other teams. 
 
 # Appendix
+
+[PaperLayer API v1](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/api-documentations/PaperLayer-API-v1.pdf)
