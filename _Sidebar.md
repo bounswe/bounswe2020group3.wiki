@@ -69,4 +69,5 @@
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
 * [MySQL Database](https://github.com/bounswe/bounswe2020group3/wiki/MySQL-Database-Installation-and-Set-up)
+* [Secrets Management](https://github.com/bounswe/bounswe2020group3/wiki/Secrets-Management)
 ### **:telephone_receiver:** [Communication Plan](https://github.com/bounswe/bounswe2020group3/wiki/Communication-Plan)
