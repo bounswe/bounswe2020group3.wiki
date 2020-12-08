@@ -36,19 +36,29 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 ## Project Plan
 *Project Plan will be uploaded soon*
 # Group Members
-* [Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
+
+##Backend
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
-* [Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
-* [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
-* [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
-* [Yahya Bedirhan Pak (Communicator)](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
-* [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
-* [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
-* Ahmet Emir Kocaağa
+* [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Emir-Kocaaga)
 * [Buse Giledereli](https://github.com/bounswe/bounswe2019group2/wiki/Buse-Giledereli)
+* [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
+* [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
+
+##Frontend
+* [Barış Başmak](https://github.com/bounswe/bounswe2020group3/wiki/Baris-Basmak)
+* [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 * Emirhan Yasin Çetin
 * [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
-* [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
+
+##Andorid
+
+* [Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
+* [Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
+* [Yusuf Bayam](https://github.com/bounswe/bounswe2020group3/wiki/Yusuf-Bayam)
+* [Yahya Bedirhan Pak (Communicator)](https://github.com/bounswe/bounswe2020group3/wiki/Yahya-Bedirhan-Pak)
+
+##Old Members
+
 * [~~Hande Karabul~~](https://github.com/bounswe/bounswe2020group3/wiki/Hande-Karabul)
 * [~~Mustafa Küçük~~](https://github.com/bounswe/bounswe2020group3/wiki/Mustafa-Kucuk)
 * [~~Fatih Akgöz~~](https://github.com/bounswe/bounswe2020group3/wiki/Fatih-Akgoz)
