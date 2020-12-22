@@ -30,6 +30,7 @@ Location: Discord channel
 11. Designing the android structure for better use
 12. Implementing notification
 13. Updating project details
+14. Implementing view members in project
 
 ## Actions List
 
@@ -48,3 +49,4 @@ Location: Discord channel
 | Designing the android structure for better use. |   Yusuf |  26.12.2020  |
 | Implementing notification | Yahya | 26.12.2020 |
 | Updating project details | Ramazan| 26.12.2020 |
+| Implementing view members in project | Ramazan| 26.12.2020 |
