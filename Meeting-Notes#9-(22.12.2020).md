@@ -1,6 +1,6 @@
 ## ## Meeting Details
 ```
-Date: 08.12.2020
+Date: 22.12.2020
 Time: 15:00-17:00
 Location: Zoom
 ```
@@ -51,14 +51,21 @@ Location: Zoom
 |----------------------------------------|------------------------------|-------------|
 | Adding Activity page, verification email, recommendation, annotation, reporting users, file collaboration | Backend Team | 29.12.2020 |
 | Adding Advanced search shall support searching with the institution, rating, and skills for the user; project stage, due date and linked event for projects; date, submission deadline, location and type for events. | Backend Team | 29.12.2020  |
-| Show Followed users (Listing in profile), Search in Navigation Bar | Mert Tahran (frontend team) | 29.12.2020 |
-| Regulations on Project and Event Create, and regulations on Contrubitor invite and request, and Upcoming events on projects | Mert Tahran (frontend team) | 29.12.2020 |
-| Adding Ratings and Comments in Profiles, Profile Edit | Barış (frontend team) | 29.12.2020 |
-| Adding and deleting tags on projects | Barış(frontend team) | 29.12.2020 |
-| Change of colors in Private Profiles, regulations on WebSite colors | Ahmet Emir (frontend team) | 29.12.2020 |
-| Transfer from backend team to frontend team | Ahmet Emir (frontend team) | 29.12.2020 |
-| Learning React | Ahmet Emir (frontend team) | 29.12.2020 |
-| Follow, Unfollow , Approving follow requests  | Yunus (frontend team) | 29.12.2020 |
-| Collaboration Invite, Collaboration Request | Emirhan (frontend team | 29.12.2020 |
+| Adding and editing profile picture of users in backend and optimizing api endpoints of profile pictures of users| Backend Team | 29.12.2020 |
+| Adding requirements field of project to the details page. | Android Team | 29.12.2020 |
+| Adding milestones field of project to the details page. | Android Team | 29.12.2020 |
+| Adding events field of project to the details page. | Android Team | 29.12.2020 |
+| Small changes on UI of the project details page. | Android Team | 29.12.2020 |
+| Connecting tablayout changes to the corresponding fragments | Android Team | 29.12.2020 |
+| Implementing viewing members in the project in the project view page. | Android Team | 29.12.2020 |
+| Show Followed users (Listing in profile), Search in Navigation Bar | Mert Tahran (Frontend team) | 29.12.2020 |
+| Regulations on Project and Event Create, and regulations on Contrubitor invite and request, and Upcoming events on projects | Mert Tahran (Frontend team) | 29.12.2020 |
+| Adding Ratings and Comments in Profiles, Profile Edit | Barış (Frontend team) | 29.12.2020 |
+| Adding and deleting tags on projects | Barış (Frontend team) | 29.12.2020 |
+| Change of colors in Private Profiles, regulations on WebSite colors | Ahmet Emir (Frontend team) | 29.12.2020 |
+| Transfer from backend team to frontend team | Ahmet Emir (Frontend team) | 29.12.2020 |
+| Learning React | Ahmet Emir (Frontend team) | 29.12.2020 |
+| Follow, Unfollow , Approving follow requests  | Yunus (Frontend team) | 29.12.2020 |
+| Collaboration Invite, Collaboration Request | Emirhan (Frontend team | 29.12.2020 |
 
 
