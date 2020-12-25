@@ -31,6 +31,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 6. [Meeting Notes #6 24.11.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%236--(24.11.2020))
 7. [Meeting Notes #7 01.12.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%237--(01.12.2020))
 8. [Meeting Notes #8 08.12.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%238--(08.12.2020))
+9. [Meeting Notes #9 22.12.2020](https://github.com/bounswe/bounswe2020group3/wiki/Meeting-Notes%239-(22.12.2020))
 # Project
 ## Project Requirements
 [Requirements](https://github.com/bounswe/bounswe2020group3/wiki/Project-Requirements)
@@ -51,7 +52,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 * Emirhan Yasin Çetin
 * [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
 
-## Andorid
+## Android
 
 * [Mahir Efe KAYA](https://github.com/bounswe/bounswe2020group3/wiki/Mahir-Efe-KAYA)
 * [Ramazan KOÇ](https://github.com/bounswe/bounswe2020group3/wiki/Ramazan-KOÇ)
