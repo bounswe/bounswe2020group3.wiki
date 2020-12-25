@@ -51,14 +51,14 @@ Location: Zoom
 |----------------------------------------|------------------------------|-------------|
 | Adding Activity page, verification email, recommendation, annotation, reporting users, file collaboration | Backend Team | 29.12.2020 |
 | Adding Advanced search shall support searching with the institution, rating, and skills for the user; project stage, due date and linked event for projects; date, submission deadline, location and type for events. | Backend Team | 29.12.2020  |
-| Show Followed users (Listing in profile), Search in Navigation Bar | Mert Tahran(frontend team) | 29.12.2020 |
-| Regulations on Project and Event Create, and regulations on Contrubitor invite and request, and Upcoming events on projects | Mert Tahran(frontend team) | 29.12.2020 |
-| Adding Ratings and Comments in Profiles, Profile Edit | Barış(frontend team) | 29.12.2020 |
+| Show Followed users (Listing in profile), Search in Navigation Bar | Mert Tahran (frontend team) | 29.12.2020 |
+| Regulations on Project and Event Create, and regulations on Contrubitor invite and request, and Upcoming events on projects | Mert Tahran (frontend team) | 29.12.2020 |
+| Adding Ratings and Comments in Profiles, Profile Edit | Barış (frontend team) | 29.12.2020 |
 | Adding and deleting tags on projects | Barış(frontend team) | 29.12.2020 |
-| Change of colors in Private Profiles, regulations on WebSite colors | Ahmet Emir(frontend team) | 29.12.2020 |
-| Transfer from backend team to frontend team | Ahmet Emir(frontend team) | 29.12.2020 |
-| Learning React | Ahmet Emir(frontend team) | 29.12.2020 |
-| Follow, Unfollow , Approving follow requests  | Yunus(frontend team) | 29.12.2020 |
-| Collaboration Invite, Collaboration Request | Emirhan(frontend team | 29.12.2020 |
+| Change of colors in Private Profiles, regulations on WebSite colors | Ahmet Emir (frontend team) | 29.12.2020 |
+| Transfer from backend team to frontend team | Ahmet Emir (frontend team) | 29.12.2020 |
+| Learning React | Ahmet Emir (frontend team) | 29.12.2020 |
+| Follow, Unfollow , Approving follow requests  | Yunus (frontend team) | 29.12.2020 |
+| Collaboration Invite, Collaboration Request | Emirhan (frontend team | 29.12.2020 |
 
 
