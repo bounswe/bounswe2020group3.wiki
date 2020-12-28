@@ -51,4 +51,4 @@ Location: Discord channel
 | Implementing notification | Yahya | 26.12.2020 |
 | Updating project details | Ramazan| 26.12.2020 |
 | Implementing view members in project | Ramazan| 26.12.2020 |
-| Preparing scenario | Ramazan| 28.12.2020 |
+| Preparing scenario | Ramazan,Yusuf| 28.12.2020 |
