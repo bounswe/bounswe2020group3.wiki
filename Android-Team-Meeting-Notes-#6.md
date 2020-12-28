@@ -31,6 +31,7 @@ Location: Discord channel
 12. Implementing notification
 13. Updating project details
 14. Implementing view members in project
+15. Preparing android scenario
 
 ## Actions List
 
@@ -50,3 +51,4 @@ Location: Discord channel
 | Implementing notification | Yahya | 26.12.2020 |
 | Updating project details | Ramazan| 26.12.2020 |
 | Implementing view members in project | Ramazan| 26.12.2020 |
+| Preparing scenario | Ramazan| 28.12.2020 |
