@@ -1,4 +1,4 @@
-# Boğaziçi University CMPE451 Group 3 Milestone 1 Report
+# Boğaziçi University CMPE451 Group 3 Milestone 2 Report
 
 # Table of Contents
 
@@ -9,8 +9,7 @@
 - [Deliverables](#deliverables)
 - [Work Done by Each Team Member](#work-done-by-each-member)
 - [Challenges Met During DevOps](#challenges-met-during-devops)
-- [Tests](#requirements)
-- [Design documents](#design-documents)
+- [Tests](#tests)
 - [API documentation](#api-documentation)
 - [Project plan](#project-plan)
 - [User scenarios](#User-Scenarios)
@@ -302,15 +301,6 @@ We've updated our requirements according to the feedback from our customer and n
    * **2.5.3.** There shall be a web platform and a native Android application that supports the same functionalities.
    * **2.5.4.** The color designs of the platform will be made to improve the experience of color-blind people.
 
-# Design Documents
-
-We haven't changed our mockups. You can see them here: [https://github.com/bounswe/bounswe2020group3/wiki/Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
-
-We haven't changed our use-case diagrams. You can see it here: [https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram)
-
-We've updated our class diagram and uploaded to the wiki page. Since it's a huge image and hard to read without zoom in, we don't include the image here. Red text shows updated fields and methods. We've updated them according to the needs of the updated requirements and feedback from the customer. Here you can see the latest version of the class diagram: [https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram)
-
-We haven't changed our sequence diagrams. You can see it here: [https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
 
 # API documentation
 
