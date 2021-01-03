@@ -403,21 +403,15 @@ We've also exported it after the milestone 1 presentation. Since it's a long doc
 # User Scenarios
 ## Web Scenario
 ### Background
-**Özlem Türeci** is a scientist. At the early stages of the pandemic, she developed a vaccine for covid19. Now, she wants to work with a group of skilled and hardworking scientists to examine if the new mutation seen in Great Britian will effect her vaccine research. For this purpose she can use PaperLayer again. Because on PaperLayer you can find other scientists to collaborate on your project or research. This way, she and other scientists can share their knowledge and work together for the same purpose. She searched for a platform to find other colleagues and found Paperlayer.
-
-### Preconditions
-1. She is a registered user
+Umut Cihat Kabasarı is a master's student. He has no prior research experience and he is working on his master's thesis. He wants his project advisor to see the latest version of the project at all times and he is considering submitting the outcome of his project as a paper to a journal.
 
 ### Steps Shown in Demo
-1. She logins to PaperLayer
-2. She views her profile page, changes her profile picture
-3. She creates a new project for Covid-19 mutation
-4. She add a new milestone to her project
-5. She add tags to the project
-6. She goes back to home page and see her incoming milestone and tags of the project on her homepage
-7. She searches for her husband on PaperLayer
-8. She finds Ugur Sahin's profile
-9. She gives rating to Ugur Sahin
+1. He registers to paperlayer with a unique username, first name, (optional) middle name, last name,email and password.
+2. He is forwarded to the login page and he logs in.
+3. He is forwarded to the home screen. He clicks create a project to create a new project.
+4. He enters the details of his project and sets it public so that his advisor will be able to see it.He also sets the project type in progress since he doesn't wany any collaborators. And he leaves event blank because he doesn't know to which journal he is going to submit his paper to.
+5. He then goes back to the homepage and scrolls through other projects.
+6. He clicks a project and looks at the details of the project.
 
 ## Android Scenario
 ### Background
