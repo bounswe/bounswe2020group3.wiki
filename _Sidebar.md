@@ -12,6 +12,8 @@
 * [Lessons Learned](https://github.com/bounswe/bounswe2020group3/wiki/Lessons-Learned)
 * **CMPE451 Deliverables**
   * [Milestone 1](https://github.com/bounswe/bounswe2020group3/wiki/CMPE451---Milestone1)
+  * [Milestone 2](https://github.com/bounswe/bounswe2020group3/wiki/CMPE-451-Milestone-2)
+
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
