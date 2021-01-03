@@ -238,11 +238,25 @@ We're still implementing the android project. You can see the source files in /a
 
 ## Android Scenario
 ### Background
-
+**Hakan Yılmaz** is a professor that works in NeurotechEU. Hakan wants to carry his research projects to an online platform due to the fact that coronavirus causes people to stay at home. After some research, he finds the perfect platform to collaborate and research with other people and chooses to use Paperlayer. He talks with his teammates and invites them to Paperlayer. He and his team were already working on several projects.
 ### Preconditions
-
+1. He is a registered user
+2. He already downloaded the PaperLayer app to his phone
+3. He already has several projects in Paperlayer.
 
 ### Steps Shown in Demo
+1. He logins to PaperLayer app.
+2. He navigates to his profile page. 
+3. He checks his follower requests.
+4. He decides to change his profile picture.
+5. He looks profiles of users who has sent follow request.
+6. He sends follow request to users that he knows or wants to contact with.
+7. He wants to search about his study area. He works in the neuroscience area, so he clicks search tab and search projects with keyword neuroscience.
+8. He views couple of projects and this give him more insight of what is going on in neuroscience.
+9. He chooses one of the projects and views details of it.
+10. He searches for neuroscience events and views the details of one event.
+11. He visits his projects page and wants to add new tags and change the event of his project.
+12. He wants to invite new members to his project.So,he switches to members tab and invites new members.
 
 
 # Evaluation of tools
