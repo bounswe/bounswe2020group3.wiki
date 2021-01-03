@@ -29,10 +29,26 @@ Paperlayer is an online collaboration platform for academics, in which people ca
 
 ## Project Status
 
+After Milestone 1, firstly we did some improvements on our project regarding feedbacks. Moreover, we made some changes in our project plan, since talking to our customer on our project led us to understand our customer more deeply and see what features are more valuable for our customer. So, after these improvements and changes in plans, we started to implement new features.
+
+In this second Milestone, we have taken some lessons from our experiences in the first Milestone. Our teams made more inter-team meetings for planning formats of API calls to avoid needs for redesigning the request formats. 
+
+In this milestone, we managed to implement many important features of the project, such as collaboration requests, search and follow system. So far, we deployed our second MVP (Minimum Viable Product) for the Milestone 2.
+
+* Our web project dockerized and deployed at https://paperlayer.azurewebsites.net/
+* Our backend api documentation can be found at https://paperlayer-backend.azurewebsites.net/swagger/
+* We demonstrated a demo of our Android Application at our representation.
+
+Within the context of our second Milestone, we managed to keep our wiki up to date, define a convenient workflow and stick to our project plan.
 
 
 ## Moving Forward
 
+In this second Milestone, we were more experienced than the first Milestone. So, we did not face many problems in terms of the project management and we tried to practice the lessons we derived from our past experiences in Milestone 1.
+
+On the other hand, we made a change in the teams, since we observed that our backend team was moving forward fastly and the frontend team was staying behind. In terms of this, one of our backend team members has moved to the frontend team.
+
+With these changes, we believe that we will manage to finish our project as we have planned. In terms of the second milestone, we believe that we are in a good situation and followed our plans.
 
 
 # Deliverables
