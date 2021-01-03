@@ -41,7 +41,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 
 ## Backend
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
-* [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Emir-Kocaaga)
+* [Ahmet Emir Kocaağa (moved to frontend)](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Emir-Kocaaga)
 * [Buse Giledereli](https://github.com/bounswe/bounswe2019group2/wiki/Buse-Giledereli)
 * [Adil Numan Çelik](https://github.com/bounswe/bounswe2020group3/wiki/Adil-Numan-%C3%87elik)
 * [Furkan Cansever](https://github.com/bounswe/bounswe2020group3/wiki/Furkan-Cansever)
@@ -51,6 +51,7 @@ Out of the many GitHub repositories, here are our most preferred repositories. [
 * [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Mert-Tahran)
 * [Emirhan Yasin Çetin](https://github.com/bounswe/bounswe2020group3/wiki/Emirhan-Yasin-Cetin)
 * [Yunus Kardaş](https://github.com/bounswe/bounswe2020group3/wiki/Yunus-Karda%C5%9F)
+* [Ahmet Emir Kocaağa](https://github.com/bounswe/bounswe2020group3/wiki/Ahmet-Emir-Kocaaga)
 
 ## Android
 
