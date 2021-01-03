@@ -220,7 +220,21 @@ We're still implementing the android project. You can see the source files in /a
 # User Scenarios
 ## Web Scenario
 ### Background
+**Özlem Türeci** is a scientist. At the early stages of the pandemic, she developed a vaccine for covid19. Now, she wants to work with a group of skilled and hardworking scientists to examine if the new mutation seen in Great Britian will effect her vaccine research. For this purpose she can use PaperLayer again. Because on PaperLayer you can find other scientists to collaborate on your project or research. This way, she and other scientists can share their knowledge and work together for the same purpose. She searched for a platform to find other colleagues and found Paperlayer.
+
+### Preconditions
+1. She is a registered user
+
 ### Steps Shown in Demo
+1. She logins to PaperLayer
+2. She views her profile page, changes her profile picture
+3. She creates a new project for Covid-19 mutation
+4. She add a new milestone to her project
+5. She add tags to the project
+6. She goes back to home page and see her incoming milestone and tags of the project on her homepage
+7. She searches for her husband on PaperLayer
+8. She finds Ugur Sahin's profile
+9. She gives rating to Ugur Sahin
 
 ## Android Scenario
 ### Background
