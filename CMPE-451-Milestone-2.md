@@ -137,7 +137,7 @@ We're still implementing the android project. You can see the source files in /a
 
 # API documentation
 
-For PaperLayer API documentation v2, you can reach [here](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/api-documentations/PaperLayer-API-v2.pdf)
+[PaperLayer API documentation v2](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/api-documentations/PaperLayer-API-v2.pdf)
 
 
 
