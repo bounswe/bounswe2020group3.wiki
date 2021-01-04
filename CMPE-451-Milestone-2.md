@@ -310,6 +310,8 @@ We're still implementing the android project. You can see the source files in /a
 
 **Kotlin :** We decided to use Kotlin for Android project of PaperLayer. There are several reasons behind these decision. One of them is Google announced Kotlin as official language for Android development in 2017. Some of the other reasons are there is lambda expressions, null safety and extension functions. These features are not supported on Java.
 
+**Gradle :** Gradle is a build tool which comes with Android Studio IDE. Gradle handles the dependencies, minimum API version, target API version, third party libraries of an Android project. It makes it very easy to use libraries in a project.
+
 **MVP Pattern:** Before we started to implement Android project we discussed about whether we should use some software architecture or not. Then, we decided on using MVP architecture. MVP is Model-View-Presenter and what it does is basically seperate the functionality in three parts. Model is for managing API requests, View is for UI related operations and Presenter is for logic operations. Following this architecture we created a project which is easier to implement, debug and test. Also, by following MVP pattern we tried to accomplish S.O.L.I.D principles as much as possible.
 
 **Retrofit :** We used Retrofit for network operations. Retrofit is a network provider library used in almost every Android project. We created Retrofit instance in our project and we called that instance whenever we need to send a request and get a response. Currently we didn't add AuthenticationInterceptor in our Retrofit instance but we will add it for easier implementation later.
