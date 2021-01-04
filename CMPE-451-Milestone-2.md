@@ -127,6 +127,10 @@ We're still implementing the android project. You can see the source files in /a
 
 # Challenges Met During DevOps
 
+ After we started to implement our platform, we decided to use Amazon Services for Continous Deployment and we added all details about CI/CD progress to Milestone I. These services were Elastic Container Service and Elastic Container Registry, but these services were only one month free, therefore we closed these services. 
+ Then, we decided to Azure Services for deployment and we didn’t have any issues with CI. We had a new account and created two Azure App services for the frontend and backend. We also created Container Registry for keeping our docker image in this registry. Then, We implemented two Github Action files that are triggered when a new version of the project is released. While implementing, we used the preset [Github Action](https://github.com/marketplace/actions/build-and-push-docker-images) to create and push our images to the container registry. We had some problems with the usage of some environment variables and keeping them in a secure way. For this problem, we used the ['application settings'](https://docs.microsoft.com/en-us/azure/app-service/configure-common) feature of Azure Web apps. Then, we created two pipelines that are triggered when images of the frontend and backend are deployed to the Azure Container Registry.
+
+
 # Tests
 
 
