@@ -87,11 +87,35 @@ We're generating our API documentation automatically with swagger.
 
 **6- Frontend Project**
 
-We're still implementing the frontend project. You can see the source files in /front-end directory.
+Fronted features in Milestone 2:
+- Search
+- Comment
+- Rating
+- Project Tags
+- Showing User’s milestones
+- Showing User’s Project
+- Profile Settings for public and private
+- Project Editing
+- Changing Profile Picture
+- Follow and follow requests
+- Showing Follower, following, follow request in the profile
 
 **7- Backend Project** 
 
-We're still implementing the backebd project. You can see the source files in /backend directory.
+Features that the Backend Team implemented for Milestone 2:
+- **Rating & Comment**: Adil Numan Celik - Done
+- **Profile Picture CRUD**: Adil Numan Celik - Done
+- **Endpoint Usage Permissions**: Adil Numan Celik - Done
+- **Follow & Follow Request**: Ahmet Emir - Done
+- **Basic Search**: Ali Furkan Budak - Done
+- **Semantic Search Functionality**: Ahmet Emir & Ali Furkan Budak - Done
+- **Advanced Search with Filters**: Ali Furkan Budak - Done
+- **Email Verification**: Ali Furkan Budak - In Progress
+- **Collaboration Request & Invitation**: Buse Gildereli - Done
+- **Linking Google Scholar Profile**: Buse Gildereli - Done
+- **Notifiction System**: Furkan Cansever - Mostly Done
+- **Azure CD**: Furkan Cansever - Done
+- **Enhancing Follow & Milestone System**: Furkan Cansever - Done
 
 **8- Android Project** 
 
