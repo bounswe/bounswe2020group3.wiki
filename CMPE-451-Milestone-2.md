@@ -57,8 +57,6 @@ With these changes, we believe that we will manage to finish our project as we h
 |----------------------|--------------------------------------|-------------|
 | Wiki Page            | Weekly                               | Complete    |
 | Issues/Pull Requests | Daily                                | In Progress |
-| Requirements         | As needed                            | Complete    |
-| Design Documents     | As needed                            | Complete    |
 | Project Plan         | As needed                            | Complete    |
 | User scenarios       | As needed                            | Complete    |
 | API Documentation    | As we implement/update new endpoints | In Progress |
@@ -75,38 +73,39 @@ We've updated our personal wiki pages, wiki home page and we share our meeting n
 
 We open issues and pull request for each requested feature implementation, bug fix, documentation. We also attach them with Projects so that we can track our progress on a board. 
 
-**3- Requirements**
-
-We've updated requirements according to the feedback from our new members and customer.
-
-**4- Design Documents**
-
-We've updated our class diagrams according to the changes in the implementation.
-
-**5- Project Plan**
+**3- Project Plan**
 
 We've planned our tasks according to which milestone will include which requirement. It also includes due date and which person is responsible for that task.
 
-**6- User scenarios** 
+**4- User scenarios** 
 
-We've prepared two user scenarios for the milestone 1 presentation. These scenarios show the current functionality of the application.
+We've prepared two user scenarios for the milestone 2 presentation. These scenarios show the current functionality of the application.
 
-**7- API Documentation**
+**5- API Documentation**
 
 We're generating our API documentation automatically with swagger.
 
-**8- Frontend Project**
+**6- Frontend Project**
 
 We're still implementing the frontend project. You can see the source files in /front-end directory.
 
-**9- Backend Project** 
+**7- Backend Project** 
 
 We're still implementing the backebd project. You can see the source files in /backend directory.
 
-**9- Android Project** 
+**8- Android Project** 
 
-We're still implementing the android project. You can see the source files in /android directory.
-
+We have implemented these features in milestone 2:
+- Home page is updated: recent projects, recent events and milestones.
+- Project create page is is updated: attaching an event to the project and adding tags.
+- Project edit page is implemented: editing fields of the projects, updating the event to the project and updating tags. Also we added new project states.
+- Project detail page is updated: Members list, tags are added. Also we've added authorization support to this page so that members and non-members will see this page differently.
+- Collaboration request feature is implemented: sending colaboration requests to projects, displaying collaboration request of projects which are created by user. Accepting/rejecting collaboration requests.
+- Invite feature is implemented: project owners can send invite request to other users.
+- Profile page is updated: followers, followings and follow requests are displayed. Public/private profiles are displayed differently.
+- Profile edit page is updated: users can change their profile pictures
+- Follow feature is implemented: users can follow public users and send follow request to private users. Also they can accept/reject incoming follow requests.
+- Search page is implemented: users can search projects users and events.
 
 # Work Done By Each Member
 | Name       | Task             |
