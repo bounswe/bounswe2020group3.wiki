@@ -133,6 +133,14 @@ We're still implementing the android project. You can see the source files in /a
 
 # Tests
 
+| Member         | Feature                     | Commit SH      |
+|----------------------|--------------------------------------|-------------|
+| Ahmet Emir Kocaaga         | Profile                               | 68948c92d52b9722f5fed4edb1c296741642dc9c    |
+| Ahmet Emir Kocaaga | Project                                | 68948c92d52b9722f5fed4edb1c296741642dc9c |
+| Ahmet Emir Kocaaga| Follow                            | dac992d12a6115b3a27e2a0a1720ff75adc376ff   |
+| Ahmet Emir Kocaaga     | Follow Request                            | dac992d12a6115b3a27e2a0a1720ff75adc376ff    |
+
+
 
 
 # API documentation
