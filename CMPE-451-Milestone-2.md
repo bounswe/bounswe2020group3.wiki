@@ -88,50 +88,49 @@ We're generating our API documentation automatically with swagger.
 **6- Frontend Project**
 
 Fronted features in Milestone 2:
-**Search**
-**Comment**
-**Rating**
-**Project Tags**
-**Showing User’s milestones**
-**Showing User’s Project**
-**Profile Settings for public and private**
-**Project Editing**
-**Changing Profile Picture**
-**Follow and follow requests**
-**Showing Follower, following, follow request in the profile**
+- **Search**
+- **Comment**
+- **Rating**
+- **Project Tags**
+- **Showing User’s milestones**
+- **Showing User’s Project**
+- **Profile Settings for public and private**
+- **Project Editing**
+- **Changing Profile Picture**
+- **Follow and follow requests**
+- **Showing Follower, following, follow request in the profile**
 
 **7- Backend Project** 
 
 Features that the Backend Team implemented for Milestone 2:
 - **Rating & Comment:** Adil Numan Celik - Done
-**Profile Picture CRUD**: Adil Numan Celik - Done
-**Endpoint Usage Permissions**: Adil Numan Celik - Done
-**Follow & Follow Request**: Ahmet Emir - Done
-**Basic Search**: Ali Furkan Budak - Done
-**Semantic Search Functionality**: Ahmet Emir & Ali Furkan Budak - Done
-**Advanced Search with Filters**: Ali Furkan Budak - Done
-**Email Verification**: Ali Furkan Budak - In Progress
-**Collaboration Request & Invitation**: Buse Gildereli - Done
-**Linking Google Scholar Profile**: Buse Gildereli - Done
-**Notifiction System**: Furkan Cansever - Mostly Done
-**Azure CD**: Furkan Cansever - Done
-**Enhancing Follow & Milestone System**: Furkan Cansever - Done
+- **Profile Picture CRUD**: Adil Numan Celik - Done
+- **Endpoint Usage Permissions**: Adil Numan Celik - Done
+- **Follow & Follow Request**: Ahmet Emir - Done
+- **Basic Search**: Ali Furkan Budak - Done
+- **Semantic Search Functionality**: Ahmet Emir & Ali Furkan Budak - Done
+- **Advanced Search with Filters**: Ali Furkan Budak - Done
+- **Email Verification**: Ali Furkan Budak - In Progress
+- **Collaboration Request & Invitation**: Buse Gildereli - Done
+- **Linking Google Scholar Profile**: Buse Gildereli - Done
+- **Notifiction System**: Furkan Cansever - Mostly Done
+- **Azure CD**: Furkan Cansever - Done
+- **Enhancing Follow & Milestone System**: Furkan Cansever - Done
 
 **8- Android Project** 
 
 We have implemented these features in milestone 2:
-**Home page is updated:** recent projects, recent events and milestones.
-**Project create page is is updated:** attaching an event to the project and adding tags.
-**Project edit page is implemented:** editing fields of the projects, updating the event to the project and updating tags. Also we added new project states.
-**Project detail page is updated:** Members list, tags are added. Also we've added authorization support to this page so that members and non
-**members will see this page differently.**
-**Collaboration request feature is implemented:** sending colaboration requests to projects, displaying collaboration request of projects which are created by user. Accepting/rejecting collaboration requests.
-**Invite feature is implemented: project owners can send invite request to other users.**
-**Profile page is updated: followers, followings and follow requests are displayed. Public/private profiles are displayed differently.**
-**Profile edit page is updated: users can change their profile pictures**
-**Follow feature is implemented: users can follow public users and send follow request to private users. Also they can accept/reject incoming follow requests.**
-**Search page is implemented: users can search projects users and events.**
-
+- **Home page is updated:** recent projects, recent events and milestones.
+- **Project create page is is updated:** attaching an event to the project and adding tags.
+- **Project edit page is implemented:** editing fields of the projects, updating the event to the project and updating tags. Also we added new project states.
+- **Project detail page is updated:** Members list, tags are added. Also we've added authorization support to this page so that members and non
+- **members will see this page differently.**
+- **Collaboration request feature is implemented:** sending colaboration requests to projects, displaying collaboration request of projects which are created by user. Accepting/rejecting collaboration requests.
+- **Invite feature is implemented: project owners can send invite request to other users.**
+- **Profile page is updated: followers, followings and follow requests are displayed. Public/private profiles are displayed differently.**
+- **Profile edit page is updated: users can change their profile pictures**
+- **Follow feature is implemented: users can follow public users and send follow request to private users. Also they can accept/reject incoming follow requests.**
+- **Search page is implemented: users can search projects users and events.**
 
 # Work Done By Each Member
 | Name       | Task             |
