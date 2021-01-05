@@ -163,6 +163,16 @@ We have implemented these features in milestone 2:
 | Ahmet Emir Kocaaga | Project                                | 68948c92d52b9722f5fed4edb1c296741642dc9c |
 | Ahmet Emir Kocaaga| Follow                            | dac992d12a6115b3a27e2a0a1720ff75adc376ff   |
 | Ahmet Emir Kocaaga     | Follow Request                            | dac992d12a6115b3a27e2a0a1720ff75adc376ff    |
+| Furkan Cansever   | Milestone                           | fa8277f4c662b4fb3ed927767c12cbfebebd5e60    |
+| Furkan Cansever     | Notification                            | 6531d0806a0885ab1f3502861ac5bd98d133ce1d    |
+| Buse Giledereli     | Milestone test                                   | 8454270f6433180f3a13df6642d935e9150f86a3    |
+| Buse Giledereli     | Collaboration request                            | 27d467e1f489562426e4ebebc9d13333d60190d7    |
+| Buse Giledereli     | Collaboration invite                             | a86b789be2170d8e362dcce176afc4111bb08316    |
+| Buse Giledereli     | Collaboration permissions                        | 7e3c6b791f67483088816c471499e240754cacc8    |
+| Buse Giledereli     | Project creation test                            | 8c54bbf2e0ba242a39639303a956e8c86e84df29    |
+| Buse Giledereli     | Google Scholar Linking                           | 69693fbed4a57207291250c0f4c0d783a96aa50b    |
+| Adil Numan Çelik     | File Upload and View (Removed Temporarily) | bd242563f0d9644afe9a3d891b466518dcd0a3e4   |
+| Ali Furkan Budak | Updating File Tests to work with new features | faaba03e76f349b884156e59a51657e0b425d4ba
 
 
 
