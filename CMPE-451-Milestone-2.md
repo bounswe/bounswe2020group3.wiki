@@ -103,7 +103,7 @@ Fronted features in Milestone 2:
 **7- Backend Project** 
 
 Features that the Backend Team implemented for Milestone 2:
-- **Rating & Comment: Adil Numan Celik - Done
+- **Rating & Comment:** Adil Numan Celik - Done
 - **Profile Picture CRUD**: Adil Numan Celik - Done
 - **Endpoint Usage Permissions**: Adil Numan Celik - Done
 - **Follow & Follow Request**: Ahmet Emir - Done
