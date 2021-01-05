@@ -358,20 +358,20 @@ As a yet non-professional team, we have had some challenges throughout the perio
 
 
 # Assessment of the customer presentation
-</br>
+
 For our second customer meeting, we have prepared two scenarios for showing the functionalities of web pages and android. 
 In our scenarios, the main was on creating, changing, editing projects and adding tags, searching users, following users, collaboration to projects and inviting accepting users for them.
 By presenting those functionalities to our customers, we have collected so many useful insights about our project and it helped us see the way we are going in this project much more clearly.
 The reaction from our customers was generally positive as they were following the presentation, and at the end our customers came up with good questions and comments. 
-</br>
+
 We have been suggested that there are no milestones in the project detail and it would be better if we add it to the project details. Second, there was a problem with the tags, which are being shown multiple 
 times from the same tag at once, which was confusing for user, and now we have fixed it. We were showing the whole description of a milestone when we are setting it, bu the comment was that it would be
 more useful for a user to just showing its name, because the whole description is too long to read at the first glance. Lastly, we have received a comment on the follow requests: send a notification to a user 
 only when the following request is accepted, not when rejected.
-</br>
+
 Among these constructive comments to make our project better, we have received some complements on the differentiation of tags by different colors and the functioning of our project. What helped us in this process 
 was that we practiced the presentation earlier internally and made sure everything was working as planned.
-</br>
+
 What we have learned the most from this meeting was that from now on we should be more user-centric. It does not matter how good functioning the product is, if the user can't get it right and use it right, it becomes useless.
 
 
