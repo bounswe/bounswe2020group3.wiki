@@ -72,7 +72,7 @@
   * [Android Team Meeting Notes#4](https://github.com/bounswe/bounswe2020group3/wiki/Android-Team-Meeting-Notes-%234)
   * [Android Team Meeting Notes#5](https://github.com/bounswe/bounswe2020group3/wiki/Android-Team-Meeting-Notes-%235)
   * [Android Team Meeting Notes#6](https://github.com/bounswe/bounswe2020group3/wiki/Android-Team-Meeting-Notes-%236)
-
+  * [Android Team Meeting Notes#7](https://github.com/bounswe/bounswe2020group3/wiki/Android-Team-Meeting-Notes-%237)
 ### **:page_facing_up:** Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2020group3/wiki/Favourite-Repositories)
 * [Useful Links](https://github.com/bounswe/bounswe2020group3/wiki/Useful-Links)
