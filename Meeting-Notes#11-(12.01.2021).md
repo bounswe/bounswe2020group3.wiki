@@ -1,0 +1,47 @@
+## Meeting Details
+```
+Date: 12.01.2020
+Time: 21:00-22:30
+Location: Discord Channel
+```
+
+## Attendees
+
+1. Mahir Efe KAYA
+2. Ahmet Emir Kocaağa
+3. Ramazan Koç
+4. Buse Giledereli
+5. Ali Furkan Budak
+6. Barış Başmak
+7. Furkan Cansever
+8. Yusuf Bayam
+9. Yahya Bedirhan Pak
+10. Adil Numan Çelik
+11. Ahmet Mert Tahran
+12. Yunus Kardaş
+
+## Agenda
+
+1. Discussing the current state of the project.
+2. Discussing the plans regarding the next milestone.
+3. Discussing the implementation details of various functionalities of projects.
+
+## Meeting Notes
+1. Assigning jobs to group members.
+
+
+## Actions List
+
+| Item                                   | Responsible                  | Due date    |
+|----------------------------------------|------------------------------|-------------|
+| Notification system | Yusuf(Android),Emir(Frontend)| 26.01.2021 23.00 |
+| Recommendation system| Mahir(Android) | 26.01.2021  20.00 |
+| Report System | Yahya(Android),Barış(Frontend) | 26.01.2021 20.00 | 
+| File upload system | Ramazan(Android),Barış(Frontend) | 26.01.2021  20.00 |
+| Google Scholar account | Ramazan(Android), Emirhan(Frontend) | 26.01.2021 20.00 |
+| Event creation | Yusuf(Android) | 26.01.2021  20.00 |
+| Search Filter | Ramazan(Android) | 26.01.2021  20.00 |
+| Terms of Service | Yunus(Frontend) | 26.01.2021  20.00 |
+| Verification | Yunus(Frontend) | 26.01.2021  20.00 |
+| Search for guests | Mert(Frontend) | 26.01.2021 20.00 |
+
