@@ -34,14 +34,15 @@ Location: Discord Channel
 
 | Item                                   | Responsible                  | Due date    |
 |----------------------------------------|------------------------------|-------------|
-| Notification system | Yusuf(Android),Emir(Frontend)| 26.01.2021 23.00 |
-| Recommendation system| Mahir(Android) | 26.01.2021  20.00 |
+| Notification system | Yusuf(Android),Emir(Frontend),Furkan(Backend)| 26.01.2021 23.00 |
+| Recommendation system| Mahir(Android), Buse(Backend) | 26.01.2021  20.00 |
 | Report System | Yahya(Android),Barış(Frontend) | 26.01.2021 20.00 | 
 | File upload system | Ramazan(Android),Barış(Frontend) | 26.01.2021  20.00 |
 | Google Scholar account | Ramazan(Android), Emirhan(Frontend) | 26.01.2021 20.00 |
 | Event creation | Yusuf(Android) | 26.01.2021  20.00 |
 | Search Filter | Ramazan(Android) | 26.01.2021  20.00 |
 | Terms of Service | Yunus(Frontend) | 26.01.2021  20.00 |
-| Verification | Yunus(Frontend) | 26.01.2021  20.00 |
+| Email Verification | Yunus(Frontend),Ali Furkan(Backend) | 26.01.2021  20.00 |
 | Search for guests | Mert(Frontend) | 26.01.2021 20.00 |
-
+| Activity Feed | Adil(Backend) | 26.01.2021 20.00  |
+| Tag Search | Ali Furkan(Backend) | 26.01.2021 20.00  |
