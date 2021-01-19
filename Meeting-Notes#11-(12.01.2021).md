@@ -42,7 +42,8 @@ Location: Discord Channel
 | Event creation | Yusuf(Android) | 26.01.2021  20.00 |
 | Search Filter | Ramazan(Android) | 26.01.2021  20.00 |
 | Terms of Service | Yunus(Frontend) | 26.01.2021  20.00 |
-| Email Verification | Yunus(Frontend),Ali Furkan(Backend) | 26.01.2021  20.00 |
+| Email Verification | Yunus(Frontend) | 26.01.2021  20.00 |
+| Login with Email | Ali Furkan(Backend) | 26.01.2021  20.00 |
 | Search for guests | Mert(Frontend) | 26.01.2021 20.00 |
 | Activity Feed | Adil(Backend) | 26.01.2021 20.00  |
 | Tag Search | Ali Furkan(Backend) | 26.01.2021 20.00  |
