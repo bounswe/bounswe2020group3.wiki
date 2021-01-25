@@ -19,6 +19,7 @@ Location: Discord Channel
 10. Adil Numan Çelik
 11. Ahmet Mert Tahran
 12. Yunus Kardaş
+13. Emirhan Yasin Çetin
 
 ## Agenda
 
