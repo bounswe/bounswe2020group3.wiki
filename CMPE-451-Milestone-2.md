@@ -92,13 +92,13 @@ Fronted features in Milestone 2:
 * Comment
 * Rating
 * Project Tags
-*Showing User’s milestones
-*Showing User’s Project
-*Profile Settings for public and private
-*Project Editing
-*Changing Profile Picture
-*Follow and follow requests
-*Showing Follower, following, follow request in the profile
+* Showing User’s milestones
+* Showing User’s Project
+* Profile Settings for public and private
+* Project Editing
+* Changing Profile Picture
+* Follow and follow requests
+* Showing Follower, following, follow request in the profile
 
 **7- Backend Project** 
 
