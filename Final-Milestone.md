@@ -70,6 +70,94 @@ All in all, we are proud and happy with our final product and teamwork experienc
 
 # Activity stream implementation & W3C standard compliance 
 
+For the activity stream, we used a third-party API called [Stream](https://getstream.io) that is scalable & fast API for building social networks, activity feeds,activity streams and chat apps.In the most basic sense, an "Activity" is a semantic description of an action. It is the goal of this specification to provide a JSON-based syntax that is sufficient to express metadata about activities in a rich, human-friendly but machine-processable and extensible manner. [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/)  specification details a model for representing potential and completed activities using the JSON format.This API supports this specification and we used it in our app.
+
+### Basic activity with some additional detail (Activity Stream 2.0)
+
+```bash
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Martin added an article to his blog",
+  "type": "Add",
+  "published": "2015-02-10T15:04:55Z",
+  "actor": {
+   "type": "Person",
+   "id": "http://www.test.example/martin",
+   "name": "Martin Smith",
+   "url": "http://example.org/martin",
+   "image": {
+     "type": "Link",
+     "href": "http://example.org/martin/image.jpg",
+     "mediaType": "image/jpeg"
+   }
+  },
+  "object" : {
+   "id": "http://www.test.example/blog/abc123/xyz",
+   "type": "Article",
+   "url": "http://example.org/blog/2011/02/entry",
+   "name": "Why I love Activity Streams"
+  },
+  "target" : {
+   "id": "http://example.org/blog/",
+   "type": "OrderedCollection",
+   "name": "Martin's Blog"
+  }
+}
+```
+
+While implementing, I created two groups that are **feed** and **timeline**. Every user has a feed and this feed contains his/her activities and every user also has a timeline and this timeline shows activities of users he/she followed. There are five endpoints for activity streams. The ‘feeds’ gets all activities of the user. The ‘feeds/followers’ get which users you followed. The ‘feeds/timeline’ get all activities of users he/she followed. The ‘feeds/unfollow’ unfollows the activities of the user you followed, so you see any activities of that user anymore. The ‘feeds/id’ deletes any activities of the user.
+
+### Activities from Paperlayer
+```bash
+[{
+      "actor": "jane_doe",
+      "rating": {
+        "from_user": {
+          "id": 1,
+          "username": "jane_doe"
+        },
+        "id": 1,
+        "to_user": {
+          "id": 2,
+          "username": "mehmet"
+        },
+        "rating": 10
+      },
+      "foreign_id": "rating:1",
+      "id": "244d303e-5db8-11eb-92ca-12d73b08236b",
+      "object": "1",
+      "origin": "user:1",
+      "target": "",
+      "time": "2021-01-23T20:18:22.933613Z",
+      "type": "mehmet",
+      "verb": "rated mehmet 10 stars"
+    },
+{
+      "actor": "jane_doe",
+      "comment": {
+        "from_user": {
+          "id": 1,
+          "username": "jane_doe"
+        },
+        "id": 1,
+        "to_user": {
+          "id": 2,
+          "username": "mehmet"
+        },
+        "comment": "Harika biri"
+      },
+      "foreign_id": "comment:1",
+      "id": "244d303e-5db8-11eb-92ca-12d73b08236b",
+      "object": "1",
+      "origin": "user:1",
+      "target": "",
+      "time": "2021-01-23T20:18:22.933613Z",
+      "type": "comment",
+      "verb": "commented mehmet"
+    },
+]
+```
+## 
 # API documentation
 
 # Requirements
