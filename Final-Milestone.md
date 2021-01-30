@@ -31,7 +31,7 @@
 | Buse Giledereli   | Fixed problems with Google Scholar linking <br/> Implemented recommendation mechanism for users and projects <br/> Sorted search results with recommendation order |
 | Barış Başmak | |
 | Ali Furkan Budak |  |
-| Adil Numan Çelik  |  |
+| Adil Numan Çelik  | [Backend] Implemented report functionality.  <br/>  [Backend] Implemented getting a user using username  <br/>  [Backend] Fixed a bug that occurred while creating a comment <br/> [Backend] Fixed a bug that occurred while listing comments and files <br/> [Backend] Updated profile endpoints so they return number of raters of a user. |
 | Ahmet Mert Tahran  | |
 | Emirhan Yasin Cetin  |  |
 | Yusuf Bayam | |
