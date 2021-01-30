@@ -37,7 +37,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Ramazan Koç     | |
 | Ahmet Emir Kocağa | [Frontend] Implemented notifications. <br/> [Frontend] Implemented recommendations.<br/>[Frontend] Fixed bugs.<br/>[Frontend] Helped other team members with their tasks and gave feedback to team members.<br/>[Frontend] Made design changes in the frontend.<br/>[General] Made the final milestone presentation of the frontend.<br/>[General] Wrote the project assessment part of the final milestone report.<br/>[General] Played an active role in group communication.|
 | Yahya Bedirhan Pak      |  |
-| Furkan Cansever    |  |
+| Furkan Cansever    | Implemented Activity Stream <br/> Fixed bugs with notification model and changed some notification test cases <br/> Reviewed the mail verification system |
 | Buse Giledereli   | Fixed problems with Google Scholar linking <br/> Implemented recommendation mechanism for users and projects <br/> Sorted search results with recommendation order |
 | Barış Başmak | [Front-End] Implemented the File Upload and Edit Page <br/> [Front-End] Fixed a bug in follow request accept and reject <br/> [Front-End] Implemented Guest User Enabling in the whole project <br/> [Front-End] Implemented pagination for projects in homepage <br/> [Front-End] Implemented profile navigation by clicking on project members <br/> [Front-End] Fixed a bug causing comments to not to be deleted <br/> [Front-End] Fixed a bug causing collaboration invites' initiators' names disappearing <br/> [Front-End] Fixed a visual bug with recommended project section <br/> [Front-End] Changed the Readme and made it clearer <br/> [General] Wrote the customer presentation assessment for the milestone report|
 | Ali Furkan Budak |  |
