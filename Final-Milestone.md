@@ -1,4 +1,4 @@
-# Boğaziçi University CMPE451 Group 3 Milestone 2 Report
+# Boğaziçi University CMPE451 Group 3 Milestone 3 Report
 
 # Table of Contents
 
