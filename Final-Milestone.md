@@ -77,6 +77,9 @@ All in all, we are proud and happy with our final product and teamwork experienc
 
 # User Manual
 
+You can visit the [web-manual](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/User-Manual-Web.pdf) to see the web version of the user manual and [android-manual](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/PaperLayer_Android_User_Manual.pdf) to see the Android version
+
+
 # System Manual
 
 ## Backend
