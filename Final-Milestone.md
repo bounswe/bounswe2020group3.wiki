@@ -128,10 +128,6 @@ python manage.py runserver
 
 ## Mobile <br/>
 
-## Frontend <br/>
-
-## Mobile <br/>
-
 ### Dependencies
 We used Gradle to handle dependencies and build the project. You need Gradle 4.1.0 or higher version to compile project.
     
