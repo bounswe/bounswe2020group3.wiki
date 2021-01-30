@@ -35,7 +35,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 |-------------------|--------------------|
 | Mahir Efe KAYA      |  |
 | Ramazan Koç     | |
-| Ahmet Emir Kocağa |  |
+| Ahmet Emir Kocağa | [Frontend] Implemented notifications. <br/> [Frontend] Implemented recommendations.<br/>[Frontend] Fixed bugs.<br/>[Frontend] Helped other team members with their tasks and gave feedback to team members.<br/>[Frontend] Made design changes in the frontend.<br/>[General] Made the final milestone presentation of the frontend.<br/>[General] Wrote the project assessment part of the final milestone report.<br/>[General] Played an active role in group communication.|
 | Yahya Bedirhan Pak      |  |
 | Furkan Cansever    |  |
 | Buse Giledereli   | Fixed problems with Google Scholar linking <br/> Implemented recommendation mechanism for users and projects <br/> Sorted search results with recommendation order |
