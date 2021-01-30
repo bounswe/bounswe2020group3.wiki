@@ -58,6 +58,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Ahmet Emir Kocaaga     | Follow Request                            | dac992d12a6115b3a27e2a0a1720ff75adc376ff    |
 | Furkan Cansever   | Milestone                           | fa8277f4c662b4fb3ed927767c12cbfebebd5e60    |
 | Furkan Cansever     | Notification                            | 6531d0806a0885ab1f3502861ac5bd98d133ce1d    |
+| Furkan Cansever     | Activity Feed | 89f36ddd28f29b200f638a5214f6771ebdeacc84 |
 | Buse Giledereli     | Milestone test                                   | 8454270f6433180f3a13df6642d935e9150f86a3    |
 | Buse Giledereli     | Collaboration request                            | 27d467e1f489562426e4ebebc9d13333d60190d7    |
 | Buse Giledereli     | Collaboration invite                             | a86b789be2170d8e362dcce176afc4111bb08316    |
