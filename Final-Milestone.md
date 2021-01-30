@@ -13,6 +13,7 @@
 - [System Manual](#system-manual)
 - [Project plan](#project-plan)
 - [Assessment of the customer presentation](#assessment-of-the-customer-presentation)
+- [The code structure and group process](#the-code-structure-and-group-process)
 
 
 # Final Project Assessment
