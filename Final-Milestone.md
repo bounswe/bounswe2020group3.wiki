@@ -44,7 +44,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Adil Numan Çelik  | [Backend] Implemented report functionality.  <br/>  [Backend] Implemented getting a user using username  <br/>  [Backend] Fixed a bug that occurred while creating a comment <br/> [Backend] Fixed a bug that occurred while listing comments and files <br/> [Backend] Updated profile endpoints so they return number of raters of a user. |
 | Ahmet Mert Tahran  | |
 | Emirhan Yasin Cetin  |  |
-| Yusuf Bayam | |
+| Yusuf Bayam | [Android] Implemented notification feature.  <br/>  [Android] Implemented feed(activity stream) feature. <br/>  [Android] Implemented profile rating display on profile page. <br/> [Android] Solved merge conflicts. <br/>|
 | Yunus Kardaş  |  |
 
 
