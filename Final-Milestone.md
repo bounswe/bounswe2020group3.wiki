@@ -172,7 +172,9 @@
 
 
 # Assessment of the customer presentation
-
+Our final presentation consisted of 2 scenarios, 1 for web and 1 for our mobile product. We think that the stories told in during both presentations were compelling, and relatable. But the presentations were not without shortcomings. 
+During our presentations we struggled because our server was running on Azure free tier, and this caused quite a bit of a waiting problem during the presentations. Apart from those, there were some things that needed changing, especially in the web part, as mentioned by our no 1 customer, Suzan Üsküdarlı.
+Apart from product related issues, we also had a problem as mentioned by our assistants. Perhaps Ahmet Emir was ill prepared or maybe just got excited, we do not know, but there were some problems. However we still think that the presentations covered our product and let our customers rest assured that our final delivery is going to be a success.  
 
 
 # Appendix
