@@ -83,34 +83,51 @@ All in all, we are proud and happy with our final product and teamwork experienc
 ### How to build and run on local
 Clone repository <br/>
 Open terminal and change folder to ..\bounswe2020group3\backend <br/>
-Open Docker Desktop and execute following command on terminal to build:
+Execute following command on terminal to install dependencies: <br/>
 ```bash
-docker-compose build
+poetry install
 ```
-Execute following command on terminal to run:
+Execute following command on terminal to open poetry shell: <br/>
 
 ```bash
-docker-compose up
+poetry shell
 ```
+Install PostgreSql in your computer and set up our database instance using (link). <br/>
 
-It runs on localhost port 8000.
+Execute following commands to migrate databse: <br/>
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
 
 ## Configuration
-Paperlayer needs  some information stored in environment variables for some opreations. 
+Paperlayer needs  some information stored in environment variables for some opreations.   <br/>
+Create following environment variables for database: <br/>
 
-EMAIL_HOST_PASSWORD : Password of e-mail account that Paperlayer uses. <br/>
-AWS_ACCESS_KEY_ID : Access key id to Amazon AWS S3 bucket that stores files uploaded by users. <br/>
-AWS_SECRET_ACCESS_KEY : Secret key of Amazon AWS S3 bucket that stores files uploaded by users. <br/>
-STREAM_API_KEY :  <br/>
-STREAM_API_SECRET :  <br/>
-'DJANGO_ENV' : A variable that presents if the environment is production or development. <br/>
-<br/>
-If environment is production these are used for database configuration:  <br/>
+‘DJANGO_ENV’ <br/>
 'NAME' <br/>
 'USER' <br/>
 'PASSWORD' <br/>
 'HOST' <br/>
 'PORT’ <br/>
+
+Following environment variables are necessary for some features but not mandatory for server to run: <br/>
+EMAIL_HOST_PASSWORD : Password of e-mail account that Paperlayer uses. <br/>
+AWS_ACCESS_KEY_ID : Access key id to Amazon AWS S3 bucket that stores files uploaded by users. <br/>
+AWS_SECRET_ACCESS_KEY : Secret key of Amazon AWS S3 bucket that stores files uploaded by users. <br/>
+STREAM_API_KEY :  Api key for getstream activity stream api. <br/>
+STREAM_API_SECRET : Secret key for getstream activity stream api <br/>
+<br/>
+
+Then run the server using: 
+```bash
+python manage.py runserver
+```
+
+## Frontend <br/>
+
+## Mobile <br/>
+
 ## Frontend <br/>
 
 ## Mobile <br/>
