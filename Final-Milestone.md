@@ -70,6 +70,43 @@
 
 # System Manual
 
+## Backend
+### How to build and run on local
+Clone repository <br/>
+Open terminal and change folder to ..\bounswe2020group3\backend <br/>
+Open Docker Desktop and execute following command on terminal to build:
+```bash
+docker-compose build
+```
+Execute following command on terminal to run:
+
+```bash
+docker-compose up
+```
+
+It runs on localhost port 8000.
+
+## Configuration
+Paperlayer needs  some information stored in environment variables for some opreations. 
+
+EMAIL_HOST_PASSWORD : Password of e-mail account that Paperlayer uses. <br/>
+AWS_ACCESS_KEY_ID : Access key id to Amazon AWS S3 bucket that stores files uploaded by users. <br/>
+AWS_SECRET_ACCESS_KEY : Secret key of Amazon AWS S3 bucket that stores files uploaded by users. <br/>
+STREAM_API_KEY :  <br/>
+STREAM_API_SECRET :  <br/>
+'DJANGO_ENV' : A variable that presents if the environment is production or development. <br/>
+<br/>
+If environment is production these are used for database configuration:  <br/>
+'NAME' <br/>
+'USER' <br/>
+'PASSWORD' <br/>
+'HOST' <br/>
+'PORT’ <br/>
+## Frontend <br/>
+
+## Mobile <br/>
+
+
 # Project Plan
 
 | Task                                 | Requirement       | Details                                                                                                                                                                                                        | Start Date | Deadline   | Assignee(Frontend) | Assignee(Backend) | Assignee(Android) | Predecessor           |
