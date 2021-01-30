@@ -13,6 +13,7 @@
 * **CMPE451 Deliverables**
   * [Milestone 1](https://github.com/bounswe/bounswe2020group3/wiki/CMPE451---Milestone1)
   * [Milestone 2](https://github.com/bounswe/bounswe2020group3/wiki/CMPE-451-Milestone-2)
+  * [Final Milestone](https://github.com/bounswe/bounswe2020group3/wiki/Final-Milestone)
 
 ### **:family:** Group Members
 * [Ali Furkan Budak](https://github.com/bounswe/bounswe2020group3/wiki/Ali-Furkan-Budak)
