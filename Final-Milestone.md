@@ -39,7 +39,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Yahya Bedirhan Pak      |  |
 | Furkan Cansever    |  |
 | Buse Giledereli   | Fixed problems with Google Scholar linking <br/> Implemented recommendation mechanism for users and projects <br/> Sorted search results with recommendation order |
-| Barış Başmak | |
+| Barış Başmak | [Front-End] Implemented the File Upload and Edit Page <br/> [Front-End] Fixed a bug in follow request accept and reject <br/> [Front-End] Implemented Guest User Enabling in the whole project <br/> [Front-End] Implemented pagination for projects in homepage <br/> [Front-End] Implemented profile navigation by clicking on project members <br/> [Front-End] Fixed a bug causing comments to not to be deleted <br/> [Front-End] Fixed a bug causing collaboration invites' initiators' names disappearing <br/> [Front-End] Fixed a visual bug with recommended project section <br/> [Front-End] Changed the Readme and made it clearer <br/> [General] Wrote the customer presentation assessment for the milestone report|
 | Ali Furkan Budak |  |
 | Adil Numan Çelik  | [Backend] Implemented report functionality.  <br/>  [Backend] Implemented getting a user using username  <br/>  [Backend] Fixed a bug that occurred while creating a comment <br/> [Backend] Fixed a bug that occurred while listing comments and files <br/> [Backend] Updated profile endpoints so they return number of raters of a user. |
 | Ahmet Mert Tahran  | |
