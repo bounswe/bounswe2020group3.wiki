@@ -18,6 +18,15 @@
 
 # Final Project Assessment
 
+During the planning and implementation of the project, we learned a lot as a team. At the beginning of this semester, we have lost 3 members and 6 new members have joined us. So, we started the semester with an adaptation process and fortunately, the members adapted to working as a team quickly. 
+
+In terms of web development, we did not have a very experienced member. Therefore, nearly all of us learned the technology they use to implement the project, at the beginning of the semester by watching tutorials. We believe that we handled this step very smoothly and quickly started to develop our project. Moreover, it is very important that every team member learned a lot about web development and contributed to the final product. At the end of the semester, each of us has a tangible knowledge about either backend, or frontend, or android development.
+
+At the end of the course, with the help of collaborative teamwork, we succeeded to implement our Academic Collaboration Platform, PaperLayer. Paperlayer is an online collaboration platform for academics, in which people can create new projects and write papers, while collaborating with other users and scholars. Moreover, in PaperLayer people can access public projects and keep track of the trends in their academic research area, search for co-authors for their research and follow upcoming events in academia such as conferences or journals.Fortunately, we have implemented all of the functionalities that we had in our requirements. Academics can join our platform and start to collaborate.
+
+During the semester, we have learned a lot as a team. To begin with, we have seen the importance of project management. In terms of this, we scheduled inter-team meetings for planning formats of API calls to avoid needs for redesigning the request formats. Also, this semester was very teachful in terms of the software engineering best practices. Probably the most important and pleasant thing was we did not have even a single argument, we have taken all of our decisions in a peaceful way and in a friendly environment, so we believe that this made our decisions healthy.
+
+All in all, we are proud and happy with our final product and teamwork experience.
 
 # Deliverables
 
