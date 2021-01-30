@@ -100,7 +100,7 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
-## Configuration
+### Configuration
 Paperlayer needs  some information stored in environment variables for some opreations.   <br/>
 Create following environment variables for database: <br/>
 
