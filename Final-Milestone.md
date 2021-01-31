@@ -61,6 +61,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Collaborator Invites and Requests | Emirhan | Done |
 | Collaborator Invites and Requests | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Project Page | Barış, Ahmet Emir, Yunus, Emirhan | Bug Fixing |
+| Profile Page | Emirhan | Bug Fixing |
 | Follow Request | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Event Change on Project Edit Page | Yunus | Bug Fixing |
 
