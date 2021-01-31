@@ -68,6 +68,24 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Follow Request | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Event Change on Project Edit Page | Yunus | Bug Fixing |
 
+## Backend Deliverables
+
+| Feature Name | Assignee | Work Done |
+| ------------ | ------------ | ------------ |
+| User & Project Recommendation System | Buse | Done |
+| User & Project Recommendation System | Buse | Enchancements |
+| Linking Google Scholar Profile | Buse | Fixing errors |
+| Report System | Adil | Done |
+| User Endpoints | Adil | Enhancements |
+| Profile Endpoints | Adil | Enhancements |
+| Comment System | Adil | Fixing errors |
+| File System | Adil | Fixing errors |
+| Activity Stream | Furkan | Done |
+| Notification System | Furkan | Done |
+| Search System | Ali Furkan | Enhancements |
+| Login with Email | Ali Furkan | Done |
+| Email Verification | Ali Furkan | Done |
+
 # Work Done By Each Member
 | Name       | Task             |
 |-------------------|--------------------|
