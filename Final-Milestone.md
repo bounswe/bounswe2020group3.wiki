@@ -46,6 +46,23 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Accepting or rejecting incoming invites | Yahya | Done |
 | Displaying users' ratings | Yusuf | Done |
 
+##Frontend Features and Deliverables:
+
+| Feature Name | Assignee | Work Done |
+| ------------ | ------------ | ------------ |
+| Terms of Services | Yunus | Done |
+| Email Verification | Yunus | Done |
+| Search for Guest Users | Mert | Done |
+| File Upload System | Barış | Done |
+| Report System | Yunus | Done|
+| Notification System | Ahmet Emir| Done |
+| Google Scholar Account | Emirhan | Done |
+| Collaborator Invites and Requests | Emirhan | Done |
+| Collaborator Invites and Requests | Barış, Ahmet Emir, Yunus | Bug Fixing |
+| Project Page | Barış, Ahmet Emir, Yunus | Bug Fixing |
+| Follow Request | Barış, Ahmet Emir, Yunus | Bug Fixing |
+| Event Change on Project Edit Page | Yunus | Bug Fixing |
+
 # Work Done By Each Member
 | Name       | Task             |
 |-------------------|--------------------|
