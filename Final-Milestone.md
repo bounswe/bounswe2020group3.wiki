@@ -61,7 +61,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Ahmet Mert Tahran  | |
 | Emirhan Yasin Cetin  |  |
 | Yusuf Bayam | [Android] Implemented notification feature.  <br/>  [Android] Implemented feed(activity stream) feature. <br/>  [Android] Implemented profile rating display on profile page. <br/> [Android] Solved merge conflicts. <br/>|
-| Yunus Kardaş  |  |
+| Yunus Kardaş  | [Frontend] Designed Terms of Conditions Page <br/> [Frontend] Integrated Terms of Conditions Page on Register Page <br/> [Frontend] Email verification control on Login Page <br/> [Frontend] Designed and Integrated User Report System in Profile Page <br/> [Frontend] Bug Fixed in Project Edit Page about Event Change <br/>[Frontend] Bug Fixed in Collaboration Invite with Barış and Ahmet Emir <br/> [Frontend] Bug Fixed in Google Scholar Integration with Barış and Ahmet Emir |
 
 
 # Tests
