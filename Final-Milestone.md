@@ -57,11 +57,12 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | File Upload System | Barış | Done |
 | Report System | Yunus | Done|
 | Notification System | Ahmet Emir| Done |
+| Recommendation System | Ahmet Emir| Done |
 | Google Scholar Account | Emirhan | Done |
 | Collaborator Invites and Requests | Emirhan | Done |
 | Collaborator Invites and Requests | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Project Page | Barış, Ahmet Emir, Yunus, Emirhan | Bug Fixing |
-| Profile Page | Emirhan | Bug Fixing |
+| Profile Page | Emirhan, Ahmet Emir | Bug Fixing |
 | Follow Request | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Event Change on Project Edit Page | Yunus | Bug Fixing |
 
