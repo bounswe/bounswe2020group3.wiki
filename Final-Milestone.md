@@ -37,7 +37,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Displaying milestones in project detail page | Ramazan | Done |
 | Inviting recommended people to a project | Mahir | Done |
 | Displaying recommended projects | Mahir | Done |
-| Displaying milestone of the user's projects | Mahir | Done |
+| Displaying milestones of the user's projects | Mahir | Done |
 | Displaying the events | Mahir | Done || Advanced Search | Ramazan | Done |
 | Notifications | Yusuf | Done |
 | Reporting other users | Yahya | Done |
@@ -67,7 +67,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 # Work Done By Each Member
 | Name       | Task             |
 |-------------------|--------------------|
-| Mahir Efe KAYA      |  |
+| Mahir Efe KAYA      | [Android] Implemented recommended projects view <br/> [Android] Implemented recommended users feature in invite view. <br/> [Android] Fixed the bug from doing many things onCreateView |
 | Ramazan Koç     | [Android] Implemented google scholar linking and publications <br/> [Android] Implemented search filter <br/> [Android] Implemented view milestones in project details <br/> [Android] Fixed bugs in Android project|
 | Ahmet Emir Kocağa | [Frontend] Implemented notifications. <br/> [Frontend] Implemented recommendations.<br/>[Frontend] Fixed bugs.<br/>[Frontend] Helped other team members with their tasks and gave feedback to team members.<br/>[Frontend] Made design changes in the frontend.<br/>[General] Made the final milestone presentation of the frontend.<br/>[General] Wrote the project assessment part of the final milestone report.<br/>[General] Played an active role in group communication.|
 | Yahya Bedirhan Pak      | [Android] Implemented user report system <br/> [Android] Fixed profile picture bug on invite page <br/> [Android] Implemented displaying projects that user is member instead of owner <br/> [Android] Implemented invitation accept/reject <br/> [Android] Made UI updates and bug fixes on several points of the application ([#680](https://github.com/bounswe/bounswe2020group3/pull/680)) |
