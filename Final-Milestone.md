@@ -217,6 +217,8 @@ While implementing, I created two groups that are **feed** and **timeline**. Eve
 ## 
 # API documentation
 
+You can reach the final version of PaperLayer API Documentation from [here](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/api-documentations/api-documentation-v3(final).pdf)
+
 # Requirements
 
 ## <a name="Glossary"></a> Glossary
