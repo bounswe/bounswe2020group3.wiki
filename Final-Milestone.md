@@ -37,7 +37,8 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Displaying milestones in project detail page | Ramazan | Done |
 | Inviting recommended people to a project | Mahir | Done |
 | Displaying recommended projects | Mahir | Done |
-| Advanced Search | Ramazan | Done |
+| Displaying milestone of the user's projects | Mahir | Done |
+| Displaying the events | Mahir | Done || Advanced Search | Ramazan | Done |
 | Notifications | Yusuf | Done |
 | Reporting other users | Yahya | Done |
 | Feeds | Yusuf | Done |
