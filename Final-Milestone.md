@@ -121,6 +121,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Buse Giledereli     | Collaboration permissions                        | 7e3c6b791f67483088816c471499e240754cacc8    |
 | Buse Giledereli     | Project creation test                            | 8c54bbf2e0ba242a39639303a956e8c86e84df29    |
 | Buse Giledereli     | Google Scholar Linking                           | 69693fbed4a57207291250c0f4c0d783a96aa50b    |
+| Buse Giledereli     | Recommendation                           | 5dd4112c2ff24e57081b5e8b874cd47c670020ca    |
 | Adil Numan Çelik     | File Upload and View (Removed Temporarily) | bd242563f0d9644afe9a3d891b466518dcd0a3e4   |
 | Ali Furkan Budak | Updating File Tests to work with new features | faaba03e76f349b884156e59a51657e0b425d4ba
 
