@@ -46,7 +46,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Accepting or rejecting incoming invites | Yahya | Done |
 | Displaying users' ratings | Yusuf | Done |
 
-##Frontend Features and Deliverables:
+## Frontend Features and Deliverables:
 
 | Feature Name | Assignee | Work Done |
 | ------------ | ------------ | ------------ |
