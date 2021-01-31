@@ -60,7 +60,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Google Scholar Account | Emirhan | Done |
 | Collaborator Invites and Requests | Emirhan | Done |
 | Collaborator Invites and Requests | Barış, Ahmet Emir, Yunus | Bug Fixing |
-| Project Page | Barış, Ahmet Emir, Yunus | Bug Fixing |
+| Project Page | Barış, Ahmet Emir, Yunus, Emirhan | Bug Fixing |
 | Follow Request | Barış, Ahmet Emir, Yunus | Bug Fixing |
 | Event Change on Project Edit Page | Yunus | Bug Fixing |
 
@@ -77,7 +77,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Ali Furkan Budak |  |
 | Adil Numan Çelik  | [Backend] Implemented report functionality.  <br/>  [Backend] Implemented getting a user using username  <br/>  [Backend] Fixed a bug that occurred while creating a comment <br/> [Backend] Fixed a bug that occurred while listing comments and files <br/> [Backend] Updated profile endpoints so they return number of raters of a user. |
 | Ahmet Mert Tahran  | |
-| Emirhan Yasin Cetin  |  |
+| Emirhan Yasin Cetin  | [Front-End] Implemented sending a collaboration request enhancement in project page. <br/> [Front-End] Implemented accepting and rejecting a collaboration request in project page.  <br/> [Front-End] Implemented sending a collaboration invite to a user enhancement in project page. <br/> [Front-End] Implemented accepting and rejecting a collaboration invite enhancement to profile page.  <br/> [Front-End] Implemented showing publications from user's google scholar account to profile page. <br/> [Front-End] Fixed a bug that couses problems in the functions for project members.  <br/> [Front-End] Fixed some visual bugs in project and profile pages. <br/>  |
 | Yusuf Bayam | [Android] Implemented notification feature.  <br/>  [Android] Implemented feed(activity stream) feature. <br/>  [Android] Implemented profile rating display on profile page. <br/> [Android] Solved merge conflicts. <br/>|
 | Yunus Kardaş  | [Frontend] Designed Terms of Conditions Page <br/> [Frontend] Integrated Terms of Conditions Page on Register Page <br/> [Frontend] Email verification control on Login Page <br/> [Frontend] Designed and Integrated User Report System in Profile Page <br/> [Frontend] Bug Fixed in Project Edit Page about Event Change <br/>[Frontend] Bug Fixed in Collaboration Invite with Barış and Ahmet Emir <br/> [Frontend] Bug Fixed in Google Scholar Integration with Barış and Ahmet Emir |
 
