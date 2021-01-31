@@ -50,7 +50,7 @@ All in all, we are proud and happy with our final product and teamwork experienc
 | Name       | Task             |
 |-------------------|--------------------|
 | Mahir Efe KAYA      |  |
-| Ramazan Koç     | |
+| Ramazan Koç     | [Android] Implemented google scholar linking and publications <br/> [Android] Implemented search filter <br/> [Android] Implemented view milestones in project details <br/> [Android] Fixed bugs in Android project|
 | Ahmet Emir Kocağa | [Frontend] Implemented notifications. <br/> [Frontend] Implemented recommendations.<br/>[Frontend] Fixed bugs.<br/>[Frontend] Helped other team members with their tasks and gave feedback to team members.<br/>[Frontend] Made design changes in the frontend.<br/>[General] Made the final milestone presentation of the frontend.<br/>[General] Wrote the project assessment part of the final milestone report.<br/>[General] Played an active role in group communication.|
 | Yahya Bedirhan Pak      | [Android] Implemented user report system <br/> [Android] Fixed profile picture bug on invite page <br/> [Android] Implemented displaying projects that user is member instead of owner <br/> [Android] Implemented invitation accept/reject <br/> [Android] Made UI updates and bug fixes on several points of the application ([#680](https://github.com/bounswe/bounswe2020group3/pull/680)) |
 | Furkan Cansever    | Implemented Activity Stream <br/> Fixed bugs with notification model and changed some notification test cases <br/> Reviewed the mail verification system |
