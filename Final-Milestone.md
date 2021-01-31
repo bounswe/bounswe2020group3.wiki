@@ -30,6 +30,22 @@ All in all, we are proud and happy with our final product and teamwork experienc
 
 # Deliverables
 
+## Android Features
+
+| Feature Name | Assignee | Work Done |
+| ------------ | ------------ | ------------ |
+| Displaying milestones in project detail page | Ramazan | Done |
+| Inviting recommended people to a project | Mahir | Done |
+| Displaying recommended projects | Mahir | Done |
+| Advanced Search | Ramazan | Done |
+| Notifications | Yusuf | Done |
+| Reporting other users | Yahya | Done |
+| Feeds | Yusuf | Done |
+| Displaying files of a project | Mahir | Done |
+| Google scholar connection | Ramazan | Done |
+| Accepting or rejecting incoming invites | Yahya | Done |
+| Displaying users' ratings | Yusuf | Done |
+
 # Work Done By Each Member
 | Name       | Task             |
 |-------------------|--------------------|
