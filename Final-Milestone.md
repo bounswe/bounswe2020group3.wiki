@@ -378,6 +378,14 @@ While implementing, I created two groups that are **feed** and **timeline**. Eve
 
 # Design Documents
 
+We haven't changed our mockups. You can see them here: [https://github.com/bounswe/bounswe2020group3/wiki/Mockups](https://github.com/bounswe/bounswe2020group3/wiki/Mockups)
+
+We haven't changed our use-case diagrams. You can see it here: [https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Use-Case-Diagram)
+
+We've updated our class diagram and uploaded to the wiki page. Since it's a huge image and hard to read without zoom in, we don't include the image here. Red text shows updated fields and methods. We've updated them according to the needs of the updated requirements and feedback from the customer. Here you can see the latest version of the class diagram: [https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram](https://github.com/bounswe/bounswe2020group3/wiki/Class-Diagram)
+
+We haven't changed our sequence diagrams. You can see it here: [https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams](https://github.com/bounswe/bounswe2020group3/wiki/Sequence-Diagrams)
+
 # User Manual
 
 You can visit the [web-manual](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/User-Manual-Web.pdf) to see the web version of the user manual and [android-manual](https://github.com/bounswe/bounswe2020group3/blob/master/deliverables/PaperLayer_Android_User_Manual.pdf) to see the Android version
